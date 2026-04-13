@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Learning Physical Models that Can Respect Conservation Laws</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/font-kopub/1.0/kopubdotum.css">
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]}};</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'KoPub Dotum', 'KoPubDotumMedium', -apple-system, 'Noto Sans KR', sans-serif; max-width: 820px; margin: 0 auto; padding: 2rem 1.5rem; line-height: 1.7; color: #333; background: #f0f2f5; }
+h1 { font-size: 1.4rem; color: #1a1a2e; border-bottom: 3px solid #D63423; padding-bottom: 0.5rem; margin-bottom: 1rem; }
+h2 { font-size: 1.1rem; color: #D63423; margin: 0 0 0.6rem; padding: 0; border: none; }
+h3 { font-size: 1rem; color: #333; margin: 0.8rem 0 0.4rem; }
+p { margin: 0.4rem 0; font-size: 0.93rem; }
+blockquote { border-left: 4px solid #D63423; margin: 0.8rem 0; padding: 0.6rem 1rem; background: #f0f4f8; border-radius: 0 8px 8px 0; font-size: 0.88rem; color: #555; }
+ul, ol { margin: 0.4rem 0 0.4rem 1.5rem; }
+li { margin: 0.2rem 0; font-size: 0.93rem; }
+.section-box { background: white; border-radius: 12px; padding: 1.2rem 1.5rem; margin-bottom: 1rem; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+table { border-collapse: collapse; margin: 0.5rem 0; font-size: 0.85rem; width: 100%; }
+th, td { border: 1px solid #e0e0e0; padding: 6px 12px; text-align: left; }
+th { background: #D63423; color: white; font-weight: 600; font-size: 0.82rem; }
+tr:nth-child(even) { background: #f8f9fa; }
+td:last-child { text-align: center; font-weight: 600; color: #D63423; }
+.eval-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0; }
+.eval-badge { background: #FEF0EF; color: #A62018; padding: 0.2rem 0.7rem; border-radius: 14px; font-size: 0.8rem; font-weight: 600; }
+.essence-box { border: 2px solid #8B1A1A; border-radius: 10px; padding: 1rem 1.2rem; margin: 0.8rem 0; background: #FDF8F8; }
+.essence-box h2 { color: #8B1A1A; margin: 0 0 0.5rem; border: none; padding: 0; }
+code { background: #e8edf3; padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.85rem; }
+img { max-width: min(100%, 700px); border: 1px solid #e8e8e8; border-radius: 8px; margin: 0.8rem auto; display: block; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 0.5rem 0; }
+strong { color: #1a1a2e; }
+a { color: #A62018; }
+.back { margin-top: 1.5rem; padding: 0.8rem 0; border-top: 2px solid #e0e0e0; }
+.back a { font-weight: 600; text-decoration: none; }
+.back a:hover { text-decoration: underline; }
+.connections-box { background: white; border-radius: 12px; padding: 1.2rem 1.5rem; margin: 1.2rem 0; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+.connections-box h2 { color: #D63423; margin: 0 0 0.8rem; border: none; padding: 0; font-size: 1.05rem; }
+.conn-item { border-left: 3px solid #ddd; padding: 0.6rem 0 0.6rem 1rem; margin-bottom: 0.6rem; }
+.conn-item.alternative { border-left-color: #3B82F6; }
+.conn-item.extension { border-left-color: #10B981; }
+.conn-item.foundation { border-left-color: #8B5CF6; }
+.conn-item.counterpoint { border-left-color: #F59E0B; }
+.conn-item.application { border-left-color: #EF4444; }
+.conn-type { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #888; margin-bottom: 0.15rem; }
+.conn-item.alternative .conn-type { color: #3B82F6; }
+.conn-item.extension .conn-type { color: #10B981; }
+.conn-item.foundation .conn-type { color: #8B5CF6; }
+.conn-item.counterpoint .conn-type { color: #F59E0B; }
+.conn-item.application .conn-type { color: #EF4444; }
+.conn-title { font-size: 0.9rem; font-weight: 600; }
+.conn-title a { color: #1a1a2e; text-decoration: none; }
+.conn-title a:hover { color: #D63423; text-decoration: underline; }
+.conn-reason { font-size: 0.85rem; color: #555; margin-top: 0.15rem; }
+.review-fig { text-align: center; margin: 1.5rem 0; padding: 1rem; background: #f8f9fa; border-radius: 12px; }
+.review-fig img { max-width: min(100%, 700px); border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: zoom-in; }
+.lightbox { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 9999; cursor: zoom-out; align-items: center; justify-content: center; }
+.lightbox.active { display: flex; }
+.lightbox img { max-width: 95%; max-height: 95%; object-fit: contain; border-radius: 8px; }
+.fig-caption { font-size: 0.85rem; color: #888; margin-top: 0.5rem; font-style: italic; }
+</style>
+</head>
+<body>
+<h1>Learning Physical Models that Can Respect Conservation Laws</h1>
+<blockquote><p><strong>저자</strong>: Derek Hansen, Danielle C. Maddix, Shima Alizadeh, Gaurav Gupta, Michael W. Mahoney | <strong>날짜</strong>: 2023-02-21 | <strong>URL</strong>: <a href="https://arxiv.org/pdf/2302.11002v4" target="_blank">https://arxiv.org/pdf/2302.11002v4</a></p></blockquote>
+<hr>
+<div class="essence-box"><h2>Essence</h2>
+<div class="review-fig"><img src="figures/fig5.webp" alt="Figure 5">
+<p class="fig-caption"><em>Figure 5: Illustration of the norm of the conservation error CE2 (lower is better) in the top row, the predictive</em></p></div>
+<p>ProbConserv는 보존 법칙(conservation laws)을 만족하는 물리 모델 학습을 위해 적분형 제약과 베이지안 업데이트를 결합한 프레임워크를 제안한다. 쌍곡형 PDE와 같은 어려운 문제에서도 물리적 보존 제약을 강력하게 적용하면서 확률적 불확실성 정량화(UQ)를 유지한다.</p></div>
+<div class="section-box"><h2>Motivation</h2>
+<ul>
+<li><strong>Known</strong>: 최근 과학 기계학습(SciML)은 PDE 정보를 신경망 학습에 포함시키려 하지만, PINNs 등 기존 방법은 미분형 제약을 소프트 제약으로만 추가하여 보존 법칙을 보장하지 못한다. 타원형/포물선형 PDE에는 효과적이나 쌍곡형 PDE에서는 성능이 저하된다.</li>
+<li><strong>Gap</strong>: 기존 SciML 방법들은 라그랑주 쌍대형(Lagrange dual)이 일반적으로 제약을 만족하지 않아 물리적 보존 성질에 대한 약한 제어만 제공한다. 유한체적법(finite volume methods)처럼 보존 제약을 강력하게 적용하는 일반적 프레임워크가 부재하다.</li>
+<li><strong>Why</strong>: 보존 법칙은 열전달, 파동 전파, 유체 역학 등 광범위한 물리 현상을 모델링하므로, 이를 만족하는 머신러닝 모델은 더욱 신뢰성 있는 과학적 응용을 가능하게 한다. 특히 어려운 PDE 클래스에서의 성능 개선은 실제 문제 해결에 필수적이다.</li>
+<li><strong>Approach</strong>: 유한체적법의 관점에서 보존 법칙의 적분형을 선형 제약으로 표현하고, 비제약 ML 모델의 평균·분산 추정치에 베이지안 업데이트(Gaussian 조건부 분포)를 적용하여 보존 제약을 강제한다. 노이즈 파라미터 σ²_G를 조정하여 보존 정확성과 예측 성능 간의 균형을 제어한다.</li>
+</ul></div>
+<div class="section-box"><h2>Achievement</h2>
+<div class="review-fig"><img src="figures/fig2.webp" alt="Figure 2">
+<p class="fig-caption"><em>Figure 2: The total mass U(t) =</em></p></div>
+<ul>
+<li><strong>적분형 제약 기반 강력한 보존 제어</strong>: 미분형 대신 적분형 보존 법칙을 사용하여 선형 확률적 제약으로 표현 가능하게 하고, σ²_G→0일 때 정확한 보존을 보장하는 이론적 기초 제공</li>
+<li><strong>광범위한 PDE 클래스 대응</strong>: 쉬운 문제(타원/포물선형)에서는 기존 방법과 동등한 성능, 어려운 문제(쌍곡형)에서는 5배 MSE 개선으로 '쉬운-어려운' PDE 패러다임 전체에서 효과 입증", '<strong>불확실성 정량화 개선</strong>: ProbConserv가 원래 ML 모델보다 예측 로그우도(log-likelihood)를 증가시킴을 이론적으로 보장하고, 캘리브레이션된 불확실성이 충격파 위치 탐지 같은 다운스트림 작업에서 이득</li>
+<li><strong>유연한 확률적 프레임워크</strong>: 임의의 확률 기반 블랙박스 모델(가우스 프로세스, 신경 프로세스, 앙상블 NN 등)과 호환되며, 충격파와 이질성(heteroscedasticity) 처리에 강건</li>
+</ul></div>
+<div class="section-box"><h2>How</h2>
+<div class="review-fig"><img src="figures/fig4.webp" alt="Figure 4">
+<p class="fig-caption"><em>Figure 4: Effect of PDE parameters on the three “easy” to “hard” instances of the GPME at fixed time t.</em></p></div>
+<ul>
+<li>Step 1: 비제약 ML 모델(ANP 사용)에서 목표 점들에 대한 예측 분포 계산 (평균 μ, 공분산 Σ)</li>
+<li>Step 2: 적분형 보존 제약 Gb̃ = b를 선형 조건부 가우스 분포 업데이트로 해석하여 제약 행렬 G와 제약값 b 적용</li>
+<li>Bayesian 업데이트: 조건부 분포 p(u|Gu=b)의 평균과 공분산을 폐쇄형으로 계산 (식 8)</li>
+<li>노이즈 파라미터 σ²_G 조정: 보존 정확성과 MSE 간 trade-off 제어, σ²_G=0에서 정확한 보존 달성</li>
+<li>일반화된 다공성 매질 방정식(GPME)에서 평가: 파라미터에 따라 쉬운-중간-어려운 문제 자동 생성</li>
+</ul></div>
+<div class="section-box"><h2>Originality</h2>
+<ul>
+<li><strong>미분형→적분형 패러다임 전환</strong>: 기존 SciML의 미분형 PDE 소프트 제약에서 벗어나 유한체적법의 적분형을 채택하여 강한 제약 가능성 발견</li>
+<li><strong>확률적 선형 제약 공식화</strong>: 보존 법칙을 조건부 가우스 분포 업데이트로 재해석하여 블랙박스 모델과의 결합 가능하게 함 (Algorithm 1의 우아한 구성)</li>
+<li><strong>'쉬운-어려운' PDE 평가 패러다임</strong>: GPME 파라미터족을 통해 동일 방정식 내에서 점진적 난이도 증가를 체계적으로 평가하는 벤치마킹 방식", '<strong>이론적 보장 제공</strong>: 정리 1 (σ²_G→0의 극한 수렴성)과 예측 로그우도 개선에 대한 이론적 근거 제시</li>
+</ul></div>
+<div class="section-box"><h2>Limitation &amp; Further Study</h2>
+<ul>
+<li><strong>계산 복잡도 분석 부재</strong>: 조건부 가우스 업데이트의 행렬 역산 비용(O(d³))에 대한 확장성 논의 없음 (고차원 문제의 실용성 미지수)</li>
+<li><strong>GPME 중심 평가</strong>: 열전달, 유체역학 등 다른 물리 시스템에 대한 검증 부족, 일반성 입증 미흡</li>
+<li><strong>경계 조건 제약</strong>: Dirichlet 경계조건에 가정, Neumann/혼합 경계조건 처리 방식 미상세</li>
+<li><strong>노이즈 파라미터 선택</strong>: σ²_G 조정의 원칙적 가이드라인 부재 (하이퍼파라미터 튜닝 비용)</li>
+<li><strong>후속연구</strong>: (1) 대규모 3D 문제에 대한 확장성 검토, (2) 다양한 물리계의 적분형 제약 공식화, (3) 자동 σ²_G 선택 알고리즘 개발, (4) 비선형 제약 확장 가능성 탐구</li>
+</ul></div>
+<div class="section-box"><h2>Evaluation</h2>
+<div class="eval-badges"><span class="eval-badge">Novelty: 4/5</span> <span class="eval-badge">Technical Soundness: 3/5</span> <span class="eval-badge">Significance: 4/5</span> <span class="eval-badge">Clarity: 4/5</span> <span class="eval-badge">Overall: 4/5</span></div>
+<p><strong>총평</strong>: ProbConserv는 SciML의 오랜 문제(보존 법칙 위반)를 우아한 확률적 틀과 유한체적법의 지혜로 해결하며, 특히 쌍곡형 PDE 같은 어려운 문제에서 5배 성능 향상을 달성했다. 다만 계산 확장성과 일반적 물리계에 대한 광범위한 검증이 후속 과제이다.</p></div>
+<div class="back"><a href="../../ai4s/index.html">&larr; 목록으로 돌아가기</a></div>
+<div id="lightbox" class="lightbox"><img id="lightbox-img" alt=""></div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  document.addEventListener('click', function(e) {
+    const img = e.target.closest('.review-fig img');
+    if (img) { lbImg.src = img.src; lb.classList.add('active'); }
+  });
+  lb.addEventListener('click', function() { lb.classList.remove('active'); lbImg.src = ''; });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && lb.classList.contains('active')) { lb.classList.remove('active'); lbImg.src = ''; }
+  });
+});
+</script>
+<footer style="text-align:center;padding:2rem 0 1rem;color:#999;font-size:0.85rem;border-top:1px solid #eee;margin-top:3rem;">
+Developed by Jehyun Lee, KIST AIX Strategy Department | jehyun.lee@gmail.com
+</footer>
+</body>
+</html>

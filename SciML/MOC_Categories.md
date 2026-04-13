@@ -1,0 +1,201 @@
+# Categories — SciML
+
+*195편 | 1 카테고리*
+
+## Other (195편)
+
+- [[papers/1102_3D_Neural_Operator-Based_Flow_Surrogates_around_3D_geometrie/review|3D Neural Operator-Based Flow Surrogates around 3D geometries: Signed Distance F]] — score: 4.0
+- [[papers/1104_A_Comparative_Analysis_of_Machine_Learning_Models_for_Climat/review|A Comparative Analysis of Machine Learning Models for Climate Change Prediction ]] — score: 4.0
+- [[papers/1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache/review|A comparative study of NeuralODE and Universal ODE approaches to solving Chandra]] — score: 4.0
+- [[papers/1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust/review|A comprehensive comparison of neural operators for 3D industry-scale engineering]] — score: 4.0
+- [[papers/1107_A_Continuous-Variable_Quantum_Fourier_Layer_Applications_to/review|A Continuous-Variable Quantum Fourier Layer: Applications to Filtering and PDE S]] — score: 4.0
+- [[papers/1108_A_Geometry-Aware_Operator_Learning_Framework_for_Interface_P/review|A Geometry-Aware Operator Learning Framework for Interface Problems on Varying D]] — score: 4.0
+- [[papers/1109_A_hybrid_bio-inspired_model_for_predicting_urban_air_polluti/review|A hybrid bio-inspired model for predicting urban air pollution using deep learni]] — score: 4.0
+- [[papers/1110_A_Hybrid_Conditional_Diffusion-DeepONet_Framework_for_High-F/review|A Hybrid Conditional Diffusion-DeepONet Framework for High-Fidelity Stress Predi]] — score: 4.0
+- [[papers/1111_A_Mean-Field_Game_Model_For_Large-Scale_Attrition_in_Attacke/review|A Mean-Field Game Model For Large-Scale Attrition in Attacker-Defender Systems]] — score: 4.0
+- [[papers/1112_A_Multi-Scale_ResNet-augmented_Fourier_Neural_Operator_Frame/review|A Multi-Scale ResNet-augmented Fourier Neural Operator Framework for High-Freque]] — score: 4.0
+- [[papers/1114_A_neural_operator_framework_for_solving_inverse_scattering_p/review|A neural operator framework for solving inverse scattering problems]] — score: 4.0
+- [[papers/1115_A_physics-informed_deep_learning_approach_for_solving_strong/review|A physics-informed deep learning approach for solving strongly degenerate parabo]] — score: 4.0
+- [[papers/1118_A_Robust_Learning_Methodology_for_Uncertainty-aware_Scientif/review|A Robust Learning Methodology for Uncertainty-aware Scientific Machine Learning ]] — score: 4.0
+- [[papers/1119_A_Robust_Scientific_Machine_Learning_for_Optimization_A_Nove/review|A Robust Scientific Machine Learning for Optimization: A Novel Robustness Theore]] — score: 4.0
+- [[papers/1120_A_Scientific_Machine_Learning_Approach_for_Predicting_and_Fo/review|A Scientific Machine Learning Approach for Predicting and Forecasting Battery De]] — score: 4.0
+- [[papers/1121_A_Study_of_Universal_ODE_Approaches_to_Predicting_Soil_Organ/review|A Study of Universal ODE Approaches to Predicting Soil Organic Carbon]] — score: 4.0
+- [[papers/1122_A_Unified_Multiscale_Auxiliary_PINN_Framework_for_Generalize/review|A Unified Multiscale Auxiliary PINN Framework for Generalized Phonon Transport]] — score: 4.0
+- [[papers/1123_A_Unified_Physics-Informed_Neural_Network_for_Modeling_Coupl/review|A Unified Physics-Informed Neural Network for Modeling Coupled Electro- and Elas]] — score: 4.0
+- [[papers/1124_A_Unified_Weighted-Loss_Physics-Informed_Neural_Network_for/review|A Unified Weighted-Loss Physics-Informed Neural Network for Boundary Layer Probl]] — score: 4.0
+- [[papers/1125_A_variational_framework_for_residual-based_adaptivity_in_neu/review|A variational framework for residual-based adaptivity in neural PDE solvers and ]] — score: 4.0
+- [[papers/1126_A_Vorticity-Enhanced_Physics-Informed_Neural_Network_with_Lo/review|A Vorticity-Enhanced Physics-Informed Neural Network with Logarithmic Reynolds E]] — score: 4.0
+- [[papers/1127_Accelerating_PDE_Solvers_with_Equation-Recast_Neural_Operato/review|Accelerating PDE Solvers with Equation-Recast Neural Operator Preconditioning]] — score: 4.0
+- [[papers/1128_Adaptive_tumor_growth_forecasting_via_neural__universal_ODEs/review|Adaptive tumor growth forecasting via neural & universal ODEs]] — score: 4.0
+- [[papers/1130_Adversarial_Vulnerabilities_in_Neural_Operator_Digital_Twins/review|Adversarial Vulnerabilities in Neural Operator Digital Twins: Gradient-Free Atta]] — score: 4.0
+- [[papers/1131_AgenticSciML_Collaborative_Multi-Agent_Systems_for_Emergent/review|AgenticSciML: Collaborative Multi-Agent Systems for Emergent Discovery in Scient]] — score: 4.0
+- [[papers/1132_AI-Accelerated_Operator_Learning_Framework_for_Rarefied_Micr/review|AI-Accelerated Operator Learning Framework for Rarefied Microflows]] — score: 4.0
+- [[papers/1133_AI-driven_adaptive_vibration_control_in_smart_plate_systems/review|AI-driven adaptive vibration control in smart plate systems: a sustainable appro]] — score: 4.0
+- [[papers/1134_Algorithms_and_Scientific_Software_for_Quasi-Monte_Carlo_Fas/review|Algorithms and Scientific Software for Quasi-Monte Carlo, Fast Gaussian Process ]] — score: 4.0
+- [[papers/1135_Amalgamation_of_Physics-Informed_Neural_Network_and_LBM_for/review|Amalgamation of Physics-Informed Neural Network and LBM for the Prediction of Un]] — score: 4.0
+- [[papers/1136_AMORE_Adaptive_Multi-Output_Operator_Network_for_Stiff_Chemi/review|AMORE: Adaptive Multi-Output Operator Network for Stiff Chemical Kinetics]] — score: 4.0
+- [[papers/1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv/review|An Attention-based Spatio-Temporal Neural Operator for Evolving Physics]] — score: 4.0
+- [[papers/1139_Applications_of_physics-informed_scientific_machine_learning/review|Applications of physics-informed scientific machine learning in subsurface scien]] — score: 4.0
+- [[papers/1140_Applications_of_Scientific_Machine_Learning_for_the_Analysis/review|Applications of Scientific Machine Learning for the Analysis of Functionally Gra]] — score: 4.0
+- [[papers/1141_Are_Deep_Learning_Based_Hybrid_PDE_Solvers_Reliable_Why_Trai/review|Are Deep Learning Based Hybrid PDE Solvers Reliable? Why Training Paradigms and ]] — score: 4.0
+- [[papers/1142_ArGEnT_Arbitrary_Geometry-encoded_Transformer_for_Operator_L/review|ArGEnT: Arbitrary Geometry-encoded Transformer for Operator Learning]] — score: 4.0
+- [[papers/1143_ATHENA_Agentic_Team_for_Hierarchical_Evolutionary_Numerical/review|ATHENA: Agentic Team for Hierarchical Evolutionary Numerical Algorithms]] — score: 4.0
+- [[papers/1144_ATLAS__Adaptive_Self-Evolutionary_Research_Agent_with_Task-D/review|ATLAS : Adaptive Self-Evolutionary Research Agent with Task-Distributed Multi-LL]] — score: 4.0
+- [[papers/1145_Automated_Translation_and_Accelerated_Solving_of_Differentia/review|Automated Translation and Accelerated Solving of Differential Equations on Multi]] — score: 4.0
+- [[papers/1147_Bayesian_Physics_Informed_Neural_Networks_for_Reliable_Trans/review|Bayesian Physics Informed Neural Networks for Reliable Transformer Prognostics]] — score: 4.0
+- [[papers/1148_Benchmarking_Scientific_Machine_Learning_Models_for_Air_Qual/review|Benchmarking Scientific Machine Learning Models for Air Quality Data]] — score: 4.0
+- [[papers/1150_Bridging_Physics_and_Data_in_Metal_Powder_Bed_Fusion_with_Sc/review|Bridging Physics and Data in Metal Powder Bed Fusion with Scientific Machine Lea]] — score: 4.0
+- [[papers/1151_BSTModelKitjl_A_Julia_Package_for_Constructing_Solving_and_A/review|BSTModelKit.jl: A Julia Package for Constructing, Solving, and Analyzing Biochem]] — score: 4.0
+- [[papers/1152_BubbleOKAN_A_Physics-Informed_Interpretable_Neural_Operator/review|BubbleOKAN: A Physics-Informed Interpretable Neural Operator for High-Frequency ]] — score: 4.0
+- [[papers/1153_BumpNet_A_Sparse_MLP_Framework_for_Learning_PDE_Solutions/review|BumpNet: A Sparse MLP Framework for Learning PDE Solutions]] — score: 4.0
+- [[papers/1156_Combining_physics-based_and_data-driven_models_advancing_the/review|Combining physics-based and data-driven models: advancing the frontiers of resea]] — score: 4.0
+- [[papers/1157_Comparing_Physics-Informed_and_Neural_ODE_Approaches_for_Mod/review|Comparing Physics-Informed and Neural ODE Approaches for Modeling Nonlinear Biol]] — score: 4.0
+- [[papers/1161_Convolutional_versus_graph-based_surrogate_models_for_inter-/review|Convolutional versus graph-based surrogate models for inter-farm wake prediction]] — score: 4.0
+- [[papers/1162_Convolutional-neural-operator-based_transfer_learning_for_so/review|Convolutional-neural-operator-based transfer learning for solving PDEs]] — score: 4.0
+- [[papers/1163_CoolPINNs_A_Physics-informed_Neural_Network_Modeling_of_Acti/review|CoolPINNs: A Physics-informed Neural Network Modeling of Active Cooling in Vascu]] — score: 4.0
+- [[papers/1164_Correction_Neurorobotics_for_automotive_manufacturing_indust/review|Correction: Neurorobotics for automotive manufacturing industry in era of embodi]] — score: 4.0
+- [[papers/1166_Data-Efficient_Inference_of_Neural_Fluid_Fields_via_SciML_Fo/review|Data-Efficient Inference of Neural Fluid Fields via SciML Foundation Model]] — score: 4.0
+- [[papers/1168_Data-Efficient_Time-Dependent_PDE_Surrogates_Graph_Neural_Si/review|Data-Efficient Time-Dependent PDE Surrogates: Graph Neural Simulators vs. Neural]] — score: 4.0
+- [[papers/1169_Data-Free_PINNs_for_Compressible_Flows_Mitigating_Spectral_B/review|Data-Free PINNs for Compressible Flows: Mitigating Spectral Bias and Gradient Pa]] — score: 4.0
+- [[papers/1171_Deep_Generative_Models_that_Solve_PDEs_Distributed_Computing/review|Deep Generative Models that Solve PDEs: Distributed Computing for Training Large]] — score: 4.0
+- [[papers/1172_Deep_learning_driven_uncertainty_quantification_analysis_for/review|Deep learning driven uncertainty quantification analysis for combustion modeling]] — score: 4.0
+- [[papers/1173_Deep_Learning_in_Geotechnical_Engineering_A_Critical_Assessm/review|Deep Learning in Geotechnical Engineering: A Critical Assessment of PINNs and Op]] — score: 4.0
+- [[papers/1174_Deep_Neural_ODE_Operator_Networks_for_PDEs/review|Deep Neural ODE Operator Networks for PDEs]] — score: 4.0
+- [[papers/1175_Deep_set_based_operator_learning_with_uncertainty_quantifica/review|Deep set based operator learning with uncertainty quantification]] — score: 4.0
+- [[papers/1176_DeepONet-accelerated_Bayesian_inversion_for_moving_boundary/review|DeepONet-accelerated Bayesian inversion for moving boundary problems]] — score: 4.0
+- [[papers/1177_Deflation-PINNs_Learning_Multiple_Solutions_for_PDEs_and_Lan/review|Deflation-PINNs: Learning Multiple Solutions for PDEs and Landau-de Gennes]] — score: 4.0
+- [[papers/1178_Designing_Preconditioners_for_SGD_Local_Conditioning_Noise_F/review|Designing Preconditioners for SGD: Local Conditioning, Noise Floors, and Basin S]] — score: 4.0
+- [[papers/1179_Development_of_physics-informed_machine_learning_methods_for/review|Development of physics-informed machine learning methods for structural analysis]] — score: 4.0
+- [[papers/1180_Differentiable_Simulator_For_Dynamic__Stochastic_Optimal_Gas/review|Differentiable Simulator For Dynamic & Stochastic Optimal Gas & Power Flows]] — score: 4.0
+- [[papers/1181_Differential_elimination_for_dynamical_models_via_projection/review|Differential elimination for dynamical models via projections with applications ]] — score: 4.0
+- [[papers/1182_Diffusion_models_with_physics-guided_inference_for_solving_p/review|Diffusion models with physics-guided inference for solving partial differential ]] — score: 4.0
+- [[papers/1184_Discontinuous_Galerkin_finite_element_operator_network_for_s/review|Discontinuous Galerkin finite element operator network for solving non-smooth PD]] — score: 4.0
+- [[papers/1185_Distribution-Free_Uncertainty-Aware_Virtual_Sensing_via_Conf/review|Distribution-Free Uncertainty-Aware Virtual Sensing via Conformalized Neural Ope]] — score: 4.0
+- [[papers/1186_Distributional_Offline_Continuous-Time_Reinforcement_Learnin/review|Distributional Offline Continuous-Time Reinforcement Learning with Neural Physic]] — score: 4.0
+- [[papers/1187_DPNO_A_Dual_Path_Architecture_For_Neural_Operator/review|DPNO: A Dual Path Architecture For Neural Operator]] — score: 4.0
+- [[papers/1188_Effective_Latent_Differential_Equation_Models_via_Attention/review|Effective Latent Differential Equation Models via Attention and Multiple Shootin]] — score: 4.0
+- [[papers/1190_Eigenspectrum_Analysis_of_Neural_Networks_without_Aspect_Rat/review|Eigenspectrum Analysis of Neural Networks without Aspect Ratio Bias]] — score: 4.0
+- [[papers/1193_Enhancing_material_behavior_discovery_using_embedding-orient/review|Enhancing material behavior discovery using embedding-oriented Physically-Guided]] — score: 4.0
+- [[papers/1194_Ensemble_models_outperform_single_model_uncertainties_and_pr/review|Ensemble models outperform single model uncertainties and predictions for operat]] — score: 4.0
+- [[papers/1196_Equation_identification_for_fluid_flows_via_physics-informed/review|Equation identification for fluid flows via physics-informed neural networks]] — score: 4.0
+- [[papers/1200_Fast_and_Generalizable_parameter-embedded_Neural_Operators_f/review|Fast and Generalizable parameter-embedded Neural Operators for Lithium-Ion Batte]] — score: 4.0
+- [[papers/1201_Federated_scientific_machine_learning_for_approximating_func/review|Federated scientific machine learning for approximating functions and solving di]] — score: 4.0
+- [[papers/1202_FEDONet__Fourier-Embedded_DeepONet_for_Spectrally_Accurate_O/review|FEDONet : Fourier-Embedded DeepONet for Spectrally Accurate Operator Learning]] — score: 4.0
+- [[papers/1203_Finding_geodesics_with_the_Deep_Ritz_method/review|Finding geodesics with the Deep Ritz method]] — score: 4.0
+- [[papers/1204_Finite_Element_Eigenfunction_Network_FEENet_A_Hybrid_Framewo/review|Finite Element Eigenfunction Network (FEENet): A Hybrid Framework for Solving PD]] — score: 4.0
+- [[papers/1205_Fourier_Neural_Operators_for_Non-Markovian_ProcessesApproxim/review|Fourier Neural Operators for Non-Markovian Processes:Approximation Theorems and ]] — score: 4.0
+- [[papers/1206_Fracture_Analysis_of_Functionally_Graded_Plates_under_Thermo/review|Fracture Analysis of Functionally Graded Plates under Thermo-Mechanical Loading ]] — score: 4.0
+- [[papers/1208_From_LIF_to_QIF_Toward_Differentiable_Spiking_Neurons_for_Sc/review|From LIF to QIF: Toward Differentiable Spiking Neurons for Scientific Machine Le]] — score: 4.0
+- [[papers/1209_Generalization_Bounds_and_Statistical_Guarantees_for_Multi-T/review|Generalization Bounds and Statistical Guarantees for Multi-Task and Multiple Ope]] — score: 4.0
+- [[papers/1210_Generalization_Bounds_for_Physics-Informed_Neural_Networks_f/review|Generalization Bounds for Physics-Informed Neural Networks for the Incompressibl]] — score: 4.0
+- [[papers/1211_Geometry_Matters_Benchmarking_Scientific_ML_Approaches_for_F/review|Geometry Matters: Benchmarking Scientific ML Approaches for Flow Prediction arou]] — score: 4.0
+- [[papers/1212_Global_physics-informed_neural_networks_GPINNs_from_local_po/review|Global physics-informed neural networks (GPINNs): from local point-wise constrai]] — score: 4.0
+- [[papers/1213_Goal_oriented_error_estimation_for_adaptive_sampling_of_PINN/review|Goal oriented error estimation for adaptive sampling of PINNS]] — score: 4.0
+- [[papers/1214_GREENKAN_Structured_Spatiotemporal_Green-Function_Neural_Ope/review|GREENKAN: Structured Spatiotemporal Green-Function Neural Operators with Interpr]] — score: 4.0
+- [[papers/1215_How_to_Avoid_Trivial_Solutions_in_Physics-Informed_Neural_Ne/review|How to Avoid Trivial Solutions in Physics-Informed Neural Networks]] — score: 4.0
+- [[papers/1216_Hybrid_DeepONet_Architectures_for_Porous_Media_Flow_Simulati/review|Hybrid DeepONet Architectures for Porous Media Flow Simulation]] — score: 4.0
+- [[papers/1217_Hybrid_DeepONet_Surrogates_for_Multiphase_Flow_in_Porous_Med/review|Hybrid DeepONet Surrogates for Multiphase Flow in Porous Media]] — score: 4.0
+- [[papers/1218_Hybrid_Fourier_Neural_Operator_for_Surrogate_Modeling_of_Las/review|Hybrid Fourier Neural Operator for Surrogate Modeling of Laser Processing with a]] — score: 4.0
+- [[papers/1219_Hybrid_Iterative_Solvers_with_Geometry-Aware_Neural_Precondi/review|Hybrid Iterative Solvers with Geometry-Aware Neural Preconditioners for Parametr]] — score: 4.0
+- [[papers/1220_Improving_the_performance_of_Stein_variational_inference_thr/review|Improving the performance of Stein variational inference through extreme sparsif]] — score: 4.0
+- [[papers/1221_Introduction_to_optimization_methods_for_training_SciML_mode/review|Introduction to optimization methods for training SciML models]] — score: 4.0
+- [[papers/1222_Is_Disaggregation_possible_for_HPC_Cognitive_Simulation/review|Is Disaggregation possible for HPC Cognitive Simulation?]] — score: 4.0
+- [[papers/1224_Latent_Twins/review|Latent Twins]] — score: 4.0
+- [[papers/1225_Lattice-Boltzmann-Driven_Physics-Informed_Neural_Networks_fo/review|Lattice-Boltzmann-Driven Physics-Informed Neural Networks for Droplet Wettabilit]] — score: 4.0
+- [[papers/1226_Learning_Data-Efficient_and_Generalizable_Neural_Operators_v/review|Learning Data-Efficient and Generalizable Neural Operators via Fundamental Physi]] — score: 4.0
+- [[papers/1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At/review|Learning Neural PDE Solvers with Parameter-Guided Channel Attention]] — score: 4.0
+- [[papers/1228_Learning_Physical_Models_that_Can_Respect_Conservation_Laws/review|Learning Physical Models that Can Respect Conservation Laws]] — score: 4.0
+- [[papers/1229_Learning_Plasma_Dynamics_and_Robust_Rampdown_Trajectories_wi/review|Learning Plasma Dynamics and Robust Rampdown Trajectories with Predict-First Exp]] — score: 4.0
+- [[papers/1230_Learning_Rarefied_Gas_Dynamics_with_Physics-Enforced_Neural/review|Learning Rarefied Gas Dynamics with Physics-Enforced Neural Networks]] — score: 4.0
+- [[papers/1231_Learning_to_Control_PDEs_with_Differentiable_Predictive_Cont/review|Learning to Control PDEs with Differentiable Predictive Control and Time-Integra]] — score: 4.0
+- [[papers/1233_Leveraging_Hamilton-Jacobi_PDEs_with_time-dependent_Hamilton/review|Leveraging Hamilton-Jacobi PDEs with time-dependent Hamiltonians for continual s]] — score: 4.0
+- [[papers/1234_Leveraging_physics-informed_neural_networks_PINNs_for_scalab/review|Leveraging physics-informed neural networks (PINNs) for scalable bioprocess pred]] — score: 4.0
+- [[papers/1235_Leveraging_viscous_Hamilton-Jacobi_PDEs_for_uncertainty_quan/review|Leveraging viscous Hamilton-Jacobi PDEs for uncertainty quantification in scient]] — score: 4.0
+- [[papers/1236_Lie_Generator_Networks_for_Nonlinear_Partial_Differential_Eq/review|Lie Generator Networks for Nonlinear Partial Differential Equations]] — score: 4.0
+- [[papers/1237_Linear-Nonlinear_Fusion_Neural_Operator_for_Partial_Differen/review|Linear-Nonlinear Fusion Neural Operator for Partial Differential Equations]] — score: 4.0
+- [[papers/1238_Lotka-Sharpe_Neural_Operators_for_Control_of_Population_PDEs/review|Lotka-Sharpe Neural Operators for Control of Population PDEs]] — score: 4.0
+- [[papers/1239_Low-rank_adaptive_physics-informed_HyperDeepONets_for_solvin/review|Low-rank adaptive physics-informed HyperDeepONets for solving differential equat]] — score: 4.0
+- [[papers/1240_LUMOS_Democratizing_SciML_Workflows_with_L0-Regularized_Lear/review|LUMOS: Democratizing SciML Workflows with L0-Regularized Learning for Unified Fe]] — score: 4.0
+- [[papers/1241_Machine_Learning_and_Deep_Learning_Approaches_in_Thermal_Rem/review|Machine Learning and Deep Learning Approaches in Thermal Remote Sensing: A Syste]] — score: 4.0
+- [[papers/1242_Machine_Learning_for_Naval_Architecture_Ocean_and_Marine_Eng/review|Machine Learning for Naval Architecture, Ocean and Marine Engineering]] — score: 4.0
+- [[papers/1245_Model_Balancing_Helps_Low-data_Training_and_Fine-tuning/review|Model Balancing Helps Low-data Training and Fine-tuning]] — score: 4.0
+- [[papers/1246_Modeling_chaotic_Lorenz_ODE_System_using_Scientific_Machine/review|Modeling chaotic Lorenz ODE System using Scientific Machine Learning]] — score: 4.0
+- [[papers/1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and/review|Modeling Partially Observed Nonlinear Dynamical Systems and Efficient Data Assim]] — score: 4.0
+- [[papers/1250_Modern_Efficient_and_Differentiable_Transport_Equation_Model/review|Modern, Efficient, and Differentiable Transport Equation Models using JAX: Appli]] — score: 4.0
+- [[papers/1252_Morphology-_Noise-_and_Resolution-Robust_Ultrasound_Elastici/review|Morphology-, Noise-, and Resolution-Robust Ultrasound Elasticity Imaging with Fo]] — score: 4.0
+- [[papers/1253_MPFBench_A_Large_Scale_Dataset_for_SciML_of_Multi-Phase-Flow/review|MPFBench: A Large Scale Dataset for SciML of Multi-Phase-Flows: Droplet and Bubb]] — score: 4.0
+- [[papers/1254_Multimodal_Neural_Operators_for_Real-Time_Biomechanical_Mode/review|Multimodal Neural Operators for Real-Time Biomechanical Modelling of Traumatic B]] — score: 4.0
+- [[papers/1255_Multimodal_Scientific_Learning_Beyond_Diffusions_and_Flows/review|Multimodal Scientific Learning Beyond Diffusions and Flows]] — score: 4.0
+- [[papers/1258_Muon_with_Spectral_Guidance_Efficient_Optimization_for_Scien/review|Muon with Spectral Guidance: Efficient Optimization for Scientific Machine Learn]] — score: 4.0
+- [[papers/1259_MyCrunchGPT_A_chatGPT_assisted_framework_for_scientific_mach/review|MyCrunchGPT: A chatGPT assisted framework for scientific machine learning]] — score: 4.0
+- [[papers/1260_Neural_Measures_for_learning_distributions_of_Random_PDEs/review|Neural Measures for learning distributions of Random PDEs]] — score: 4.0
+- [[papers/1262_Neural_Network-Enhanced_Disease_Spread_Dynamics_Over_Time_an/review|Neural Network-Enhanced Disease Spread Dynamics Over Time and Space]] — score: 4.0
+- [[papers/1263_Neural_Operators_for_Power_Systems_A_Physics-Informed_Framew/review|Neural Operators for Power Systems: A Physics-Informed Framework for Modeling Po]] — score: 4.0
+- [[papers/1264_NeuralUQ_A_comprehensive_library_for_uncertainty_quantificat/review|NeuralUQ: A comprehensive library for uncertainty quantification in neural diffe]] — score: 4.0
+- [[papers/1268_OkadaTorch_A_Differentiable_Programming_of_Okada_Model_to_Ca/review|OkadaTorch: A Differentiable Programming of Okada Model to Calculate Displacemen]] — score: 4.0
+- [[papers/1269_On_Neural_Scaling_Laws_for_Weather_Emulation_through_Continu/review|On Neural Scaling Laws for Weather Emulation through Continual Training]] — score: 4.0
+- [[papers/1270_On_the_definition_and_importance_of_interpretability_in_scie/review|On the definition and importance of interpretability in scientific machine learn]] — score: 4.0
+- [[papers/1271_On_Training_Derivative-Constrained_Neural_Networks/review|On Training Derivative-Constrained Neural Networks]] — score: 4.0
+- [[papers/1272_Optimising_pandemic_response_through_vaccination_strategies/review|Optimising pandemic response through vaccination strategies using neural network]] — score: 4.0
+- [[papers/1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network/review|Optimizing the Optimizer for Physics-Informed Neural Networks and Kolmogorov-Arn]] — score: 4.0
+- [[papers/1275_Performance_Assessment_on_Neural_Operator_Surrogate_Models_F/review|Performance Assessment on Neural Operator Surrogate Models For Porous Media Flow]] — score: 4.0
+- [[papers/1276_Performance_of_Neural_and_Polynomial_Operator_Surrogates/review|Performance of Neural and Polynomial Operator Surrogates]] — score: 4.0
+- [[papers/1277_Physics-constrained_polynomial_chaos_expansion_for_scientifi/review|Physics-constrained polynomial chaos expansion for scientific machine learning a]] — score: 4.0
+- [[papers/1278_Physics-Guided_Transformer_PGT_Physics-Aware_Attention_Mecha/review|Physics-Guided Transformer (PGT): Physics-Aware Attention Mechanism for PINNs]] — score: 4.0
+- [[papers/1279_Physics-informed_deep_operator_network_for_traffic_state_est/review|Physics-informed deep operator network for traffic state estimation]] — score: 4.0
+- [[papers/1281_Physics-Informed_Operator_Learning_for_Hemodynamic_Modeling/review|Physics-Informed Operator Learning for Hemodynamic Modeling]] — score: 4.0
+- [[papers/1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S/review|Physics-Informed Time-Integrated DeepONet: Temporal Tangent Space Operator Learn]] — score: 4.0
+- [[papers/1283_Physiologically_Informed_Deep_Learning_A_Multi-Scale_Framewo/review|Physiologically Informed Deep Learning: A Multi-Scale Framework for Next-Generat]] — score: 4.0
+- [[papers/1285_PICS_A_Partition-of-unity_Information-geometric_Certified_So/review|PICS: A Partition-of-unity Information-geometric Certified Solver for Coupled Pa]] — score: 4.0
+- [[papers/1286_PINNs_for_Stochastic_Dynamics_Modeling_Brownian_Motion_via_V/review|PINNs for Stochastic Dynamics: Modeling Brownian Motion via Verlet Integration]] — score: 4.0
+- [[papers/1287_PINNs_in_PDE_Constrained_Optimal_Control_Problems_Direct_vs/review|PINNs in PDE Constrained Optimal Control Problems: Direct vs Indirect Methods]] — score: 4.0
+- [[papers/1288_PIP2_Net_Physics-informed_Partition_Penalty_Deep_Operator_Ne/review|PIP$^2$ Net: Physics-informed Partition Penalty Deep Operator Network]] — score: 4.0
+- [[papers/1289_PO-CKANPhysics_Informed_Deep_Operator_Kolmogorov_Arnold_Netw/review|PO-CKAN:Physics Informed Deep Operator Kolmogorov Arnold Networks with Chunk Rat]] — score: 4.0
+- [[papers/1290_Polynomial_Chaos_Expansion_for_Operator_Learning/review|Polynomial Chaos Expansion for Operator Learning]] — score: 4.0
+- [[papers/1291_Position_Optimization_in_SciML_Should_Employ_the_Function_Sp/review|Position: Optimization in SciML Should Employ the Function Space Geometry]] — score: 4.0
+- [[papers/1293_Predictor-Based_Output-Feedback_Control_of_Linear_Systems_wi/review|Predictor-Based Output-Feedback Control of Linear Systems with Time-Varying Inpu]] — score: 4.0
+- [[papers/1294_Push_Concurrent_Probabilistic_Programming_for_Bayesian_Deep/review|Push: Concurrent Probabilistic Programming for Bayesian Deep Learning]] — score: 4.0
+- [[papers/1295_PVD-ONet_A_Multi-scale_Neural_Operator_Method_for_Singularly/review|PVD-ONet: A Multi-scale Neural Operator Method for Singularly Perturbed Boundary]] — score: 4.0
+- [[papers/1296_Quantification_of_Uncertainty_and_Its_Propagation_in_Seismic/review|Quantification of Uncertainty and Its Propagation in Seismic Velocity Structure ]] — score: 4.0
+- [[papers/1297_RAMS_Residual-based_adversarial-gradient_moving_sample_metho/review|RAMS: Residual‐Based Adversarial‐Gradient Moving Sample Method for Scientific Ma]] — score: 4.0
+- [[papers/1299_Real-time_control_of_multiphase_processes_with_learned_opera/review|Real-time control of multiphase processes with learned operators]] — score: 4.0
+- [[papers/1300_ReBaNO_Reduced_Basis_Neural_Operator_Mitigating_Generalizati/review|ReBaNO: Reduced Basis Neural Operator Mitigating Generalization Gaps and Achievi]] — score: 4.0
+- [[papers/1302_ReservoirComputingjl_An_Efficient_and_Modular_Library_for_Re/review|ReservoirComputing.jl: An Efficient and Modular Library for Reservoir Computing ]] — score: 4.0
+- [[papers/1303_Resolution-Independent_Machine_Learning_Heat_Flux_Closure_fo/review|Resolution-Independent Machine Learning Heat Flux Closure for ICF Plasmas]] — score: 4.0
+- [[papers/1304_Revisiting_Conservativeness_in_Fluid_Dynamics_Failure_of_Non/review|Revisiting Conservativeness in Fluid Dynamics: Failure of Non-Conservative PINNs]] — score: 4.0
+- [[papers/1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System/review|RHYME-XT: A Neural Operator for Spatiotemporal Control Systems]] — score: 4.0
+- [[papers/1306_Robust_Parameter_and_State_Estimation_in_Multiscale_Neuronal/review|Robust Parameter and State Estimation in Multiscale Neuronal Systems Using Physi]] — score: 4.0
+- [[papers/1307_Robust_stabilization_of_hyperbolic_PDE-ODE_systems_via_Neura/review|Robust stabilization of hyperbolic PDE-ODE systems via Neural Operator-approxima]] — score: 4.0
+- [[papers/1308_Sampling-Horizon_Neural_Operator_Predictors_for_Nonlinear_Co/review|Sampling-Horizon Neural Operator Predictors for Nonlinear Control under Delayed ]] — score: 4.0
+- [[papers/1309_SciML_Agents_Write_the_Solver_Not_the_Solution/review|SciML Agents: Write the Solver, Not the Solution]] — score: 4.0
+- [[papers/1318_Semi-Explicit_Neural_DAEs_Learning_Long-Horizon_Dynamical_Sy/review|Semi-Explicit Neural DAEs: Learning Long-Horizon Dynamical Systems with Algebrai]] — score: 4.0
+- [[papers/1319_Signal_Enhancement_for_Magnetic_Navigation_Challenge_Problem/review|Signal Enhancement for Magnetic Navigation Challenge Problem]] — score: 4.0
+- [[papers/1320_Simple_yet_Effective_Low-Rank_Spatial_Attention_for_Neural_O/review|Simple yet Effective: Low-Rank Spatial Attention for Neural Operators]] — score: 4.0
+- [[papers/1321_SIMR-NO_A_Spectrally-Informed_Multi-Resolution_Neural_Operat/review|SIMR-NO: A Spectrally-Informed Multi-Resolution Neural Operator for Turbulent Fl]] — score: 4.0
+- [[papers/1323_Speeding_up_and_reducing_memory_usage_for_scientific_machine/review|Speeding up and reducing memory usage for scientific machine learning via mixed ]] — score: 4.0
+- [[papers/1324_Spiking_Neural_Operators_for_Scientific_Machine_Learning/review|Spiking Neural Operators for Scientific Machine Learning]] — score: 4.0
+- [[papers/1325_Subject-Specific_Low-Field_MRI_Synthesis_via_a_Neural_Operat/review|Subject-Specific Low-Field MRI Synthesis via a Neural Operator]] — score: 4.0
+- [[papers/1326_SuperBench_A_Super-Resolution_Benchmark_Dataset_for_Scientif/review|SuperBench: A Super-Resolution Benchmark Dataset for Scientific Machine Learning]] — score: 4.0
+- [[papers/1327_Surrogate_Modeling_for_Neutron_Transport_A_Neural_Operator_A/review|Surrogate Modeling for Neutron Transport: A Neural Operator Approach]] — score: 4.0
+- [[papers/1329_Symbolic--KAN_Kolmogorov-Arnold_Networks_with_Discrete_Symbo/review|Symbolic--KAN: Kolmogorov-Arnold Networks with Discrete Symbolic Structure for I]] — score: 4.0
+- [[papers/1330_Symbolic-Numeric_Integration_of_Univariate_Expressions_based/review|Symbolic-Numeric Integration of Univariate Expressions based on Sparse Regressio]] — score: 4.0
+- [[papers/1331_Tackling_multiphysics_problems_via_finite_element-guided_phy/review|Tackling multiphysics problems via finite element-guided physics-informed operat]] — score: 4.0
+- [[papers/1332_Towards_Universal_Solvers_Using_PGD_Attack_in_Active_Learnin/review|Towards Universal Solvers: Using PGD Attack in Active Learning to Increase Gener]] — score: 4.0
+- [[papers/1333_Transcending_Sparse_Measurement_Limits_Operator-Learning-Dri/review|Transcending Sparse Measurement Limits: Operator-Learning-Driven Data Super-Reso]] — score: 4.0
+- [[papers/1334_Translation_Invariance_of_Neural_Operators_for_the_FitzHugh-/review|Translation Invariance of Neural Operators for the FitzHugh-Nagumo Model]] — score: 4.0
+- [[papers/1335_Two_Teachers_Better_Than_One_Hardware-Physics_Co-Guided_Dist/review|Two Teachers Better Than One: Hardware-Physics Co-Guided Distributed Scientific ]] — score: 4.0
+- [[papers/1336_Uni-Flow_a_unified_autoregressive-diffusion_model_for_comple/review|Uni-Flow: a unified autoregressive-diffusion model for complex multiscale flows]] — score: 4.0
+- [[papers/1337_Unifying_and_extending_Diffusion_Models_through_PDEs_for_sol/review|Unifying and extending Diffusion Models through PDEs for solving Inverse Problem]] — score: 4.0
+- [[papers/1338_Universal_Differential_Equations_for_Scientific_Machine_Lear/review|Universal Differential Equations for Scientific Machine Learning of Node-Wise Ba]] — score: 4.0
+- [[papers/1339_Using_Deep_Operators_to_Create_Spatio-temporal_Surrogates_fo/review|Using Deep Operators to Create Spatio-temporal Surrogates for Dynamical Systems ]] — score: 4.0
+- [[papers/1340_Using_Neural_Implicit_Flow_To_Represent_Latent_Dynamics_Of_C/review|Using Neural Implicit Flow To Represent Latent Dynamics Of Canonical Systems]] — score: 4.0
+- [[papers/1341_Using_Uncertainty_Quantification_to_Characterize_and_Improve/review|Using Uncertainty Quantification to Characterize and Improve Out-of-Domain Learn]] — score: 4.0
+- [[papers/1342_Utilising_a_learned_forward_operator_in_the_inverse_problem/review|Utilising a learned forward operator in the inverse problem of photoacoustic tom]] — score: 4.0
+- [[papers/1343_Vector-Valued_Reproducing_Kernel_Banach_Spaces_for_Neural_Ne/review|Vector-Valued Reproducing Kernel Banach Spaces for Neural Networks and Operators]] — score: 4.0
+- [[papers/1345_Visualizing_the_loss_landscapes_of_physics-informed_neural_n/review|Visualizing the loss landscapes of physics-informed neural networks]] — score: 4.0
+- [[papers/1346_What_You_See_is_Not_What_You_Get_Neural_Partial_Differential/review|What You See is Not What You Get: Neural Partial Differential Equations and The ]] — score: 4.0
+- [[papers/1347_Zeroth-Order_SciML_Non-intrusive_Integration_of_Scientific_S/review|Zeroth-Order SciML: Non-intrusive Integration of Scientific Software with Deep L]] — score: 4.0
+- [[papers/1167_Data-efficient_operator_learning_for_solving_high_Mach_numbe/review|Data-efficient operator learning for solving high Mach number fluid flow problem]] — score: 3.0
+- [[papers/1189_Efficiently_training_SciML_models_with_derivative-informed_t/review|Efficiently training SciML models with derivative-informed training data using o]] — score: 3.0
+- [[papers/1261_Neural_Network_Solutions_for_First-Order_Differential_Equati/review|Neural Network Solutions for First-Order Differential Equations: A Physics-Infor]] — score: 3.0
+- [[papers/1292_Possibility_Theory_Quantification_in_Human_Capital_Managemen/review|Possibility Theory Quantification in Human Capital Management: A Scientific Mach]] — score: 3.0

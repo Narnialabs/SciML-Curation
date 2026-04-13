@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Low-rank adaptive physics-informed HyperDeepONets for solving differential equations</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/font-kopub/1.0/kopubdotum.css">
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]}};</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'KoPub Dotum', 'KoPubDotumMedium', -apple-system, 'Noto Sans KR', sans-serif; max-width: 820px; margin: 0 auto; padding: 2rem 1.5rem; line-height: 1.7; color: #333; background: #f0f2f5; }
+h1 { font-size: 1.4rem; color: #1a1a2e; border-bottom: 3px solid #D63423; padding-bottom: 0.5rem; margin-bottom: 1rem; }
+h2 { font-size: 1.1rem; color: #D63423; margin: 0 0 0.6rem; padding: 0; border: none; }
+h3 { font-size: 1rem; color: #333; margin: 0.8rem 0 0.4rem; }
+p { margin: 0.4rem 0; font-size: 0.93rem; }
+blockquote { border-left: 4px solid #D63423; margin: 0.8rem 0; padding: 0.6rem 1rem; background: #f0f4f8; border-radius: 0 8px 8px 0; font-size: 0.88rem; color: #555; }
+ul, ol { margin: 0.4rem 0 0.4rem 1.5rem; }
+li { margin: 0.2rem 0; font-size: 0.93rem; }
+.section-box { background: white; border-radius: 12px; padding: 1.2rem 1.5rem; margin-bottom: 1rem; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+table { border-collapse: collapse; margin: 0.5rem 0; font-size: 0.85rem; width: 100%; }
+th, td { border: 1px solid #e0e0e0; padding: 6px 12px; text-align: left; }
+th { background: #D63423; color: white; font-weight: 600; font-size: 0.82rem; }
+tr:nth-child(even) { background: #f8f9fa; }
+td:last-child { text-align: center; font-weight: 600; color: #D63423; }
+.eval-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0; }
+.eval-badge { background: #FEF0EF; color: #A62018; padding: 0.2rem 0.7rem; border-radius: 14px; font-size: 0.8rem; font-weight: 600; }
+.essence-box { border: 2px solid #8B1A1A; border-radius: 10px; padding: 1rem 1.2rem; margin: 0.8rem 0; background: #FDF8F8; }
+.essence-box h2 { color: #8B1A1A; margin: 0 0 0.5rem; border: none; padding: 0; }
+code { background: #e8edf3; padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.85rem; }
+img { max-width: min(100%, 700px); border: 1px solid #e8e8e8; border-radius: 8px; margin: 0.8rem auto; display: block; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 0.5rem 0; }
+strong { color: #1a1a2e; }
+a { color: #A62018; }
+.back { margin-top: 1.5rem; padding: 0.8rem 0; border-top: 2px solid #e0e0e0; }
+.back a { font-weight: 600; text-decoration: none; }
+.back a:hover { text-decoration: underline; }
+.connections-box { background: white; border-radius: 12px; padding: 1.2rem 1.5rem; margin: 1.2rem 0; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+.connections-box h2 { color: #D63423; margin: 0 0 0.8rem; border: none; padding: 0; font-size: 1.05rem; }
+.conn-item { border-left: 3px solid #ddd; padding: 0.6rem 0 0.6rem 1rem; margin-bottom: 0.6rem; }
+.conn-item.alternative { border-left-color: #3B82F6; }
+.conn-item.extension { border-left-color: #10B981; }
+.conn-item.foundation { border-left-color: #8B5CF6; }
+.conn-item.counterpoint { border-left-color: #F59E0B; }
+.conn-item.application { border-left-color: #EF4444; }
+.conn-type { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #888; margin-bottom: 0.15rem; }
+.conn-item.alternative .conn-type { color: #3B82F6; }
+.conn-item.extension .conn-type { color: #10B981; }
+.conn-item.foundation .conn-type { color: #8B5CF6; }
+.conn-item.counterpoint .conn-type { color: #F59E0B; }
+.conn-item.application .conn-type { color: #EF4444; }
+.conn-title { font-size: 0.9rem; font-weight: 600; }
+.conn-title a { color: #1a1a2e; text-decoration: none; }
+.conn-title a:hover { color: #D63423; text-decoration: underline; }
+.conn-reason { font-size: 0.85rem; color: #555; margin-top: 0.15rem; }
+.review-fig { text-align: center; margin: 1.5rem 0; padding: 1rem; background: #f8f9fa; border-radius: 12px; }
+.review-fig img { max-width: min(100%, 700px); border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: zoom-in; }
+.lightbox { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 9999; cursor: zoom-out; align-items: center; justify-content: center; }
+.lightbox.active { display: flex; }
+.lightbox img { max-width: 95%; max-height: 95%; object-fit: contain; border-radius: 8px; }
+.fig-caption { font-size: 0.85rem; color: #888; margin-top: 0.5rem; font-style: italic; }
+</style>
+</head>
+<body>
+<h1>Low-rank adaptive physics-informed HyperDeepONets for solving differential equations</h1>
+<blockquote><p><strong>저자</strong>: Etienne Zeudong, Elsa Cardoso-Bihlo, Alex Bihlo | <strong>날짜</strong>: 2025-07-24 | <strong>URL</strong>: <a href="https://arxiv.org/pdf/2507.18346v1" target="_blank">https://arxiv.org/pdf/2507.18346v1</a></p></blockquote>
+<hr>
+<div class="essence-box"><h2>Essence</h2>
+<div class="review-fig"><img src="figures/fig1.webp" alt="Figure 1">
+<p class="fig-caption"><em>Figure 1: Illustration of the architectures of a full HyperDeepONet (left) and of the proposed LoRA-</em></p></div>
+<p>HyperDeepONets의 매개변수 복잡성을 저감하기 위해 저랭크 적응(LoRA)을 도입한 PI-LoRA-HyperDeepONets을 제안하며, 물리정보기반 학습 설정에서 상미분방정식과 편미분방정식을 푸는 데 적용했다.</p></div>
+<div class="section-box"><h2>Motivation</h2>
+<ul>
+<li><strong>Known</strong>: HyperDeepONets는 하이퍼네트워크가 트렁크 네트(trunk net)의 가중치를 생성함으로써 DeepONet의 표현력을 향상시키지만, 트렁크 네트워크의 매개변수 수만큼 출력층이 커져 메모리와 계산 비용이 매우 높다.</li>
+<li><strong>Gap</strong>: 기존 청크(chunked) HyperDeepONets는 메모리 효율성을 개선하려 했으나 훈련 시간과 메모리 소비를 오히려 증가시키고 추가 하이퍼파라미터를 도입한다. LoRA를 통한 체계적인 매개변수 압축 방안이 부재했다.</li>
+<li><strong>Why</strong>: 물리정보기반 신경망은 연산 비용과 모드 붕괴(mode collapse) 문제가 있는 반면, 작은 데이터로도 학습 가능한 효율적인 솔루션 오퍼레이터는 수치해석 방법보다 수십 배 빠른 추론을 가능하게 하여 실시간 응용에 필수적이다.</li>
+<li><strong>Approach</strong>: 하이퍼네트워크의 출력층 가중치 행렬을 두 개의 저랭크 행렬의 곱으로 분해하는 LoRA 기법을 적용하여 훈련 가능한 매개변수를 대폭 감소시키면서 암묵적 정규화 효과를 도입했다.</li>
+</ul></div>
+<div class="section-box"><h2>Achievement</h2>
+<ul>
+<li><strong>매개변수 감소</strong>: 최대 70% 매개변수 감소 달성</li>
+<li><strong>성능 개선</strong>: 표준 HyperDeepONets 대비 예측 정확도 및 일반화 성능 일관되게 향상</li>
+<li><strong>물리정보기반 확장</strong>: 페어링된 입출력 데이터 없이 미분방정식 제약조건만으로 학습 가능</li>
+<li><strong>광범위한 검증</strong>: 상미분방정식(rigid body equations, linear advection equation, Burgers equation 등) 및 편미분방정식에서 검증됨</li>
+</ul></div>
+<div class="section-box"><h2>How</h2>
+<div class="review-fig"><img src="figures/fig1.webp" alt="Figure 1">
+<p class="fig-caption"><em>Figure 1: Illustration of the architectures of a full HyperDeepONet (left) and of the proposed LoRA-</em></p></div>
+<ul>
+<li>하이퍼네트워크 아키텍처에서 출력층 가중치 행렬 W를 W = U × V^T로 분해 (U, V는 저랭크 행렬, rank << original dimension)</li>
+<li>물리정보기반 손실함수(physics-informed loss)와 결합하여 미분방정식 잔차(residual)를 최소화</li>
+<li>DeepONet의 branch 및 trunk 네트워크 구조 유지하면서 가중치 생성 과정에서만 저랭크 분해 적용</li>
+<li>다양한 ODE/PDE 벤치마크(rigid body equations, linear advection, Burgers equation 등)에서 성능 비교</li>
+</ul></div>
+<div class="section-box"><h2>Originality</h2>
+<ul>
+<li>LoRA 기법을 대규모 언어모델 미세조정에서 벗어나 물리정보기반 오퍼레이터 학습에 최초 적용</li>
+<li>HyperDeepONets의 매개변수 복잡성을 체계적으로 해결하는 새로운 방안 제시</li>
+<li>저랭크 분해가 암묵적 정규화로 작용하여 성능 향상을 야기하는 메커니즘 제시</li>
+</ul></div>
+<div class="section-box"><h2>Limitation &amp; Further Study</h2>
+<ul>
+<li>저랭크 차원(rank) 선택에 대한 이론적 가이드라인 부재 - 경험적 튜닝에 의존</li>
+<li>상대적으로 간단한 ODE/PDE 벤칙마크만 다룬 점 - 고차원 및 복잡한 물리 문제에의 확장성 미검증</li>
+<li>청크(chunked) HyperDeepONets와의 직접 비교 실험 부재</li>
+<li>후속연구로는 (1) 자동 저랭크 차원 선택 방법 개발, (2) 역문제(inverse problem) 및 다물리(multiphysics) 문제 확장, (3) 더 복잡한 고차원 PDE 적용이 필요함</li>
+</ul></div>
+<div class="section-box"><h2>Evaluation</h2>
+<div class="eval-badges"><span class="eval-badge">Novelty: 4/5</span> <span class="eval-badge">Technical Soundness: 3/5</span> <span class="eval-badge">Significance: 4/5</span> <span class="eval-badge">Clarity: 4/5</span> <span class="eval-badge">Overall: 4/5</span></div>
+<p><strong>총평</strong>: 본 논문은 LoRA를 물리정보기반 오퍼레이터 학습에 처음 적용하여 HyperDeepONets의 매개변수 비효율 문제를 우아하게 해결하고, 광범위한 실험을 통해 매개변수 감소와 성능 향상을 동시에 달성함을 보여준 기여도 있는 연구다. 다만 저랭크 선택의 자동화 및 더 복잡한 문제로의 확장성 검증이 필요하다.</p></div>
+<div class="back"><a href="../../ai4s/index.html">&larr; 목록으로 돌아가기</a></div>
+<div id="lightbox" class="lightbox"><img id="lightbox-img" alt=""></div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  document.addEventListener('click', function(e) {
+    const img = e.target.closest('.review-fig img');
+    if (img) { lbImg.src = img.src; lb.classList.add('active'); }
+  });
+  lb.addEventListener('click', function() { lb.classList.remove('active'); lbImg.src = ''; });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && lb.classList.contains('active')) { lb.classList.remove('active'); lbImg.src = ''; }
+  });
+});
+</script>
+<footer style="text-align:center;padding:2rem 0 1rem;color:#999;font-size:0.85rem;border-top:1px solid #eee;margin-top:3rem;">
+Developed by Jehyun Lee, KIST AIX Strategy Department | jehyun.lee@gmail.com
+</footer>
+</body>
+</html>

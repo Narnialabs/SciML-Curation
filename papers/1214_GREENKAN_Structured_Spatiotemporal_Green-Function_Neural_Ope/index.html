@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>GREENKAN: Structured Spatiotemporal Green-Function Neural Operators with Interpretable Kernel Decomposition.</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/font-kopub/1.0/kopubdotum.css">
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]}};</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'KoPub Dotum', 'KoPubDotumMedium', -apple-system, 'Noto Sans KR', sans-serif; max-width: 820px; margin: 0 auto; padding: 2rem 1.5rem; line-height: 1.7; color: #333; background: #f0f2f5; }
+h1 { font-size: 1.4rem; color: #1a1a2e; border-bottom: 3px solid #D63423; padding-bottom: 0.5rem; margin-bottom: 1rem; }
+h2 { font-size: 1.1rem; color: #D63423; margin: 0 0 0.6rem; padding: 0; border: none; }
+h3 { font-size: 1rem; color: #333; margin: 0.8rem 0 0.4rem; }
+p { margin: 0.4rem 0; font-size: 0.93rem; }
+blockquote { border-left: 4px solid #D63423; margin: 0.8rem 0; padding: 0.6rem 1rem; background: #f0f4f8; border-radius: 0 8px 8px 0; font-size: 0.88rem; color: #555; }
+ul, ol { margin: 0.4rem 0 0.4rem 1.5rem; }
+li { margin: 0.2rem 0; font-size: 0.93rem; }
+.section-box { background: white; border-radius: 12px; padding: 1.2rem 1.5rem; margin-bottom: 1rem; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+table { border-collapse: collapse; margin: 0.5rem 0; font-size: 0.85rem; width: 100%; }
+th, td { border: 1px solid #e0e0e0; padding: 6px 12px; text-align: left; }
+th { background: #D63423; color: white; font-weight: 600; font-size: 0.82rem; }
+tr:nth-child(even) { background: #f8f9fa; }
+td:last-child { text-align: center; font-weight: 600; color: #D63423; }
+.eval-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0; }
+.eval-badge { background: #FEF0EF; color: #A62018; padding: 0.2rem 0.7rem; border-radius: 14px; font-size: 0.8rem; font-weight: 600; }
+.essence-box { border: 2px solid #8B1A1A; border-radius: 10px; padding: 1rem 1.2rem; margin: 0.8rem 0; background: #FDF8F8; }
+.essence-box h2 { color: #8B1A1A; margin: 0 0 0.5rem; border: none; padding: 0; }
+code { background: #e8edf3; padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.85rem; }
+img { max-width: min(100%, 700px); border: 1px solid #e8e8e8; border-radius: 8px; margin: 0.8rem auto; display: block; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 0.5rem 0; }
+strong { color: #1a1a2e; }
+a { color: #A62018; }
+.back { margin-top: 1.5rem; padding: 0.8rem 0; border-top: 2px solid #e0e0e0; }
+.back a { font-weight: 600; text-decoration: none; }
+.back a:hover { text-decoration: underline; }
+.connections-box { background: white; border-radius: 12px; padding: 1.2rem 1.5rem; margin: 1.2rem 0; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+.connections-box h2 { color: #D63423; margin: 0 0 0.8rem; border: none; padding: 0; font-size: 1.05rem; }
+.conn-item { border-left: 3px solid #ddd; padding: 0.6rem 0 0.6rem 1rem; margin-bottom: 0.6rem; }
+.conn-item.alternative { border-left-color: #3B82F6; }
+.conn-item.extension { border-left-color: #10B981; }
+.conn-item.foundation { border-left-color: #8B5CF6; }
+.conn-item.counterpoint { border-left-color: #F59E0B; }
+.conn-item.application { border-left-color: #EF4444; }
+.conn-type { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #888; margin-bottom: 0.15rem; }
+.conn-item.alternative .conn-type { color: #3B82F6; }
+.conn-item.extension .conn-type { color: #10B981; }
+.conn-item.foundation .conn-type { color: #8B5CF6; }
+.conn-item.counterpoint .conn-type { color: #F59E0B; }
+.conn-item.application .conn-type { color: #EF4444; }
+.conn-title { font-size: 0.9rem; font-weight: 600; }
+.conn-title a { color: #1a1a2e; text-decoration: none; }
+.conn-title a:hover { color: #D63423; text-decoration: underline; }
+.conn-reason { font-size: 0.85rem; color: #555; margin-top: 0.15rem; }
+.review-fig { text-align: center; margin: 1.5rem 0; padding: 1rem; background: #f8f9fa; border-radius: 12px; }
+.review-fig img { max-width: min(100%, 700px); border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: zoom-in; }
+.lightbox { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 9999; cursor: zoom-out; align-items: center; justify-content: center; }
+.lightbox.active { display: flex; }
+.lightbox img { max-width: 95%; max-height: 95%; object-fit: contain; border-radius: 8px; }
+.fig-caption { font-size: 0.85rem; color: #888; margin-top: 0.5rem; font-style: italic; }
+</style>
+</head>
+<body>
+<h1>GREENKAN: Structured Spatiotemporal Green-Function Neural Operators with Interpretable Kernel Decomposition.</h1>
+<blockquote><p><strong>저자</strong>: Mohammed Ward | <strong>날짜</strong>: 2026-03-25 | <strong>DOI</strong>: <a href="https://doi.org/10.21203/rs.3.rs-9212738/v1" target="_blank">10.21203/rs.3.rs-9212738/v1</a></p></blockquote>
+<hr>
+<div class="essence-box"><h2>Essence</h2>
+<div class="review-fig"><img src="figures/fig3.webp" alt="Figure 3">
+<p class="fig-caption"><em>Figure 3: Learned spatial and temporal kernels.</em></p></div>
+<p>Green 함수 영감의 분리 가능한 시공간 커널 확장으로 1차원 선형 시간 종속 PDE를 해결하는 구조화된 신경 연산자 GREENKAN을 제시하며, KAN 기반의 초네트워크로 커널 매개변수와 합성 계수를 조건부 생성하여 해석 가능성을 제공한다.</p></div>
+<div class="section-box"><h2>Motivation</h2>
+<ul>
+<li><strong>Known</strong>: 신경 연산자(FNO, DeepONet 등)는 함수 공간 간 매핑을 효과적으로 학습하지만 암묵적 스펙트럼 또는 잠재 공간 표현에 의존하여 학습된 구조의 직접적 해석이 제한된다. 분리 가능한 커널 확장은 작용소 근사의 고전적 접근법이다.</li>
+<li><strong>Gap</strong>: 기존 신경 연산자들이 투명하지 않은 암묵적 표현을 사용하여 물리적으로 의미 있는 공간 모드와 시간 동역학을 직접 검사할 수 없다. 선형 1D 시간 종속 PDE에 대해 해석 가능한 구조화된 작용소 학습이 부족하다.</li>
+<li><strong>Why</strong>: 과학 기계학습에서 해석 가능성은 물리 시스템의 검증과 신뢰를 위해 중요하며, 명시적 커널 구조의 노출은 학습된 수송, 확산 패턴을 이해하고 물리 타당성을 검증하는 데 핵심이다.</li>
+<li><strong>Approach</strong>: 분리 가능한 공간-시간 커널 확장 u(x,t)≈Σαⱼφⱼ(x)ψⱼ(t)로 해를 매개변수화하고, 프로브 인코더로 계수장 특징 추출, 초네트워크로 커널 매개변수 및 합성 계수 생성, 게이팅 대칭 증폭 메커니즘으로 안정적 학습을 달성한다.</li>
+</ul></div>
+<div class="section-box"><h2>Achievement</h2>
+<div class="review-fig"><img src="figures/fig2.webp" alt="Figure 2">
+<p class="fig-caption"><em>Figure 2: Training curve and error heatmap for GREENKAN.</em></p></div>
+<ul>
+<li><strong>구조화된 분리 가능 신경 연산자</strong>: 1D 시간 종속 선형 PDE 해를 명시적 공간-시간 커널 기저의 가중 합으로 표현하여 모듈식 구조 실현</li>
+<li><strong>학습 가능한 해석 가능 커널</strong>: Gaussian, 지수, 감쇠 코사인, 유리 함수 등 명시적으로 미분 가능한 커널 족을 사용하여 PDE 미분을 폐형식으로 계산 가능</li>
+<li><strong>초네트워크 조건부 작용소 학습</strong>: PDE 계수장 인코딩으로부터 커널 매개변수와 혼합 가중치를 동적 생성하여 입력 조건부 작용소 일반화 달성</li>
+<li><strong>해석 가능한 해 구조</strong>: 학습된 공간 모드와 시간 감쇠 거동을 직접 검사 가능하여 물리적 의미 있는 기저 함수와 시간 동역학 추출</li>
+<li><strong>1D 이류-확산 검증</strong>: 표준 신경 연산자 기준선에 대한 실증적 검증 제시</li>
+</ul></div>
+<div class="section-box"><h2>How</h2>
+<div class="review-fig"><img src="figures/fig1.webp" alt="Figure 1">
+<p class="fig-caption"><em>Figure 1</em></p></div>
+<ul>
+<li>프로브 기반 인코딩: 학습 가능한 공간 프로브 P∈ℝ^(M×Nx)로 시간별 계수장 압축하여 잠재 맥락 h 생성</li>
+<li>초네트워크: h에서 J개 커널의 원시 매개변수 Θ̂ 생성, 단조 변환(sigmoid, softplus)으로 물리 범위로 매핑</li>
+<li>명시적 커널 족: Gaussian, 지수, 감쇠 코사인, 유리 함수 등 중심, 스케일, 주파수, 감쇠율, 게이팅 로짓 매개변수화</li>
+<li>게이팅 대칭 증폭: 학습된 게이트 g^x_j, g^t_j로 커널 기여도 조절하여 훈련 안정성 강화 및 모드 붕괴 완화</li>
+<li>채널별 정규화: 프로브 벡터 정규화로 입력 스케일 불변성 확보</li>
+<li>FiLM 모듈레이션: 초네트워크 중간 활성화에 맥락 h로 조건부 적응</li>
+</ul></div>
+<div class="section-box"><h2>Originality</h2>
+<ul>
+<li>Green 함수 영감의 명시적 분리 가능 커널 확장: 기존 신경 연산자의 암묵적 표현과 대조되는 구조화된 접근</li>
+<li>KAN(Kolmogorov-Arnold Networks) 철학 적용: 함수 매개변수화 개념을 작용소 학습에 확장하여 해석 가능성 증대</li>
+<li>초네트워크 기반 입력 조건부 커널 생성: PDE 계수장으로부터 직접 공간-시간 커널 매개변수 학습</li>
+<li>명시적 미분 가능 커널 족과 폐형식 미분: 신경망 내재 미분이 아닌 해석 형식의 PDE 미분 계산</li>
+<li>게이팅 대칭 증폭: 커널 기여도 조절로 훈련 안정성과 모드 다양성 동시 달성</li>
+</ul></div>
+<div class="section-box"><h2>Limitation &amp; Further Study</h2>
+<ul>
+<li>1D 공간 제한: 현재 1차원 공간만 지원하며, 2D/3D 높은 차원 확장 시 커널 기저 수 지수 증가 가능</li>
+<li>선형 PDE 가정: 비선형 항 포함 PDE로 직접 확장 불가; 비선형성 처리 방법 제시 부재</li>
+<li>시간 종속 계수 제약: 계수장 a(x,t), b(x,t), c(x,t) 시간 종속성 처리 시 프로브 차원 증가로 효율성 저하 가능</li>
+<li>하이퍼파라미터 민감성: 커널 수 J, 프로브 차원 M 등 아키텍처 선택에 대한 체계적 가이드 부족</li>
+<li>훈련 안정성 분석 미흡: 게이팅 메커니즘 효과의 이론적 정당화 및 수렴 보증 부재</li>
+<li>후속 연구: (1) 비선형 확장을 위한 비선형 항 모듈 개발, (2) 고차원 문제로의 스케일링 전략 수립, (3) 물리 제약 조건(energy stability 등) 명시적 도입, (4) 학습 기저와 전통적 수치해 비교 분석</li>
+</ul></div>
+<div class="section-box"><h2>Evaluation</h2>
+<div class="eval-badges"><span class="eval-badge">Novelty: 4/5</span> <span class="eval-badge">Technical Soundness: 3/5</span> <span class="eval-badge">Significance: 4/5</span> <span class="eval-badge">Clarity: 4/5</span> <span class="eval-badge">Overall: 4/5</span></div>
+<p><strong>총평</strong>: GREENKAN은 신경 연산자의 해석 가능성 문제를 구조화된 Green 함수 영감의 명시적 커널 분해로 우아하게 해결하며, 초네트워크 기반 동적 커널 생성과 명시적 미분 형식은 물리 정보 신경망과의 효과적 통합을 가능하게 한다. 다만 1D 선형 PDE 제약과 고차원 확장의 복잡성은 즉각적인 한계이나, 해석 가능한 작용소 학습의 새로운 패러다임을 제시하는 기여도가 높다.</p></div>
+<div class="back"><a href="../../ai4s/index.html">&larr; 목록으로 돌아가기</a></div>
+<div id="lightbox" class="lightbox"><img id="lightbox-img" alt=""></div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  document.addEventListener('click', function(e) {
+    const img = e.target.closest('.review-fig img');
+    if (img) { lbImg.src = img.src; lb.classList.add('active'); }
+  });
+  lb.addEventListener('click', function() { lb.classList.remove('active'); lbImg.src = ''; });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && lb.classList.contains('active')) { lb.classList.remove('active'); lbImg.src = ''; }
+  });
+});
+</script>
+<footer style="text-align:center;padding:2rem 0 1rem;color:#999;font-size:0.85rem;border-top:1px solid #eee;margin-top:3rem;">
+Developed by Jehyun Lee, KIST AIX Strategy Department | jehyun.lee@gmail.com
+</footer>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Linear-Nonlinear Fusion Neural Operator for Partial Differential Equations</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/font-kopub/1.0/kopubdotum.css">
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]}};</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'KoPub Dotum', 'KoPubDotumMedium', -apple-system, 'Noto Sans KR', sans-serif; max-width: 820px; margin: 0 auto; padding: 2rem 1.5rem; line-height: 1.7; color: #333; background: #f0f2f5; }
+h1 { font-size: 1.4rem; color: #1a1a2e; border-bottom: 3px solid #D63423; padding-bottom: 0.5rem; margin-bottom: 1rem; }
+h2 { font-size: 1.1rem; color: #D63423; margin: 0 0 0.6rem; padding: 0; border: none; }
+h3 { font-size: 1rem; color: #333; margin: 0.8rem 0 0.4rem; }
+p { margin: 0.4rem 0; font-size: 0.93rem; }
+blockquote { border-left: 4px solid #D63423; margin: 0.8rem 0; padding: 0.6rem 1rem; background: #f0f4f8; border-radius: 0 8px 8px 0; font-size: 0.88rem; color: #555; }
+ul, ol { margin: 0.4rem 0 0.4rem 1.5rem; }
+li { margin: 0.2rem 0; font-size: 0.93rem; }
+.section-box { background: white; border-radius: 12px; padding: 1.2rem 1.5rem; margin-bottom: 1rem; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+table { border-collapse: collapse; margin: 0.5rem 0; font-size: 0.85rem; width: 100%; }
+th, td { border: 1px solid #e0e0e0; padding: 6px 12px; text-align: left; }
+th { background: #D63423; color: white; font-weight: 600; font-size: 0.82rem; }
+tr:nth-child(even) { background: #f8f9fa; }
+td:last-child { text-align: center; font-weight: 600; color: #D63423; }
+.eval-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0; }
+.eval-badge { background: #FEF0EF; color: #A62018; padding: 0.2rem 0.7rem; border-radius: 14px; font-size: 0.8rem; font-weight: 600; }
+.essence-box { border: 2px solid #8B1A1A; border-radius: 10px; padding: 1rem 1.2rem; margin: 0.8rem 0; background: #FDF8F8; }
+.essence-box h2 { color: #8B1A1A; margin: 0 0 0.5rem; border: none; padding: 0; }
+code { background: #e8edf3; padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.85rem; }
+img { max-width: min(100%, 700px); border: 1px solid #e8e8e8; border-radius: 8px; margin: 0.8rem auto; display: block; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 0.5rem 0; }
+strong { color: #1a1a2e; }
+a { color: #A62018; }
+.back { margin-top: 1.5rem; padding: 0.8rem 0; border-top: 2px solid #e0e0e0; }
+.back a { font-weight: 600; text-decoration: none; }
+.back a:hover { text-decoration: underline; }
+.connections-box { background: white; border-radius: 12px; padding: 1.2rem 1.5rem; margin: 1.2rem 0; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+.connections-box h2 { color: #D63423; margin: 0 0 0.8rem; border: none; padding: 0; font-size: 1.05rem; }
+.conn-item { border-left: 3px solid #ddd; padding: 0.6rem 0 0.6rem 1rem; margin-bottom: 0.6rem; }
+.conn-item.alternative { border-left-color: #3B82F6; }
+.conn-item.extension { border-left-color: #10B981; }
+.conn-item.foundation { border-left-color: #8B5CF6; }
+.conn-item.counterpoint { border-left-color: #F59E0B; }
+.conn-item.application { border-left-color: #EF4444; }
+.conn-type { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #888; margin-bottom: 0.15rem; }
+.conn-item.alternative .conn-type { color: #3B82F6; }
+.conn-item.extension .conn-type { color: #10B981; }
+.conn-item.foundation .conn-type { color: #8B5CF6; }
+.conn-item.counterpoint .conn-type { color: #F59E0B; }
+.conn-item.application .conn-type { color: #EF4444; }
+.conn-title { font-size: 0.9rem; font-weight: 600; }
+.conn-title a { color: #1a1a2e; text-decoration: none; }
+.conn-title a:hover { color: #D63423; text-decoration: underline; }
+.conn-reason { font-size: 0.85rem; color: #555; margin-top: 0.15rem; }
+.review-fig { text-align: center; margin: 1.5rem 0; padding: 1rem; background: #f8f9fa; border-radius: 12px; }
+.review-fig img { max-width: min(100%, 700px); border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: zoom-in; }
+.lightbox { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 9999; cursor: zoom-out; align-items: center; justify-content: center; }
+.lightbox.active { display: flex; }
+.lightbox img { max-width: 95%; max-height: 95%; object-fit: contain; border-radius: 8px; }
+.fig-caption { font-size: 0.85rem; color: #888; margin-top: 0.5rem; font-style: italic; }
+</style>
+</head>
+<body>
+<h1>Linear-Nonlinear Fusion Neural Operator for Partial Differential Equations</h1>
+<blockquote><p><strong>저자</strong>: Heng Wu, Junjie Wang, Benzhuo Lu | <strong>날짜</strong>: 2026-03-25 | <strong>URL</strong>: <a href="https://arxiv.org/pdf/2603.24143v1" target="_blank">https://arxiv.org/pdf/2603.24143v1</a></p></blockquote>
+<hr>
+<div class="essence-box"><h2>Essence</h2>
+<div class="review-fig"><img src="figures/fig1.webp" alt="Figure 1">
+<p class="fig-caption"><em>Fig. 1: Architecture of the proposed Linear–Nonlinear Fusion Neural Operator (LNF-NO). Each input component (typically</em></p></div>
+<p>PDE의 해 연산자(solution operator)를 학습할 때 선형 성분과 비선형 성분을 명시적으로 분리하여 곱셈 결합(multiplicative fusion)하는 Linear-Nonlinear Fusion Neural Operator (LNF-NO)를 제안하여 학습 효율성을 크게 향상시킨다.</p></div>
+<div class="section-box"><h2>Motivation</h2>
+<ul>
+<li><strong>Known</strong>: DeepONet과 FNO는 PDE 연산자 학습의 대표적 방법으로 널리 사용되나, 비선형 상호작용의 표현 어려움, 다중 함수 입력 처리의 복잡성, 3D 문제에서의 낮은 훈련 효율성 등의 문제가 존재한다.</li>
+<li><strong>Gap</strong>: 기존 신경 연산자는 선형과 비선형 효과를 명시적으로 분리하지 않아 최적화 효율성이 떨어지며, 특히 3D PDE와 다중 입출력 시스템에서 계산 병목이 발생한다.</li>
+<li><strong>Why</strong>: 수치 해석에서 비선형 PDE(예: Poisson-Boltzmann)의 해는 선형 근사에 비선형 수정항이 더해진 형태로 표현되므로, 이러한 구조를 신경망 아키텍처에 반영하면 더 효율적인 학습과 물리적 해석가능성을 얻을 수 있다.</li>
+<li><strong>Approach</strong>: 각 입력 함수를 독립적으로 인코딩한 후, 선형 분기(affine 변환)와 비선형 분기(MLP)를 요소별 곱셈으로 결합하는 방식으로 연산자 핵심부를 구성하며, 선택적으로 가벼운 디코더를 추가하여 최종 출력을 생성한다.</li>
+</ul></div>
+<div class="section-box"><h2>Achievement</h2>
+<div class="review-fig"><img src="figures/fig1.webp" alt="Figure 1">
+<p class="fig-caption"><em>Fig. 1: Architecture of the proposed Linear–Nonlinear Fusion Neural Operator (LNF-NO). Each input component (typically</em></p></div>
+<ul>
+<li><strong>2.7배 훈련 속도 향상</strong>: 3D Poisson-Boltzmann 문제에서 3D FNO 대비 약 2.7배 빠른 훈련 시간을 달성하면서 더 우수한 정확도 제공</li>
+<li><strong>다중 입출력 자연 지원</strong>: 여러 함수 입력(경계 조건, 소스항, 계수장)과 다중 연립 출력을 통일된 프레임워크로 처리</li>
+<li><strong>규칙 및 불규칙 기하학 지원</strong>: 격자 기반 문제와 불규칙 기하학 영역 모두에 작업 특화 수정 없이 적용 가능</li>
+<li><strong>우수한 정확도</strong>: 대부분의 벤치마크에서 DeepONet, FNO와 비슷하거나 더 나은 정확도 달성</li>
+<li><strong>물리 기반 귀납 편향</strong>: 선형-비선형 분해가 PDE 수치해석의 물리적 통찰을 인코딩하여 해석가능성 향상</li>
+</ul></div>
+<div class="section-box"><h2>How</h2>
+<div class="review-fig"><img src="figures/fig1.webp" alt="Figure 1">
+<p class="fig-caption"><em>Fig. 1: Architecture of the proposed Linear–Nonlinear Fusion Neural Operator (LNF-NO). Each input component (typically</em></p></div>
+<ul>
+<li>입력 함수 x(m)을 인코더 Φ(m)으로 개별 인코딩하여 잠재 표현 z(m) ∈ ℝ^dm 획득</li>
+<li>모든 입력 성분을 연결(concatenate)하여 z ∈ ℝ^dz 구성</li>
+<li>선형 분기 B_L,θ(z) (affine 변환)와 비선형 분기 B_N,θ(z) (MLP)를 요소별 곱셈(⊙)으로 결합: u_raw = α_θ · (B_L,θ(z) ⊙ B_N,θ(z))</li>
+<li>학습 가능한 스칼라 α_θ를 곱하여 스케일 조정</li>
+<li>선택적으로 가벼운 디코더 D_θ로 정제하여 최종 출력 u 생성</li>
+<li>곱셈 결합을 통해 비선형 분기가 선형 베이스라인을 입력 적응적으로 변조(gating/scaling)</li>
+</ul></div>
+<div class="section-box"><h2>Originality</h2>
+<ul>
+<li>신경 연산자 설계에 곱셈 결합(multiplicative fusion)을 처음 적용하여 기존의 가법 조합(덧셈, 잔차 연결)과 차별화</li>
+<li>PDE 수치해석의 선형-비선형 분해 전략을 신경망 아키텍처 수준에서 명시적으로 구현한 물리 기반 귀납 편향</li>
+<li>FiLM(Feature-wise Linear Modulation) 개념을 PDE 연산자 학습에 적응시켜 적응형 스케일링 메커니즘 도입</li>
+<li>다중 입력/출력, 규칙/불규칙 기하학을 통일된 프레임워크로 처리하는 유연성</li>
+</ul></div>
+<div class="section-box"><h2>Limitation &amp; Further Study</h2>
+<ul>
+<li>곱셈 결합 메커니즘의 이론적 근거(수렴성, 근사 능력 분석)가 부재하며 순수 경험적 동기에 기반함</li>
+<li>선형 분기가 진정한 선형 연산(affine)만 수행하므로, 복잡한 비선형 PDE에서 선형-비선형 분해의 효과 범위 불명확</li>
+<li>벤치마크가 주로 반선형 타원 PDE와 생물분자 전기 정전기 문제에 집중되어 다른 PDE 유형(예: 쌍곡선 PDE, 시간 의존 문제)에서의 성능 미평가</li>
+<li>인코더/디코더 구조의 기여도를 선형-비선형 분해와 분리하여 평가하는 절제 연구(ablation)가 제한적</li>
+<li>후속 연구: (1) 선형-비선형 분해의 근사 이론 개발, (2) 동적 시스템 및 쌍곡선 PDE로의 확장, (3) 적응형 분기 가중치 메커니즘 탐구</li>
+</ul></div>
+<div class="section-box"><h2>Evaluation</h2>
+<div class="eval-badges"><span class="eval-badge">Novelty: 4/5</span> <span class="eval-badge">Technical Soundness: 3/5</span> <span class="eval-badge">Significance: 4/5</span> <span class="eval-badge">Clarity: 4/5</span> <span class="eval-badge">Overall: 4/5</span></div>
+<p><strong>총평</strong>: LNF-NO는 PDE 연산자 학습에서 선형-비선형 곱셈 결합이라는 단순하면서도 효과적인 아이디어를 도입하여 훈련 효율성과 정확도를 동시에 개선한 창의적 기여다. 다중 입출력과 불규칙 기하학을 자연스럽게 처리하는 유연성과 3D 문제에서의 2.7배 속도 향상은 실용적 가치가 높으나, 이론적 근거와 더 광범위한 PDE 클래스에 대한 검증이 보강되면 더욱 강력할 것이다.</p></div>
+<div class="back"><a href="../../ai4s/index.html">&larr; 목록으로 돌아가기</a></div>
+<div id="lightbox" class="lightbox"><img id="lightbox-img" alt=""></div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  document.addEventListener('click', function(e) {
+    const img = e.target.closest('.review-fig img');
+    if (img) { lbImg.src = img.src; lb.classList.add('active'); }
+  });
+  lb.addEventListener('click', function() { lb.classList.remove('active'); lbImg.src = ''; });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && lb.classList.contains('active')) { lb.classList.remove('active'); lbImg.src = ''; }
+  });
+});
+</script>
+<footer style="text-align:center;padding:2rem 0 1rem;color:#999;font-size:0.85rem;border-top:1px solid #eee;margin-top:3rem;">
+Developed by Jehyun Lee, KIST AIX Strategy Department | jehyun.lee@gmail.com
+</footer>
+</body>
+</html>

@@ -1,0 +1,280 @@
+{
+  "generated_at": "2026-04-13",
+  "model": "SPECTER2 + sklearn.HDBSCAN + UMAP",
+  "n_papers": 195,
+  "n_topics": 54,
+  "topics": {
+    "0": {
+      "name": "Manufacturing Data Integration",
+      "description": "Machine learning applications for metal manufacturing and finite element data processing."
+    },
+    "1": {
+      "name": "Quantum Neural Operators",
+      "description": "Hybrid quantum-classical approaches using spectral methods and Fourier neural operators for quantum computing."
+    },
+    "2": {
+      "name": "Inverse Scattering Problems",
+      "description": "Neural network solutions for photoacoustic and sparse inverse problems in wave propagation."
+    },
+    "3": {
+      "name": "Scaled Neural Methods",
+      "description": "Comprehensive analysis of classical and neural methods that demonstrate performance improvements at scale."
+    },
+    "4": {
+      "name": "Conditional Generative Models",
+      "description": "Transformer and attention-based architectures for uncertainty quantification and conditional synthesis."
+    },
+    "5": {
+      "name": "Physics-Informed Bayesian Inversion",
+      "description": "Bayesian inference methods combined with physics-informed neural networks for uncertainty quantification."
+    },
+    "6": {
+      "name": "Surrogate Neural Dynamics",
+      "description": "DeepONets and neural surrogate models for time-dependent dynamics in wind farms and battery systems."
+    },
+    "7": {
+      "name": "Parametric Operator Learning",
+      "description": "Neural operator frameworks for solving parametric PDEs with error analysis and experimental validation."
+    },
+    "8": {
+      "name": "Neural Differential Equations",
+      "description": "Machine learning approaches for forecasting using neural ODEs and neural universal differential equations."
+    },
+    "9": {
+      "name": "Optimal Control via Hamilton-Jacobi",
+      "description": "PINN-based solutions for optimal control problems governed by semilinear Hamilton-Jacobi-Bellman equations."
+    },
+    "10": {
+      "name": "Geometric Operator Decomposition",
+      "description": "Finite element and DeepONet methods incorporating eigenfunction geometry and Galerkin approximations."
+    },
+    "11": {
+      "name": "Constrained PINN Training",
+      "description": "Physics-informed neural networks with manifold constraints and quadratic loss regularization."
+    },
+    "12": {
+      "name": "Fourier Neural Operators",
+      "description": "Spectral operator learning using Fourier transforms and neural networks for parametric PDEs."
+    },
+    "13": {
+      "name": "Kolmogorov-Arnold Representations",
+      "description": "Neural network implementations of Kolmogorov-Arnold decomposition with rational latent functions."
+    },
+    "14": {
+      "name": "Riccati Equation Inference",
+      "description": "Conditional inference and connection discovery for viscous and nonlinear Riccati problems."
+    },
+    "15": {
+      "name": "Distributed Deep Learning Acceleration",
+      "description": "GPU and specialized accelerator optimization for distributed neural network training."
+    },
+    "16": {
+      "name": "Partial Integro-Differential Equations",
+      "description": "Latent state learning for systems governed by conditional partial integro-differential equations."
+    },
+    "17": {
+      "name": "Feedback Operator Control",
+      "description": "Neural operator design for closed-loop control with predictor-based feedback strategies."
+    },
+    "18": {
+      "name": "Multi-Fidelity Image Reconstruction",
+      "description": "Spectral methods combining high and low fidelity for MRI and image degradation problems."
+    },
+    "19": {
+      "name": "Fluid Dynamics Networks",
+      "description": "Neural network operator methods for Mach number, boundary layer, and Prandtl effects."
+    },
+    "20": {
+      "name": "Biologically-Informed Forecasting",
+      "description": "Physics-based machine learning for pharmacokinetic and allometric scaling predictions."
+    },
+    "21": {
+      "name": "Lattice Boltzmann Neural Models",
+      "description": "Machine learning integration with lattice Boltzmann methods for multiphase flow simulation."
+    },
+    "22": {
+      "name": "Elastodynamic Crack Operators",
+      "description": "Neural operators for coupled stress-displacement problems and crack tip enrichment in dynamics."
+    },
+    "23": {
+      "name": "Graded Material Response",
+      "description": "Elastic energy and performance modeling for functionally graded porous materials."
+    },
+    "24": {
+      "name": "Scientific ML Generalization",
+      "description": "Domain adaptation and generalization in scientific machine learning for real-world geometries."
+    },
+    "25": {
+      "name": "Symbolic Climate Modeling",
+      "description": "Scientific machine learning for weather and climate prediction using symbolic regression."
+    },
+    "26": {
+      "name": "Differentiable Scientific Computing",
+      "description": "Optimization and robustness analysis using Julia and automated differentiation for biochemical systems."
+    },
+    "27": {
+      "name": "PINN Collocation Bounds",
+      "description": "Theoretical and penalty-based methods for error estimation and bounds in physics-informed networks."
+    },
+    "28": {
+      "name": "Neural Network Training Dynamics",
+      "description": "Scaling laws, layer-wise tuning, and temperature-based optimization for scientific learning."
+    },
+    "29": {
+      "name": "Uncertainty Quantification Framework",
+      "description": "Polynomial chaos and latent variable approaches for UQ in digital twins and surrogate models."
+    },
+    "30": {
+      "name": "Kinetic Theory Neural Methods",
+      "description": "PINNs and neural approaches for rarefied gas, shock dynamics, and kinetic theory problems."
+    },
+    "31": {
+      "name": "Symmetry-Preserving Amplification",
+      "description": "Hypernetwork and architectural approaches promoting symmetric efficiency in neural design."
+    },
+    "32": {
+      "name": "Large-Scale Flow Operators",
+      "description": "DeepONet methods for 3D flow problems with uncertainty quantification over spanning datasets."
+    },
+    "33": {
+      "name": "Matrix Eigenvalue Estimation",
+      "description": "Heavy-tailed matrix statistics and prediction for virtual experiments and spectral analysis."
+    },
+    "34": {
+      "name": "Quality Assurance Learning",
+      "description": "Manufacturing and air quality prediction using guaranteed and validated neural methods."
+    },
+    "35": {
+      "name": "Low-Rank Neural Adaptation",
+      "description": "Parameter-efficient training using LoRA and rank-adjustment in neural network transformations."
+    },
+    "36": {
+      "name": "Symbolic-Neural Basis Methods",
+      "description": "Curriculum learning combining symbolic representations and neural basis functions for PDEs."
+    },
+    "37": {
+      "name": "Magnetic Field Inference",
+      "description": "Physics-informed uncertainty quantification for flight dynamics and magnetic field problems."
+    },
+    "38": {
+      "name": "Kernel Method Comparison",
+      "description": "Gaussian process and kernel function approximations compared with neural methods."
+    },
+    "39": {
+      "name": "Infinite-Dimensional Learning",
+      "description": "Parametric algorithms and scientific machine learning in infinite-dimensional parameter spaces."
+    },
+    "40": {
+      "name": "Adaptive Operator Decomposition",
+      "description": "Methods for decomposing nonlinear operators using adaptive linear mappings and parallel computational strategies."
+    },
+    "41": {
+      "name": "Surrogate Neural Operators",
+      "description": "Hybrid neural operator approaches that address limitations of surrogate models through enhanced architectural design."
+    },
+    "42": {
+      "name": "Disease Vaccination Economics",
+      "description": "Machine learning applications to model disease spread, vaccination strategies, and economic expenditure management."
+    },
+    "43": {
+      "name": "Adversarial PDE Solvers",
+      "description": "Gradient-based adversarial attacks and defenses for neural PDE solvers including Fourier neural operators."
+    },
+    "44": {
+      "name": "Partition of Unity Operators",
+      "description": "DeepONet variants using partition of unity methods with penalty-based time-stepping for accurate operator learning."
+    },
+    "45": {
+      "name": "Functional Data Classification",
+      "description": "Sampling and minimization techniques for functional data classification with applications to example-based learning."
+    },
+    "46": {
+      "name": "Physics-Informed Federated Networks",
+      "description": "Federated learning approaches that enforce physics-informed constraints in distributed neural operator training."
+    },
+    "47": {
+      "name": "Lightweight Knowledge Distillation",
+      "description": "Knowledge distillation and pre-training strategies for deploying compact physics-based neural networks on resource-constrained devices."
+    },
+    "48": {
+      "name": "Multiscale Diffusion Solvers",
+      "description": "Auxiliary closure models and reverse diffusion techniques for training solvers across multiple physical scales."
+    },
+    "49": {
+      "name": "Kinetic Physics Simulation",
+      "description": "Physics-based neural networks for Boltzmann equations, Brownian motion, and lattice-free kinetic transport phenomena."
+    },
+    "50": {
+      "name": "Hybrid Stiff Equation Solvers",
+      "description": "Hybrid neural-symbolic models combining language models and tight error bounds for stiff differential equations."
+    },
+    "51": {
+      "name": "Scientific Interpretability Models",
+      "description": "Neural PDE frameworks designed to reveal physical relationships and interpretable scientific phenomena."
+    },
+    "52": {
+      "name": "Evolutionary Agent Reasoning",
+      "description": "Agentic systems using evolutionary algorithms and guided reasoning for structured action generation."
+    },
+    "53": {
+      "name": "Knowledge-Evolving Agent Systems",
+      "description": "Agent-based frameworks with evolving knowledge sources and dynamic training strategies for complex problem-solving."
+    }
+  },
+  "topic_counts": {
+    "0": 2,
+    "1": 4,
+    "2": 4,
+    "3": 8,
+    "4": 5,
+    "5": 4,
+    "6": 5,
+    "7": 3,
+    "8": 8,
+    "9": 3,
+    "10": 3,
+    "11": 2,
+    "12": 6,
+    "13": 2,
+    "14": 2,
+    "15": 4,
+    "16": 2,
+    "17": 5,
+    "18": 2,
+    "19": 2,
+    "20": 3,
+    "21": 3,
+    "22": 5,
+    "23": 2,
+    "24": 2,
+    "25": 5,
+    "26": 3,
+    "27": 3,
+    "28": 3,
+    "29": 5,
+    "30": 4,
+    "31": 3,
+    "32": 5,
+    "33": 3,
+    "34": 3,
+    "35": 3,
+    "36": 6,
+    "37": 2,
+    "38": 2,
+    "39": 2,
+    "40": 4,
+    "41": 3,
+    "42": 3,
+    "43": 2,
+    "44": 2,
+    "45": 5,
+    "46": 2,
+    "47": 2,
+    "48": 4,
+    "49": 2,
+    "50": 2,
+    "51": 2,
+    "52": 2,
+    "53": 2
+  }
+}

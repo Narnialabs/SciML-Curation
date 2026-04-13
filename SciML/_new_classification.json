@@ -1,0 +1,1584 @@
+{
+  "categories": [
+    {
+      "name": "Applied Classification and Material Science"
+    },
+    {
+      "name": "Control Systems and Differential Operators"
+    },
+    {
+      "name": "Neural Network Optimization and Training"
+    },
+    {
+      "name": "Operator Learning and Neural Surrogates"
+    },
+    {
+      "name": "Physics-Informed Inverse Problems"
+    },
+    {
+      "name": "Scientific Machine Learning Applications"
+    }
+  ],
+  "assignments": [
+    {
+      "slug": "1102_3D_Neural_Operator-Based_Flow_Surrogates_around_3D_geometrie",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Large-Scale Flow Operators"
+    },
+    {
+      "slug": "1104_A_Comparative_Analysis_of_Machine_Learning_Models_for_Climat",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Quality Assurance Learning"
+    },
+    {
+      "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Neural Differential Equations"
+    },
+    {
+      "slug": "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Large-Scale Flow Operators"
+    },
+    {
+      "slug": "1107_A_Continuous-Variable_Quantum_Fourier_Layer_Applications_to",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Quantum Neural Operators"
+    },
+    {
+      "slug": "1108_A_Geometry-Aware_Operator_Learning_Framework_for_Interface_P",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Parametric Operator Learning"
+    },
+    {
+      "slug": "1109_A_hybrid_bio-inspired_model_for_predicting_urban_air_polluti",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Quality Assurance Learning"
+    },
+    {
+      "slug": "1110_A_Hybrid_Conditional_Diffusion-DeepONet_Framework_for_High-F",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Elastodynamic Crack Operators"
+    },
+    {
+      "slug": "1111_A_Mean-Field_Game_Model_For_Large-Scale_Attrition_in_Attacke",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Uncertainty Quantification Framework"
+    },
+    {
+      "slug": "1112_A_Multi-Scale_ResNet-augmented_Fourier_Neural_Operator_Frame",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Quantum Neural Operators"
+    },
+    {
+      "slug": "1114_A_neural_operator_framework_for_solving_inverse_scattering_p",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Inverse Scattering Problems"
+    },
+    {
+      "slug": "1115_A_physics-informed_deep_learning_approach_for_solving_strong",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Parametric Operator Learning"
+    },
+    {
+      "slug": "1118_A_Robust_Learning_Methodology_for_Uncertainty-aware_Scientif",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Surrogate Neural Operators"
+    },
+    {
+      "slug": "1119_A_Robust_Scientific_Machine_Learning_for_Optimization_A_Nove",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Differentiable Scientific Computing"
+    },
+    {
+      "slug": "1120_A_Scientific_Machine_Learning_Approach_for_Predicting_and_Fo",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Neural Differential Equations"
+    },
+    {
+      "slug": "1121_A_Study_of_Universal_ODE_Approaches_to_Predicting_Soil_Organ",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Neural Differential Equations"
+    },
+    {
+      "slug": "1122_A_Unified_Multiscale_Auxiliary_PINN_Framework_for_Generalize",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Multiscale Diffusion Solvers"
+    },
+    {
+      "slug": "1123_A_Unified_Physics-Informed_Neural_Network_for_Modeling_Coupl",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Elastodynamic Crack Operators"
+    },
+    {
+      "slug": "1124_A_Unified_Weighted-Loss_Physics-Informed_Neural_Network_for",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Inverse Scattering Problems"
+    },
+    {
+      "slug": "1125_A_variational_framework_for_residual-based_adaptivity_in_neu",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Functional Data Classification"
+    },
+    {
+      "slug": "1126_A_Vorticity-Enhanced_Physics-Informed_Neural_Network_with_Lo",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Constrained PINN Training"
+    },
+    {
+      "slug": "1127_Accelerating_PDE_Solvers_with_Equation-Recast_Neural_Operato",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Parametric Operator Learning"
+    },
+    {
+      "slug": "1128_Adaptive_tumor_growth_forecasting_via_neural__universal_ODEs",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Neural Differential Equations"
+    },
+    {
+      "slug": "1130_Adversarial_Vulnerabilities_in_Neural_Operator_Digital_Twins",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Matrix Eigenvalue Estimation"
+    },
+    {
+      "slug": "1131_AgenticSciML_Collaborative_Multi-Agent_Systems_for_Emergent",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Evolutionary Agent Reasoning"
+    },
+    {
+      "slug": "1132_AI-Accelerated_Operator_Learning_Framework_for_Rarefied_Micr",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Kinetic Theory Neural Methods"
+    },
+    {
+      "slug": "1133_AI-driven_adaptive_vibration_control_in_smart_plate_systems",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Graded Material Response"
+    },
+    {
+      "slug": "1134_Algorithms_and_Scientific_Software_for_Quasi-Monte_Carlo_Fas",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Kernel Method Comparison"
+    },
+    {
+      "slug": "1135_Amalgamation_of_Physics-Informed_Neural_Network_and_LBM_for",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Lattice Boltzmann Neural Models"
+    },
+    {
+      "slug": "1136_AMORE_Adaptive_Multi-Output_Operator_Network_for_Stiff_Chemi",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Adaptive Operator Decomposition"
+    },
+    {
+      "slug": "1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Symmetry-Preserving Amplification"
+    },
+    {
+      "slug": "1139_Applications_of_physics-informed_scientific_machine_learning",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Manufacturing Data Integration"
+    },
+    {
+      "slug": "1140_Applications_of_Scientific_Machine_Learning_for_the_Analysis",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Graded Material Response"
+    },
+    {
+      "slug": "1141_Are_Deep_Learning_Based_Hybrid_PDE_Solvers_Reliable_Why_Trai",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Kinetic Theory Neural Methods"
+    },
+    {
+      "slug": "1142_ArGEnT_Arbitrary_Geometry-encoded_Transformer_for_Operator_L",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Conditional Generative Models"
+    },
+    {
+      "slug": "1143_ATHENA_Agentic_Team_for_Hierarchical_Evolutionary_Numerical",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Evolutionary Agent Reasoning"
+    },
+    {
+      "slug": "1144_ATLAS__Adaptive_Self-Evolutionary_Research_Agent_with_Task-D",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Knowledge-Evolving Agent Systems"
+    },
+    {
+      "slug": "1145_Automated_Translation_and_Accelerated_Solving_of_Differentia",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Distributed Deep Learning Acceleration"
+    },
+    {
+      "slug": "1147_Bayesian_Physics_Informed_Neural_Networks_for_Reliable_Trans",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Physics-Informed Bayesian Inversion"
+    },
+    {
+      "slug": "1148_Benchmarking_Scientific_Machine_Learning_Models_for_Air_Qual",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Neural Differential Equations"
+    },
+    {
+      "slug": "1150_Bridging_Physics_and_Data_in_Metal_Powder_Bed_Fusion_with_Sc",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Manufacturing Data Integration"
+    },
+    {
+      "slug": "1151_BSTModelKitjl_A_Julia_Package_for_Constructing_Solving_and_A",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Differentiable Scientific Computing"
+    },
+    {
+      "slug": "1152_BubbleOKAN_A_Physics-Informed_Interpretable_Neural_Operator",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Symbolic-Neural Basis Methods"
+    },
+    {
+      "slug": "1153_BumpNet_A_Sparse_MLP_Framework_for_Learning_PDE_Solutions",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Symbolic-Neural Basis Methods"
+    },
+    {
+      "slug": "1156_Combining_physics-based_and_data-driven_models_advancing_the",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Kernel Method Comparison"
+    },
+    {
+      "slug": "1157_Comparing_Physics-Informed_and_Neural_ODE_Approaches_for_Mod",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Neural Differential Equations"
+    },
+    {
+      "slug": "1161_Convolutional_versus_graph-based_surrogate_models_for_inter-",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Surrogate Neural Dynamics"
+    },
+    {
+      "slug": "1162_Convolutional-neural-operator-based_transfer_learning_for_so",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Low-Rank Neural Adaptation"
+    },
+    {
+      "slug": "1163_CoolPINNs_A_Physics-informed_Neural_Network_Modeling_of_Acti",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Biologically-Informed Forecasting"
+    },
+    {
+      "slug": "1164_Correction_Neurorobotics_for_automotive_manufacturing_indust",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Quality Assurance Learning"
+    },
+    {
+      "slug": "1166_Data-Efficient_Inference_of_Neural_Fluid_Fields_via_SciML_Fo",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Scientific ML Generalization"
+    },
+    {
+      "slug": "1167_Data-efficient_operator_learning_for_solving_high_Mach_numbe",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Neural Differential Equations"
+    },
+    {
+      "slug": "1168_Data-Efficient_Time-Dependent_PDE_Surrogates_Graph_Neural_Si",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Surrogate Neural Dynamics"
+    },
+    {
+      "slug": "1169_Data-Free_PINNs_for_Compressible_Flows_Mitigating_Spectral_B",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Fluid Dynamics Networks"
+    },
+    {
+      "slug": "1171_Deep_Generative_Models_that_Solve_PDEs_Distributed_Computing",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Distributed Deep Learning Acceleration"
+    },
+    {
+      "slug": "1172_Deep_learning_driven_uncertainty_quantification_analysis_for",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Conditional Generative Models"
+    },
+    {
+      "slug": "1173_Deep_Learning_in_Geotechnical_Engineering_A_Critical_Assessm",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Surrogate Neural Operators"
+    },
+    {
+      "slug": "1174_Deep_Neural_ODE_Operator_Networks_for_PDEs",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Infinite-Dimensional Learning"
+    },
+    {
+      "slug": "1175_Deep_set_based_operator_learning_with_uncertainty_quantifica",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Conditional Generative Models"
+    },
+    {
+      "slug": "1176_DeepONet-accelerated_Bayesian_inversion_for_moving_boundary",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Physics-Informed Bayesian Inversion"
+    },
+    {
+      "slug": "1177_Deflation-PINNs_Learning_Multiple_Solutions_for_PDEs_and_Lan",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Fourier Neural Operators"
+    },
+    {
+      "slug": "1178_Designing_Preconditioners_for_SGD_Local_Conditioning_Noise_F",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Functional Data Classification"
+    },
+    {
+      "slug": "1179_Development_of_physics-informed_machine_learning_methods_for",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Physics-Informed Bayesian Inversion"
+    },
+    {
+      "slug": "1180_Differentiable_Simulator_For_Dynamic__Stochastic_Optimal_Gas",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Differentiable Scientific Computing"
+    },
+    {
+      "slug": "1181_Differential_elimination_for_dynamical_models_via_projection",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Differentiable Scientific Computing"
+    },
+    {
+      "slug": "1182_Diffusion_models_with_physics-guided_inference_for_solving_p",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Multiscale Diffusion Solvers"
+    },
+    {
+      "slug": "1184_Discontinuous_Galerkin_finite_element_operator_network_for_s",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Geometric Operator Decomposition"
+    },
+    {
+      "slug": "1185_Distribution-Free_Uncertainty-Aware_Virtual_Sensing_via_Conf",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Matrix Eigenvalue Estimation"
+    },
+    {
+      "slug": "1186_Distributional_Offline_Continuous-Time_Reinforcement_Learnin",
+      "primary_category": "Control Systems and Differential Operators",
+      "all_categories": [
+        "Control Systems and Differential Operators"
+      ],
+      "sub_category": "Optimal Control via Hamilton-Jacobi"
+    },
+    {
+      "slug": "1187_DPNO_A_Dual_Path_Architecture_For_Neural_Operator",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Adaptive Operator Decomposition"
+    },
+    {
+      "slug": "1188_Effective_Latent_Differential_Equation_Models_via_Attention",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Fourier Neural Operators"
+    },
+    {
+      "slug": "1189_Efficiently_training_SciML_models_with_derivative-informed_t",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Functional Data Classification"
+    },
+    {
+      "slug": "1190_Eigenspectrum_Analysis_of_Neural_Networks_without_Aspect_Rat",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Matrix Eigenvalue Estimation"
+    },
+    {
+      "slug": "1193_Enhancing_material_behavior_discovery_using_embedding-orient",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Adaptive Operator Decomposition"
+    },
+    {
+      "slug": "1194_Ensemble_models_outperform_single_model_uncertainties_and_pr",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Large-Scale Flow Operators"
+    },
+    {
+      "slug": "1196_Equation_identification_for_fluid_flows_via_physics-informed",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Scaled Neural Methods"
+    },
+    {
+      "slug": "1200_Fast_and_Generalizable_parameter-embedded_Neural_Operators_f",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Fourier Neural Operators"
+    },
+    {
+      "slug": "1201_Federated_scientific_machine_learning_for_approximating_func",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Physics-Informed Federated Networks"
+    },
+    {
+      "slug": "1202_FEDONet__Fourier-Embedded_DeepONet_for_Spectrally_Accurate_O",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Scaled Neural Methods"
+    },
+    {
+      "slug": "1203_Finding_geodesics_with_the_Deep_Ritz_method",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Scaled Neural Methods"
+    },
+    {
+      "slug": "1204_Finite_Element_Eigenfunction_Network_FEENet_A_Hybrid_Framewo",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Geometric Operator Decomposition"
+    },
+    {
+      "slug": "1205_Fourier_Neural_Operators_for_Non-Markovian_ProcessesApproxim",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Fourier Neural Operators"
+    },
+    {
+      "slug": "1206_Fracture_Analysis_of_Functionally_Graded_Plates_under_Thermo",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Elastodynamic Crack Operators"
+    },
+    {
+      "slug": "1208_From_LIF_to_QIF_Toward_Differentiable_Spiking_Neurons_for_Sc",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Fourier Neural Operators"
+    },
+    {
+      "slug": "1209_Generalization_Bounds_and_Statistical_Guarantees_for_Multi-T",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "PINN Collocation Bounds"
+    },
+    {
+      "slug": "1210_Generalization_Bounds_for_Physics-Informed_Neural_Networks_f",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Parametric Operator Learning"
+    },
+    {
+      "slug": "1211_Geometry_Matters_Benchmarking_Scientific_ML_Approaches_for_F",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Scientific ML Generalization"
+    },
+    {
+      "slug": "1212_Global_physics-informed_neural_networks_GPINNs_from_local_po",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Scaled Neural Methods"
+    },
+    {
+      "slug": "1213_Goal_oriented_error_estimation_for_adaptive_sampling_of_PINN",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Functional Data Classification"
+    },
+    {
+      "slug": "1214_GREENKAN_Structured_Spatiotemporal_Green-Function_Neural_Ope",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Symmetry-Preserving Amplification"
+    },
+    {
+      "slug": "1215_How_to_Avoid_Trivial_Solutions_in_Physics-Informed_Neural_Ne",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "PINN Collocation Bounds"
+    },
+    {
+      "slug": "1216_Hybrid_DeepONet_Architectures_for_Porous_Media_Flow_Simulati",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Surrogate Neural Operators"
+    },
+    {
+      "slug": "1217_Hybrid_DeepONet_Surrogates_for_Multiphase_Flow_in_Porous_Med",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Surrogate Neural Operators"
+    },
+    {
+      "slug": "1218_Hybrid_Fourier_Neural_Operator_for_Surrogate_Modeling_of_Las",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Quantum Neural Operators"
+    },
+    {
+      "slug": "1219_Hybrid_Iterative_Solvers_with_Geometry-Aware_Neural_Precondi",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Geometric Operator Decomposition"
+    },
+    {
+      "slug": "1220_Improving_the_performance_of_Stein_variational_inference_thr",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Scaled Neural Methods"
+    },
+    {
+      "slug": "1221_Introduction_to_optimization_methods_for_training_SciML_mode",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Functional Data Classification"
+    },
+    {
+      "slug": "1222_Is_Disaggregation_possible_for_HPC_Cognitive_Simulation",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Distributed Deep Learning Acceleration"
+    },
+    {
+      "slug": "1224_Latent_Twins",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Uncertainty Quantification Framework"
+    },
+    {
+      "slug": "1225_Lattice-Boltzmann-Driven_Physics-Informed_Neural_Networks_fo",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Kinetic Physics Simulation"
+    },
+    {
+      "slug": "1226_Learning_Data-Efficient_and_Generalizable_Neural_Operators_v",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Surrogate Neural Dynamics"
+    },
+    {
+      "slug": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Symbolic-Neural Basis Methods"
+    },
+    {
+      "slug": "1228_Learning_Physical_Models_that_Can_Respect_Conservation_Laws",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Infinite-Dimensional Learning"
+    },
+    {
+      "slug": "1229_Learning_Plasma_Dynamics_and_Robust_Rampdown_Trajectories_wi",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Kinetic Theory Neural Methods"
+    },
+    {
+      "slug": "1230_Learning_Rarefied_Gas_Dynamics_with_Physics-Enforced_Neural",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Kinetic Theory Neural Methods"
+    },
+    {
+      "slug": "1231_Learning_to_Control_PDEs_with_Differentiable_Predictive_Cont",
+      "primary_category": "Control Systems and Differential Operators",
+      "all_categories": [
+        "Control Systems and Differential Operators"
+      ],
+      "sub_category": "Feedback Operator Control"
+    },
+    {
+      "slug": "1233_Leveraging_Hamilton-Jacobi_PDEs_with_time-dependent_Hamilton",
+      "primary_category": "Control Systems and Differential Operators",
+      "all_categories": [
+        "Control Systems and Differential Operators"
+      ],
+      "sub_category": "Optimal Control via Hamilton-Jacobi"
+    },
+    {
+      "slug": "1234_Leveraging_physics-informed_neural_networks_PINNs_for_scalab",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Scaled Neural Methods"
+    },
+    {
+      "slug": "1235_Leveraging_viscous_Hamilton-Jacobi_PDEs_for_uncertainty_quan",
+      "primary_category": "Control Systems and Differential Operators",
+      "all_categories": [
+        "Control Systems and Differential Operators"
+      ],
+      "sub_category": "Riccati Equation Inference"
+    },
+    {
+      "slug": "1236_Lie_Generator_Networks_for_Nonlinear_Partial_Differential_Eq",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Symmetry-Preserving Amplification"
+    },
+    {
+      "slug": "1237_Linear-Nonlinear_Fusion_Neural_Operator_for_Partial_Differen",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Adaptive Operator Decomposition"
+    },
+    {
+      "slug": "1238_Lotka-Sharpe_Neural_Operators_for_Control_of_Population_PDEs",
+      "primary_category": "Control Systems and Differential Operators",
+      "all_categories": [
+        "Control Systems and Differential Operators"
+      ],
+      "sub_category": "Feedback Operator Control"
+    },
+    {
+      "slug": "1239_Low-rank_adaptive_physics-informed_HyperDeepONets_for_solvin",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Low-Rank Neural Adaptation"
+    },
+    {
+      "slug": "1240_LUMOS_Democratizing_SciML_Workflows_with_L0-Regularized_Lear",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Neural Network Training Dynamics"
+    },
+    {
+      "slug": "1241_Machine_Learning_and_Deep_Learning_Approaches_in_Thermal_Rem",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Biologically-Informed Forecasting"
+    },
+    {
+      "slug": "1242_Machine_Learning_for_Naval_Architecture_Ocean_and_Marine_Eng",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Lattice Boltzmann Neural Models"
+    },
+    {
+      "slug": "1245_Model_Balancing_Helps_Low-data_Training_and_Fine-tuning",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Neural Network Training Dynamics"
+    },
+    {
+      "slug": "1246_Modeling_chaotic_Lorenz_ODE_System_using_Scientific_Machine",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Symbolic Climate Modeling"
+    },
+    {
+      "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+      "primary_category": "Control Systems and Differential Operators",
+      "all_categories": [
+        "Control Systems and Differential Operators"
+      ],
+      "sub_category": "Partial Integro-Differential Equations"
+    },
+    {
+      "slug": "1250_Modern_Efficient_and_Differentiable_Transport_Equation_Model",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Hybrid Stiff Equation Solvers"
+    },
+    {
+      "slug": "1252_Morphology-_Noise-_and_Resolution-Robust_Ultrasound_Elastici",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Large-Scale Flow Operators"
+    },
+    {
+      "slug": "1253_MPFBench_A_Large_Scale_Dataset_for_SciML_of_Multi-Phase-Flow",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Lattice Boltzmann Neural Models"
+    },
+    {
+      "slug": "1254_Multimodal_Neural_Operators_for_Real-Time_Biomechanical_Mode",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Elastodynamic Crack Operators"
+    },
+    {
+      "slug": "1255_Multimodal_Scientific_Learning_Beyond_Diffusions_and_Flows",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Uncertainty Quantification Framework"
+    },
+    {
+      "slug": "1258_Muon_with_Spectral_Guidance_Efficient_Optimization_for_Scien",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Conditional Generative Models"
+    },
+    {
+      "slug": "1259_MyCrunchGPT_A_chatGPT_assisted_framework_for_scientific_mach",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Symbolic Climate Modeling"
+    },
+    {
+      "slug": "1260_Neural_Measures_for_learning_distributions_of_Random_PDEs",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Uncertainty Quantification Framework"
+    },
+    {
+      "slug": "1261_Neural_Network_Solutions_for_First-Order_Differential_Equati",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Neural Differential Equations"
+    },
+    {
+      "slug": "1262_Neural_Network-Enhanced_Disease_Spread_Dynamics_Over_Time_an",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Disease Vaccination Economics"
+    },
+    {
+      "slug": "1263_Neural_Operators_for_Power_Systems_A_Physics-Informed_Framew",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Surrogate Neural Dynamics"
+    },
+    {
+      "slug": "1264_NeuralUQ_A_comprehensive_library_for_uncertainty_quantificat",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Magnetic Field Inference"
+    },
+    {
+      "slug": "1268_OkadaTorch_A_Differentiable_Programming_of_Okada_Model_to_Ca",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Symbolic Climate Modeling"
+    },
+    {
+      "slug": "1269_On_Neural_Scaling_Laws_for_Weather_Emulation_through_Continu",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Neural Network Training Dynamics"
+    },
+    {
+      "slug": "1270_On_the_definition_and_importance_of_interpretability_in_scie",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Scientific Interpretability Models"
+    },
+    {
+      "slug": "1271_On_Training_Derivative-Constrained_Neural_Networks",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Low-Rank Neural Adaptation"
+    },
+    {
+      "slug": "1272_Optimising_pandemic_response_through_vaccination_strategies",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Disease Vaccination Economics"
+    },
+    {
+      "slug": "1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Scaled Neural Methods"
+    },
+    {
+      "slug": "1275_Performance_Assessment_on_Neural_Operator_Surrogate_Models_F",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Quantum Neural Operators"
+    },
+    {
+      "slug": "1276_Performance_of_Neural_and_Polynomial_Operator_Surrogates",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Large-Scale Flow Operators"
+    },
+    {
+      "slug": "1277_Physics-constrained_polynomial_chaos_expansion_for_scientifi",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Uncertainty Quantification Framework"
+    },
+    {
+      "slug": "1278_Physics-Guided_Transformer_PGT_Physics-Aware_Attention_Mecha",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Symbolic-Neural Basis Methods"
+    },
+    {
+      "slug": "1279_Physics-informed_deep_operator_network_for_traffic_state_est",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Physics-Informed Federated Networks"
+    },
+    {
+      "slug": "1281_Physics-Informed_Operator_Learning_for_Hemodynamic_Modeling",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Lightweight Knowledge Distillation"
+    },
+    {
+      "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Partition of Unity Operators"
+    },
+    {
+      "slug": "1283_Physiologically_Informed_Deep_Learning_A_Multi-Scale_Framewo",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Biologically-Informed Forecasting"
+    },
+    {
+      "slug": "1285_PICS_A_Partition-of-unity_Information-geometric_Certified_So",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Multiscale Diffusion Solvers"
+    },
+    {
+      "slug": "1286_PINNs_for_Stochastic_Dynamics_Modeling_Brownian_Motion_via_V",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Kinetic Physics Simulation"
+    },
+    {
+      "slug": "1287_PINNs_in_PDE_Constrained_Optimal_Control_Problems_Direct_vs",
+      "primary_category": "Control Systems and Differential Operators",
+      "all_categories": [
+        "Control Systems and Differential Operators"
+      ],
+      "sub_category": "Optimal Control via Hamilton-Jacobi"
+    },
+    {
+      "slug": "1288_PIP2_Net_Physics-informed_Partition_Penalty_Deep_Operator_Ne",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Partition of Unity Operators"
+    },
+    {
+      "slug": "1289_PO-CKANPhysics_Informed_Deep_Operator_Kolmogorov_Arnold_Netw",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Kolmogorov-Arnold Representations"
+    },
+    {
+      "slug": "1290_Polynomial_Chaos_Expansion_for_Operator_Learning",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Uncertainty Quantification Framework"
+    },
+    {
+      "slug": "1291_Position_Optimization_in_SciML_Should_Employ_the_Function_Sp",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Infinite-Dimensional Learning"
+    },
+    {
+      "slug": "1292_Possibility_Theory_Quantification_in_Human_Capital_Managemen",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Disease Vaccination Economics"
+    },
+    {
+      "slug": "1293_Predictor-Based_Output-Feedback_Control_of_Linear_Systems_wi",
+      "primary_category": "Control Systems and Differential Operators",
+      "all_categories": [
+        "Control Systems and Differential Operators"
+      ],
+      "sub_category": "Feedback Operator Control"
+    },
+    {
+      "slug": "1294_Push_Concurrent_Probabilistic_Programming_for_Bayesian_Deep",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Distributed Deep Learning Acceleration"
+    },
+    {
+      "slug": "1295_PVD-ONet_A_Multi-scale_Neural_Operator_Method_for_Singularly",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Fluid Dynamics Networks"
+    },
+    {
+      "slug": "1296_Quantification_of_Uncertainty_and_Its_Propagation_in_Seismic",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Physics-Informed Bayesian Inversion"
+    },
+    {
+      "slug": "1297_RAMS_Residual-based_adversarial-gradient_moving_sample_metho",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Adversarial PDE Solvers"
+    },
+    {
+      "slug": "1299_Real-time_control_of_multiphase_processes_with_learned_opera",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Surrogate Neural Dynamics"
+    },
+    {
+      "slug": "1300_ReBaNO_Reduced_Basis_Neural_Operator_Mitigating_Generalizati",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Partition of Unity Operators"
+    },
+    {
+      "slug": "1302_ReservoirComputingjl_An_Efficient_and_Modular_Library_for_Re",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Neural Differential Equations"
+    },
+    {
+      "slug": "1303_Resolution-Independent_Machine_Learning_Heat_Flux_Closure_fo",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Multiscale Diffusion Solvers"
+    },
+    {
+      "slug": "1304_Revisiting_Conservativeness_in_Fluid_Dynamics_Failure_of_Non",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Kinetic Theory Neural Methods"
+    },
+    {
+      "slug": "1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System",
+      "primary_category": "Control Systems and Differential Operators",
+      "all_categories": [
+        "Control Systems and Differential Operators"
+      ],
+      "sub_category": "Partial Integro-Differential Equations"
+    },
+    {
+      "slug": "1306_Robust_Parameter_and_State_Estimation_in_Multiscale_Neuronal",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Neural Differential Equations"
+    },
+    {
+      "slug": "1307_Robust_stabilization_of_hyperbolic_PDE-ODE_systems_via_Neura",
+      "primary_category": "Control Systems and Differential Operators",
+      "all_categories": [
+        "Control Systems and Differential Operators"
+      ],
+      "sub_category": "Feedback Operator Control"
+    },
+    {
+      "slug": "1308_Sampling-Horizon_Neural_Operator_Predictors_for_Nonlinear_Co",
+      "primary_category": "Control Systems and Differential Operators",
+      "all_categories": [
+        "Control Systems and Differential Operators"
+      ],
+      "sub_category": "Feedback Operator Control"
+    },
+    {
+      "slug": "1309_SciML_Agents_Write_the_Solver_Not_the_Solution",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Hybrid Stiff Equation Solvers"
+    },
+    {
+      "slug": "1318_Semi-Explicit_Neural_DAEs_Learning_Long-Horizon_Dynamical_Sy",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Constrained PINN Training"
+    },
+    {
+      "slug": "1319_Signal_Enhancement_for_Magnetic_Navigation_Challenge_Problem",
+      "primary_category": "Applied Classification and Material Science",
+      "all_categories": [
+        "Applied Classification and Material Science"
+      ],
+      "sub_category": "Magnetic Field Inference"
+    },
+    {
+      "slug": "1320_Simple_yet_Effective_Low-Rank_Spatial_Attention_for_Neural_O",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Conditional Generative Models"
+    },
+    {
+      "slug": "1321_SIMR-NO_A_Spectrally-Informed_Multi-Resolution_Neural_Operat",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Multi-Fidelity Image Reconstruction"
+    },
+    {
+      "slug": "1323_Speeding_up_and_reducing_memory_usage_for_scientific_machine",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Symbolic Climate Modeling"
+    },
+    {
+      "slug": "1324_Spiking_Neural_Operators_for_Scientific_Machine_Learning",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Fourier Neural Operators"
+    },
+    {
+      "slug": "1325_Subject-Specific_Low-Field_MRI_Synthesis_via_a_Neural_Operat",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Multi-Fidelity Image Reconstruction"
+    },
+    {
+      "slug": "1326_SuperBench_A_Super-Resolution_Benchmark_Dataset_for_Scientif",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Symbolic Climate Modeling"
+    },
+    {
+      "slug": "1327_Surrogate_Modeling_for_Neutron_Transport_A_Neural_Operator_A",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Fourier Neural Operators"
+    },
+    {
+      "slug": "1329_Symbolic--KAN_Kolmogorov-Arnold_Networks_with_Discrete_Symbo",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Symbolic-Neural Basis Methods"
+    },
+    {
+      "slug": "1330_Symbolic-Numeric_Integration_of_Univariate_Expressions_based",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Symbolic Climate Modeling"
+    },
+    {
+      "slug": "1331_Tackling_multiphysics_problems_via_finite_element-guided_phy",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Elastodynamic Crack Operators"
+    },
+    {
+      "slug": "1332_Towards_Universal_Solvers_Using_PGD_Attack_in_Active_Learnin",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Adversarial PDE Solvers"
+    },
+    {
+      "slug": "1333_Transcending_Sparse_Measurement_Limits_Operator-Learning-Dri",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Inverse Scattering Problems"
+    },
+    {
+      "slug": "1334_Translation_Invariance_of_Neural_Operators_for_the_FitzHugh-",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Fourier Neural Operators"
+    },
+    {
+      "slug": "1335_Two_Teachers_Better_Than_One_Hardware-Physics_Co-Guided_Dist",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "Lightweight Knowledge Distillation"
+    },
+    {
+      "slug": "1336_Uni-Flow_a_unified_autoregressive-diffusion_model_for_comple",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Kinetic Theory Neural Methods"
+    },
+    {
+      "slug": "1337_Unifying_and_extending_Diffusion_Models_through_PDEs_for_sol",
+      "primary_category": "Control Systems and Differential Operators",
+      "all_categories": [
+        "Control Systems and Differential Operators"
+      ],
+      "sub_category": "Riccati Equation Inference"
+    },
+    {
+      "slug": "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Surrogate Neural Dynamics"
+    },
+    {
+      "slug": "1339_Using_Deep_Operators_to_Create_Spatio-temporal_Surrogates_fo",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Surrogate Neural Dynamics"
+    },
+    {
+      "slug": "1340_Using_Neural_Implicit_Flow_To_Represent_Latent_Dynamics_Of_C",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Kolmogorov-Arnold Representations"
+    },
+    {
+      "slug": "1341_Using_Uncertainty_Quantification_to_Characterize_and_Improve",
+      "primary_category": "Neural Network Optimization and Training",
+      "all_categories": [
+        "Neural Network Optimization and Training"
+      ],
+      "sub_category": "PINN Collocation Bounds"
+    },
+    {
+      "slug": "1342_Utilising_a_learned_forward_operator_in_the_inverse_problem",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Inverse Scattering Problems"
+    },
+    {
+      "slug": "1343_Vector-Valued_Reproducing_Kernel_Banach_Spaces_for_Neural_Ne",
+      "primary_category": "Operator Learning and Neural Surrogates",
+      "all_categories": [
+        "Operator Learning and Neural Surrogates"
+      ],
+      "sub_category": "Symbolic-Neural Basis Methods"
+    },
+    {
+      "slug": "1345_Visualizing_the_loss_landscapes_of_physics-informed_neural_n",
+      "primary_category": "Physics-Informed Inverse Problems",
+      "all_categories": [
+        "Physics-Informed Inverse Problems"
+      ],
+      "sub_category": "Scaled Neural Methods"
+    },
+    {
+      "slug": "1346_What_You_See_is_Not_What_You_Get_Neural_Partial_Differential",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Scientific Interpretability Models"
+    },
+    {
+      "slug": "1347_Zeroth-Order_SciML_Non-intrusive_Integration_of_Scientific_S",
+      "primary_category": "Scientific Machine Learning Applications",
+      "all_categories": [
+        "Scientific Machine Learning Applications"
+      ],
+      "sub_category": "Knowledge-Evolving Agent Systems"
+    }
+  ]
+}

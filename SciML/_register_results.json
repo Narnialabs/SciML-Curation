@@ -1,0 +1,2096 @@
+{
+  "registered": [
+    {
+      "title": "A variational framework for residual-based adaptivity in neural PDE solvers and operator learning",
+      "zotero_key": "5V8TJMMA",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A variational framework for residual-based adaptivity in neural PDE solvers and .pdf"
+    },
+    {
+      "title": "Bridging Physics and Data in Metal Powder Bed Fusion with Scientific Machine Learning",
+      "zotero_key": "5H9BA8I5",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Bridging Physics and Data in Metal Powder Bed Fusion with Scientific Machine Lea.pdf"
+    },
+    {
+      "title": "RAMS: Residual‐Based Adversarial‐Gradient Moving Sample Method for Scientific Machine Learning in Solving Partial Differential Equations",
+      "zotero_key": "VVFX2QDP",
+      "pdf": false
+    },
+    {
+      "title": "<b>Scientific Machine Learning, Differentiable Simulation, and Astroinformatics</b>",
+      "zotero_key": "KVQKWBB8",
+      "pdf": false
+    },
+    {
+      "title": "<b>Scientific Machine Learning, Differentiable Simulation, and Astroinformatics</b>",
+      "zotero_key": "9K48EMBX",
+      "pdf": false
+    },
+    {
+      "title": "LUMOS: Democratizing SciML Workflows with L0-Regularized Learning for Unified Feature and Parameter Adaptation",
+      "zotero_key": "XEZFPNZ7",
+      "pdf": false
+    },
+    {
+      "title": "Learning Data-Efficient and Generalizable Neural Operators via Fundamental Physics Knowledge",
+      "zotero_key": "BBPQH6ZV",
+      "pdf": false
+    },
+    {
+      "title": "A Unified Physics-Informed Neural Network for Modeling Coupled Electro- and Elastodynamic Wave Propagation Using Three-Stage Loss Optimization",
+      "zotero_key": "BN4M9GII",
+      "pdf": false
+    },
+    {
+      "title": "Conquering the Curse of Dimensionality with Graph-Enhanced Scientific Machine Learning",
+      "zotero_key": "FGUAHQP3",
+      "pdf": false
+    },
+    {
+      "title": "Conquering the Curse of Dimensionality with Graph-Enhanced Scientific Machine Learning",
+      "zotero_key": "XX38WENN",
+      "pdf": false
+    },
+    {
+      "title": "A Benchmarking Study for Algorithm Selection in Scientific Machine Learning (SciML): PINN vs. gPINN for Solving Partial Differential Equations",
+      "zotero_key": "HZ92D9IH",
+      "pdf": false
+    },
+    {
+      "title": "Physiologically Informed Deep Learning: A Multi-Scale Framework for Next-Generation PBPK Modeling",
+      "zotero_key": "64CCJJUG",
+      "pdf": false
+    },
+    {
+      "title": "ATLAS : Adaptive Self-Evolutionary Research Agent with Task-Distributed Multi-LLM Supporters",
+      "zotero_key": "W6UA3ZNX",
+      "pdf": false
+    },
+    {
+      "title": "Multimodal Scientific Learning Beyond Diffusions and Flows",
+      "zotero_key": "ATWJZ9JI",
+      "pdf": false
+    },
+    {
+      "title": "LUMOS: Democratizing SciML Workflows with L0-Regularized Learning for Unified Feature and Parameter Adaptation",
+      "zotero_key": "MGE4G9TI",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/LUMOS Democratizing SciML Workflows with L0-Regularized Learning for Unified Fea.pdf"
+    },
+    {
+      "title": "Learning Data-Efficient and Generalizable Neural Operators via Fundamental Physics Knowledge",
+      "zotero_key": "VA39VJAJ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Learning Data-Efficient and Generalizable Neural Operators via Fundamental Physi.pdf"
+    },
+    {
+      "title": "A Unified Physics-Informed Neural Network for Modeling Coupled Electro- and Elastodynamic Wave Propagation Using Three-Stage Loss Optimization",
+      "zotero_key": "MQ4DGBIQ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A Unified Physics-Informed Neural Network for Modeling Coupled Electro- and Elas.pdf"
+    },
+    {
+      "title": "Physiologically Informed Deep Learning: A Multi-Scale Framework for Next-Generation PBPK Modeling",
+      "zotero_key": "P3QT9WQ7",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physiologically Informed Deep Learning A Multi-Scale Framework for Next-Generati.pdf"
+    },
+    {
+      "title": "ATLAS : Adaptive Self-Evolutionary Research Agent with Task-Distributed Multi-LLM Supporters",
+      "zotero_key": "C8EAFNWI",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/ATLAS Adaptive Self-Evolutionary Research Agent with Task-Distributed Multi-LLM .pdf"
+    },
+    {
+      "title": "Multimodal Scientific Learning Beyond Diffusions and Flows",
+      "zotero_key": "VQTIDHG9",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Multimodal Scientific Learning Beyond Diffusions and Flows.pdf"
+    },
+    {
+      "title": "Introduction to optimization methods for training SciML models",
+      "zotero_key": "ZZ5W2JGA",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Introduction to optimization methods for training SciML models.pdf"
+    },
+    {
+      "title": "ATHENA: Agentic Team for Hierarchical Evolutionary Numerical Algorithms",
+      "zotero_key": "F22DAP2W",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/ATHENA Agentic Team for Hierarchical Evolutionary Numerical Algorithms.pdf"
+    },
+    {
+      "title": "Adaptive tumor growth forecasting via neural & universal ODEs",
+      "zotero_key": "83HWUBH5",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Adaptive tumor growth forecasting via neural & universal ODEs.pdf"
+    },
+    {
+      "title": "Algorithms and Scientific Software for Quasi-Monte Carlo, Fast Gaussian Process Regression, and Scientific Machine Learning",
+      "zotero_key": "BJ3TNV9X",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Algorithms and Scientific Software for Quasi-Monte Carlo, Fast Gaussian Process .pdf"
+    },
+    {
+      "title": "Designing Preconditioners for SGD: Local Conditioning, Noise Floors, and Basin Stability",
+      "zotero_key": "7DWP876F",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Designing Preconditioners for SGD Local Conditioning, Noise Floors, and Basin St.pdf"
+    },
+    {
+      "title": "AgenticSciML: Collaborative Multi-Agent Systems for Emergent Discovery in Scientific Machine Learning",
+      "zotero_key": "Q3M9ZQC4",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/AgenticSciML Collaborative Multi-Agent Systems for Emergent Discovery in Scienti.pdf"
+    },
+    {
+      "title": "Finding geodesics with the Deep Ritz method",
+      "zotero_key": "GAJEWCW8",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Finding geodesics with the Deep Ritz method.pdf"
+    },
+    {
+      "title": "Bayesian Physics Informed Neural Networks for Reliable Transformer Prognostics",
+      "zotero_key": "B4TJ6787",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Bayesian Physics Informed Neural Networks for Reliable Transformer Prognostics.pdf"
+    },
+    {
+      "title": "SciML Agents: Write the Solver, Not the Solution",
+      "zotero_key": "D5QU664D",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/SciML Agents Write the Solver, Not the Solution.pdf"
+    },
+    {
+      "title": "RAMS: Residual-based adversarial-gradient moving sample method for scientific machine learning in solving partial differential equations",
+      "zotero_key": "V2HNX9VB",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/RAMS Residual-based adversarial-gradient moving sample method for scientific mac.pdf"
+    },
+    {
+      "title": "Polynomial Chaos Expansion for Operator Learning",
+      "zotero_key": "K6UP45GN",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Polynomial Chaos Expansion for Operator Learning.pdf"
+    },
+    {
+      "title": "OkadaTorch: A Differentiable Programming of Okada Model to Calculate Displacements and Strains from Fault Parameters",
+      "zotero_key": "SCMNTQMD",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/OkadaTorch A Differentiable Programming of Okada Model to Calculate Displacement.pdf"
+    },
+    {
+      "title": "Modeling Partially Observed Nonlinear Dynamical Systems and Efficient Data Assimilation via Discrete-Time Conditional Gaussian Koopman Network",
+      "zotero_key": "XQ637IEQ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Modeling Partially Observed Nonlinear Dynamical Systems and Efficient Data Assim.pdf"
+    },
+    {
+      "title": "Neural Measures for learning distributions of Random PDEs",
+      "zotero_key": "6HWB2TK3",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Neural Measures for learning distributions of Random PDEs.pdf"
+    },
+    {
+      "title": "An Attention-based Spatio-Temporal Neural Operator for Evolving Physics",
+      "zotero_key": "KQ47CWF7",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/An Attention-based Spatio-Temporal Neural Operator for Evolving Physics.pdf"
+    },
+    {
+      "title": "Universal Differential Equations for Scientific Machine Learning of Node-Wise Battery Dynamics in Smart Grids",
+      "zotero_key": "G646S97K",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Universal Differential Equations for Scientific Machine Learning of Node-Wise Ba.pdf"
+    },
+    {
+      "title": "Eigenspectrum Analysis of Neural Networks without Aspect Ratio Bias",
+      "zotero_key": "ECI36UIZ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Eigenspectrum Analysis of Neural Networks without Aspect Ratio Bias.pdf"
+    },
+    {
+      "title": "Uncertainty quantification and stability of neural operators for prediction of three-dimensional turbulence",
+      "zotero_key": "H6MKEMSR",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Uncertainty quantification and stability of neural operators for prediction of t.pdf"
+    },
+    {
+      "title": "Semi-Explicit Neural DAEs: Learning Long-Horizon Dynamical Systems with Algebraic Constraints",
+      "zotero_key": "GHI6NJFC",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Semi-Explicit Neural DAEs Learning Long-Horizon Dynamical Systems with Algebraic.pdf"
+    },
+    {
+      "title": "Scientific machine learning in Hydrology: a unified perspective",
+      "zotero_key": "SHA66IGB",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Scientific machine learning in Hydrology a unified perspective.pdf"
+    },
+    {
+      "title": "On the definition and importance of interpretability in scientific machine learning",
+      "zotero_key": "RRB85NMT",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/On the definition and importance of interpretability in scientific machine learn.pdf"
+    },
+    {
+      "title": "Unifying and extending Diffusion Models through PDEs for solving Inverse Problems",
+      "zotero_key": "UF85JNZP",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Unifying and extending Diffusion Models through PDEs for solving Inverse Problem.pdf"
+    },
+    {
+      "title": "3D Neural Operator-Based Flow Surrogates around 3D geometries: Signed Distance Functions and Derivative Constraints",
+      "zotero_key": "NKJ3I9FP",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/3D Neural Operator-Based Flow Surrogates around 3D geometries Signed Distance Fu.pdf"
+    },
+    {
+      "title": "Global physics-informed neural networks (GPINNs): from local point-wise constraint to global nodal association",
+      "zotero_key": "5M4EP2H5",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Global physics-informed neural networks (GPINNs) from local point-wise constrain.pdf"
+    },
+    {
+      "title": "Learning Plasma Dynamics and Robust Rampdown Trajectories with Predict-First Experiments at TCV",
+      "zotero_key": "DTRXXQG2",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Learning Plasma Dynamics and Robust Rampdown Trajectories with Predict-First Exp.pdf"
+    },
+    {
+      "title": "MPFBench: A Large Scale Dataset for SciML of Multi-Phase-Flows: Droplet and Bubble Dynamics",
+      "zotero_key": "PTPQ5E2C",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/MPFBench A Large Scale Dataset for SciML of Multi-Phase-Flows Droplet and Bubble.pdf"
+    },
+    {
+      "title": "Combining physics-based and data-driven models: advancing the frontiers of research with Scientific Machine Learning",
+      "zotero_key": "ICBZMKTQ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Combining physics-based and data-driven models advancing the frontiers of resear.pdf"
+    },
+    {
+      "title": "Optimizing the Optimizer for Physics-Informed Neural Networks and Kolmogorov-Arnold Networks",
+      "zotero_key": "XA5DAS3D",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Optimizing the Optimizer for Physics-Informed Neural Networks and Kolmogorov-Arn.pdf"
+    },
+    {
+      "title": "Geometry Matters: Benchmarking Scientific ML Approaches for Flow Prediction around Complex Geometries",
+      "zotero_key": "PUGSF65P",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Geometry Matters Benchmarking Scientific ML Approaches for Flow Prediction aroun.pdf"
+    },
+    {
+      "title": "Data-Efficient Inference of Neural Fluid Fields via SciML Foundation Model",
+      "zotero_key": "XKUCQWQK",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Data-Efficient Inference of Neural Fluid Fields via SciML Foundation Model.pdf"
+    },
+    {
+      "title": "Quantification of Uncertainty and Its Propagation in Seismic Velocity Structure and Earthquake Source Inversion",
+      "zotero_key": "ZPPFA2R8",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Quantification of Uncertainty and Its Propagation in Seismic Velocity Structure .pdf"
+    },
+    {
+      "title": "What You See is Not What You Get: Neural Partial Differential Equations and The Illusion of Learning",
+      "zotero_key": "ECEMSC5B",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/What You See is Not What You Get Neural Partial Differential Equations and The I.pdf"
+    },
+    {
+      "title": "Physics-Informed Neural Networks for Electrical Circuit Analysis: Applications in Dielectric Material Modeling",
+      "zotero_key": "5SJN2P37",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physics-Informed Neural Networks for Electrical Circuit Analysis Applications in.pdf"
+    },
+    {
+      "title": "Modern, Efficient, and Differentiable Transport Equation Models using JAX: Applications to Population Balance Equations",
+      "zotero_key": "BC8U4ZWX",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Modern, Efficient, and Differentiable Transport Equation Models using JAX Applic.pdf"
+    },
+    {
+      "title": "Neural Network-Enhanced Disease Spread Dynamics Over Time and Space",
+      "zotero_key": "CCCSVRVF",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Neural Network-Enhanced Disease Spread Dynamics Over Time and Space.pdf"
+    },
+    {
+      "title": "A comparative study of NeuralODE and Universal ODE approaches to solving Chandrasekhar White Dwarf equation",
+      "zotero_key": "PAHG8I96",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A comparative study of NeuralODE and Universal ODE approaches to solving Chandra.pdf"
+    },
+    {
+      "title": "A Scientific Machine Learning Approach for Predicting and Forecasting Battery Degradation in Electric Vehicles",
+      "zotero_key": "WVBZB4T6",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A Scientific Machine Learning Approach for Predicting and Forecasting Battery De.pdf"
+    },
+    {
+      "title": "Federated scientific machine learning for approximating functions and solving differential equations with data heterogeneity",
+      "zotero_key": "VH6ISB3I",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Federated scientific machine learning for approximating functions and solving di.pdf"
+    },
+    {
+      "title": "Model Balancing Helps Low-data Training and Fine-tuning",
+      "zotero_key": "4FFFVIMG",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Model Balancing Helps Low-data Training and Fine-tuning.pdf"
+    },
+    {
+      "title": "Modeling chaotic Lorenz ODE System using Scientific Machine Learning",
+      "zotero_key": "RQCI8288",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Modeling chaotic Lorenz ODE System using Scientific Machine Learning.pdf"
+    },
+    {
+      "title": "Scientific Machine Learning Seismology",
+      "zotero_key": "MDRFZFTK",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Scientific Machine Learning Seismology.pdf"
+    },
+    {
+      "title": "Physics-Informed Neural Networks with Trust-Region Sequential Quadratic Programming",
+      "zotero_key": "JXSDEE5Z",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physics-Informed Neural Networks with Trust-Region Sequential Quadratic Programm.pdf"
+    },
+    {
+      "title": "Equation identification for fluid flows via physics-informed neural networks",
+      "zotero_key": "FR648ABE",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Equation identification for fluid flows via physics-informed neural networks.pdf"
+    },
+    {
+      "title": "Applications of Scientific Machine Learning for the Analysis of Functionally Graded Porous Beams",
+      "zotero_key": "DQD3H86K",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Applications of Scientific Machine Learning for the Analysis of Functionally Gra.pdf"
+    },
+    {
+      "title": "Improving the performance of Stein variational inference through extreme sparsification of physically-constrained neural network models",
+      "zotero_key": "33SGHKQU",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Improving the performance of Stein variational inference through extreme sparsif.pdf"
+    },
+    {
+      "title": "Using Neural Implicit Flow To Represent Latent Dynamics Of Canonical Systems",
+      "zotero_key": "UBWJEMXM",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Using Neural Implicit Flow To Represent Latent Dynamics Of Canonical Systems.pdf"
+    },
+    {
+      "title": "Leveraging viscous Hamilton-Jacobi PDEs for uncertainty quantification in scientific machine learning",
+      "zotero_key": "T94FGS6A",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Leveraging viscous Hamilton-Jacobi PDEs for uncertainty quantification in scient.pdf"
+    },
+    {
+      "title": "Using Uncertainty Quantification to Characterize and Improve Out-of-Domain Learning for PDEs",
+      "zotero_key": "CZTBXFE5",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Using Uncertainty Quantification to Characterize and Improve Out-of-Domain Learn.pdf"
+    },
+    {
+      "title": "Physics-constrained polynomial chaos expansion for scientific machine learning and uncertainty quantification",
+      "zotero_key": "BVAFUCX5",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physics-constrained polynomial chaos expansion for scientific machine learning a.pdf"
+    },
+    {
+      "title": "Position: Optimization in SciML Should Employ the Function Space Geometry",
+      "zotero_key": "FSSVB9W5",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Position Optimization in SciML Should Employ the Function Space Geometry.pdf"
+    },
+    {
+      "title": "Speeding up and reducing memory usage for scientific machine learning via mixed precision",
+      "zotero_key": "44PIH3PZ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Speeding up and reducing memory usage for scientific machine learning via mixed .pdf"
+    },
+    {
+      "title": "Scientific Machine Learning Based Reduced-Order Models for Plasma Turbulence Simulations",
+      "zotero_key": "6IU4EEIP",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Scientific Machine Learning Based Reduced-Order Models for Plasma Turbulence Sim.pdf"
+    },
+    {
+      "title": "Uncertainty quantification for noisy inputs-outputs in physics-informed neural networks and neural operators",
+      "zotero_key": "67SWNIN3",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Uncertainty quantification for noisy inputs-outputs in physics-informed neural n.pdf"
+    },
+    {
+      "title": "Leveraging Hamilton-Jacobi PDEs with time-dependent Hamiltonians for continual scientific machine learning",
+      "zotero_key": "4RPKNHRF",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Leveraging Hamilton-Jacobi PDEs with time-dependent Hamiltonians for continual s.pdf"
+    },
+    {
+      "title": "Ensemble models outperform single model uncertainties and predictions for operator-learning of hypersonic flows",
+      "zotero_key": "V6TZXFJ8",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Ensemble models outperform single model uncertainties and predictions for operat.pdf"
+    },
+    {
+      "title": "On Training Derivative-Constrained Neural Networks",
+      "zotero_key": "XX5IF4EQ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/On Training Derivative-Constrained Neural Networks.pdf"
+    },
+    {
+      "title": "A physics-informed deep learning approach for solving strongly degenerate parabolic problems",
+      "zotero_key": "P7VWJWUS",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A physics-informed deep learning approach for solving strongly degenerate parabo.pdf"
+    },
+    {
+      "title": "Effective Latent Differential Equation Models via Attention and Multiple Shooting",
+      "zotero_key": "NFJ5T567",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Effective Latent Differential Equation Models via Attention and Multiple Shootin.pdf"
+    },
+    {
+      "title": "MyCrunchGPT: A chatGPT assisted framework for scientific machine learning",
+      "zotero_key": "BSCGA8Q5",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/MyCrunchGPT A chatGPT assisted framework for scientific machine learning.pdf"
+    },
+    {
+      "title": "SuperBench: A Super-Resolution Benchmark Dataset for Scientific Machine Learning",
+      "zotero_key": "599K7849",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/SuperBench A Super-Resolution Benchmark Dataset for Scientific Machine Learning.pdf"
+    },
+    {
+      "title": "Push: Concurrent Probabilistic Programming for Bayesian Deep Learning",
+      "zotero_key": "FCNS3U35",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Push Concurrent Probabilistic Programming for Bayesian Deep Learning.pdf"
+    },
+    {
+      "title": "Towards Foundation Models for Scientific Machine Learning: Characterizing Scaling and Transfer Behavior",
+      "zotero_key": "WE6RUTZB",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Towards Foundation Models for Scientific Machine Learning Characterizing Scaling.pdf"
+    },
+    {
+      "title": "Learning Neural PDE Solvers with Parameter-Guided Channel Attention",
+      "zotero_key": "XVW5BAB4",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Learning Neural PDE Solvers with Parameter-Guided Channel Attention.pdf"
+    },
+    {
+      "title": "CoolPINNs: A Physics-informed Neural Network Modeling of Active Cooling in Vascular Systems",
+      "zotero_key": "NSH5PMIE",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/CoolPINNs A Physics-informed Neural Network Modeling of Active Cooling in Vascul.pdf"
+    },
+    {
+      "title": "Possibility Theory Quantification in Human Capital Management: A Scientific Machine Learning (SciML) Perspective",
+      "zotero_key": "WMAG4NUB",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Possibility Theory Quantification in Human Capital Management A Scientific Machi.pdf"
+    },
+    {
+      "title": "Learning Physical Models that Can Respect Conservation Laws",
+      "zotero_key": "T9NN2EBB",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Learning Physical Models that Can Respect Conservation Laws.pdf"
+    },
+    {
+      "title": "L-HYDRA: Multi-Head Physics-Informed Neural Networks",
+      "zotero_key": "KGHS5Q33",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/L-HYDRA Multi-Head Physics-Informed Neural Networks.pdf"
+    },
+    {
+      "title": "A Robust Scientific Machine Learning for Optimization: A Novel Robustness Theorem",
+      "zotero_key": "VNMEZTZW",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A Robust Scientific Machine Learning for Optimization A Novel Robustness Theorem.pdf"
+    },
+    {
+      "title": "A Robust Learning Methodology for Uncertainty-aware Scientific Machine Learning models",
+      "zotero_key": "G5XD54TB",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A Robust Learning Methodology for Uncertainty-aware Scientific Machine Learning .pdf"
+    },
+    {
+      "title": "NeuralUQ: A comprehensive library for uncertainty quantification in neural differential equations and operators",
+      "zotero_key": "X2REHNDC",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/NeuralUQ A comprehensive library for uncertainty quantification in neural differ.pdf"
+    },
+    {
+      "title": "Spiking Neural Operators for Scientific Machine Learning",
+      "zotero_key": "P8KJFBM9",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Spiking Neural Operators for Scientific Machine Learning.pdf"
+    },
+    {
+      "title": "Symbolic-Numeric Integration of Univariate Expressions based on Sparse Regression",
+      "zotero_key": "8U6KXXC6",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Symbolic-Numeric Integration of Univariate Expressions based on Sparse Regressio.pdf"
+    },
+    {
+      "title": "How to Avoid Trivial Solutions in Physics-Informed Neural Networks",
+      "zotero_key": "PTF9HQ9R",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/How to Avoid Trivial Solutions in Physics-Informed Neural Networks.pdf"
+    },
+    {
+      "title": "Is Disaggregation possible for HPC Cognitive Simulation?",
+      "zotero_key": "QQFSCFSQ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Is Disaggregation possible for HPC Cognitive Simulation.pdf"
+    },
+    {
+      "title": "Machine Learning for Naval Architecture, Ocean and Marine Engineering",
+      "zotero_key": "U5JSPKK7",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Machine Learning for Naval Architecture, Ocean and Marine Engineering.pdf"
+    },
+    {
+      "title": "Applications of physics-informed scientific machine learning in subsurface science: A survey",
+      "zotero_key": "KXW683MN",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Applications of physics-informed scientific machine learning in subsurface scien.pdf"
+    },
+    {
+      "title": "Distributional Offline Continuous-Time Reinforcement Learning with Neural Physics-Informed PDEs (SciPhy RL for DOCTR-L)",
+      "zotero_key": "I6IWFIWW",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Distributional Offline Continuous-Time Reinforcement Learning with Neural Physic.pdf"
+    },
+    {
+      "title": "Deep Generative Models that Solve PDEs: Distributed Computing for Training Large Data-Free Models",
+      "zotero_key": "NUETF2SD",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Deep Generative Models that Solve PDEs Distributed Computing for Training Large .pdf"
+    },
+    {
+      "title": "Signal Enhancement for Magnetic Navigation Challenge Problem",
+      "zotero_key": "FRRSSBID",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Signal Enhancement for Magnetic Navigation Challenge Problem.pdf"
+    },
+    {
+      "title": "Muon with Spectral Guidance: Efficient Optimization for Scientific Machine Learning",
+      "zotero_key": "UF2VIUTS",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Muon with Spectral Guidance Efficient Optimization for Scientific Machine Learni.pdf"
+    },
+    {
+      "title": "From LIF to QIF: Toward Differentiable Spiking Neurons for Scientific Machine Learning",
+      "zotero_key": "A3FKN9TV",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/From LIF to QIF Toward Differentiable Spiking Neurons for Scientific Machine Lea.pdf"
+    },
+    {
+      "title": "Neural Operators for Power Systems: A Physics-Informed Framework for Modeling Power System Components",
+      "zotero_key": "6JTMFQWZ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Neural Operators for Power Systems A Physics-Informed Framework for Modeling Pow.pdf"
+    },
+    {
+      "title": "Physics-Informed Neural Networks and Neural Operators for Parametric PDEs",
+      "zotero_key": "KCZMBP4R",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physics-Informed Neural Networks and Neural Operators for Parametric PDEs.pdf"
+    },
+    {
+      "title": "Physics-Informed Operator Learning for Hemodynamic Modeling",
+      "zotero_key": "9C5XRSPC",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physics-Informed Operator Learning for Hemodynamic Modeling.pdf"
+    },
+    {
+      "title": "ReBaNO: Reduced Basis Neural Operator Mitigating Generalization Gaps and Achieving Discretization Invariance",
+      "zotero_key": "BDFWP6Q8",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/ReBaNO Reduced Basis Neural Operator Mitigating Generalization Gaps and Achievin.pdf"
+    },
+    {
+      "title": "Morephy-Net: An Evolutionary Multi-objective Optimization for Replica-Exchange-based Physics-informed Neural Operator Learning Networks",
+      "zotero_key": "CIXJMXJ4",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Morephy-Net An Evolutionary Multi-objective Optimization for Replica-Exchange-ba.pdf"
+    },
+    {
+      "title": "Physics-informed deep operator network for traffic state estimation",
+      "zotero_key": "W9RWN2TH",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physics-informed deep operator network for traffic state estimation.pdf"
+    },
+    {
+      "title": "PVD-ONet: A Multi-scale Neural Operator Method for Singularly Perturbed Boundary Layer Problems",
+      "zotero_key": "KT9TNMSJ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/PVD-ONet A Multi-scale Neural Operator Method for Singularly Perturbed Boundary .pdf"
+    },
+    {
+      "title": "Distribution-Free Uncertainty-Aware Virtual Sensing via Conformalized Neural Operators",
+      "zotero_key": "4EFNX535",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Distribution-Free Uncertainty-Aware Virtual Sensing via Conformalized Neural Ope.pdf"
+    },
+    {
+      "title": "Rapport d'activité de l'équipe ALGO du Cerfacs pour l'année 2025",
+      "zotero_key": "6NDIKH8R",
+      "pdf": false
+    },
+    {
+      "title": "Uni-Flow: a unified autoregressive-diffusion model for complex multiscale flows",
+      "zotero_key": "GEIEIRW6",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Uni-Flow a unified autoregressive-diffusion model for complex multiscale flows.pdf"
+    },
+    {
+      "title": "Visualizing the loss landscapes of physics-informed neural networks",
+      "zotero_key": "2T6J63EJ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Visualizing the loss landscapes of physics-informed neural networks.pdf"
+    },
+    {
+      "title": "Tackling multiphysics problems via finite element-guided physics-informed operator learning",
+      "zotero_key": "6B7FKEUF",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Tackling multiphysics problems via finite element-guided physics-informed operat.pdf"
+    },
+    {
+      "title": "Surrogate Modeling for Neutron Transport: A Neural Operator Approach",
+      "zotero_key": "A3INGGXG",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Surrogate Modeling for Neutron Transport A Neural Operator Approach.pdf"
+    },
+    {
+      "title": "Morphology-, Noise-, and Resolution-Robust Ultrasound Elasticity Imaging with Fourier Neural Operators",
+      "zotero_key": "U9KN2MRS",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Morphology-, Noise-, and Resolution-Robust Ultrasound Elasticity Imaging with Fo.pdf"
+    },
+    {
+      "title": "Discontinuous Galerkin finite element operator network for solving non-smooth PDEs",
+      "zotero_key": "3PCXWUN2",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Discontinuous Galerkin finite element operator network for solving non-smooth PD.pdf"
+    },
+    {
+      "title": "Convolutional-neural-operator-based transfer learning for solving PDEs",
+      "zotero_key": "9FF6RK56",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Convolutional-neural-operator-based transfer learning for solving PDEs.pdf"
+    },
+    {
+      "title": "PIP$^2$ Net: Physics-informed Partition Penalty Deep Operator Network",
+      "zotero_key": "9ITZMAMC",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/PIP$^2$ Net Physics-informed Partition Penalty Deep Operator Network.pdf"
+    },
+    {
+      "title": "A Risk-Neutral Neural Operator for Arbitrage-Free SPX-VIX Term Structures",
+      "zotero_key": "5JXD7P7K",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A Risk-Neutral Neural Operator for Arbitrage-Free SPX-VIX Term Structures.pdf"
+    },
+    {
+      "title": "Hybrid DeepONet Surrogates for Multiphase Flow in Porous Media",
+      "zotero_key": "F7VN25MK",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Hybrid DeepONet Surrogates for Multiphase Flow in Porous Media.pdf"
+    },
+    {
+      "title": "A comprehensive comparison of neural operators for 3D industry-scale engineering designs",
+      "zotero_key": "DVN2BP9B",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A comprehensive comparison of neural operators for 3D industry-scale engineering.pdf"
+    },
+    {
+      "title": "Multimodal Neural Operators for Real-Time Biomechanical Modelling of Traumatic Brain Injury",
+      "zotero_key": "WQQ769N2",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Multimodal Neural Operators for Real-Time Biomechanical Modelling of Traumatic B.pdf"
+    },
+    {
+      "title": "Data-Efficient Time-Dependent PDE Surrogates: Graph Neural Simulators vs. Neural Operators",
+      "zotero_key": "6FIG96XU",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Data-Efficient Time-Dependent PDE Surrogates Graph Neural Simulators vs. Neural .pdf"
+    },
+    {
+      "title": "Accelerating PDE Solvers with Equation-Recast Neural Operator Preconditioning",
+      "zotero_key": "7ZFSU9QQ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Accelerating PDE Solvers with Equation-Recast Neural Operator Preconditioning.pdf"
+    },
+    {
+      "title": "Fast and Generalizable parameter-embedded Neural Operators for Lithium-Ion Battery Simulation",
+      "zotero_key": "E7ECJNMP",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Fast and Generalizable parameter-embedded Neural Operators for Lithium-Ion Batte.pdf"
+    },
+    {
+      "title": "BubbleOKAN: A Physics-Informed Interpretable Neural Operator for High-Frequency Bubble Dynamics",
+      "zotero_key": "CJ7QXJUS",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/BubbleOKAN A Physics-Informed Interpretable Neural Operator for High-Frequency B.pdf"
+    },
+    {
+      "title": "Fourier Neural Operators for Non-Markovian Processes:Approximation Theorems and Experiments",
+      "zotero_key": "75SFXT7H",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Fourier Neural Operators for Non-Markovian ProcessesApproximation Theorems and E.pdf"
+    },
+    {
+      "title": "Deep learning driven uncertainty quantification analysis for combustion modeling of turbulent non-premixed jet flames",
+      "zotero_key": "VABD6UH9",
+      "pdf": false
+    },
+    {
+      "title": "Deflation-PINNs: Learning Multiple Solutions for PDEs and Landau-de Gennes",
+      "zotero_key": "DPWV7MRS",
+      "pdf": false
+    },
+    {
+      "title": "Incorporating Continuous Dependence Qualifies Physics-Informed Neural Networks for Operator Learning",
+      "zotero_key": "DNU9KJ4V",
+      "pdf": false
+    },
+    {
+      "title": "Certified Implicit Neural Operators on Periodic Sobolev Spaces",
+      "zotero_key": "H3RZICHR",
+      "pdf": false
+    },
+    {
+      "title": "Certified Implicit Neural Operators on Periodic Sobolev Spaces",
+      "zotero_key": "D4PCKJ3F",
+      "pdf": false
+    },
+    {
+      "title": "Adversarial Vulnerabilities in Neural Operator Digital Twins: Gradient-Free Attacks on Nuclear Thermal-Hydraulic Surrogates",
+      "zotero_key": "8KZ5GSTG",
+      "pdf": false
+    },
+    {
+      "title": "A Hybrid Conditional Diffusion-DeepONet Framework for High-Fidelity Stress Prediction in Hyperelastic Materials",
+      "zotero_key": "G45K98WH",
+      "pdf": false
+    },
+    {
+      "title": "Hybrid Fourier Neural Operator for Surrogate Modeling of Laser Processing with a Quantum-Circuit Mixer",
+      "zotero_key": "CSBNZHAG",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Hybrid Fourier Neural Operator for Surrogate Modeling of Laser Processing with a.pdf"
+    },
+    {
+      "title": "Using Deep Operators to Create Spatio-temporal Surrogates for Dynamical Systems under Uncertainty",
+      "zotero_key": "RK5DRTC5",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Using Deep Operators to Create Spatio-temporal Surrogates for Dynamical Systems .pdf"
+    },
+    {
+      "title": "A Multi-Scale ResNet-augmented Fourier Neural Operator Framework for High-Frequency Sequence-to-Sequence Prediction of Magnetic Hysteresis",
+      "zotero_key": "VEQVASMM",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A Multi-Scale ResNet-augmented Fourier Neural Operator Framework for High-Freque.pdf"
+    },
+    {
+      "title": "Deflation-PINNs: Learning Multiple Solutions for PDEs and Landau-de Gennes",
+      "zotero_key": "DXKSMDTM",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Deflation-PINNs Learning Multiple Solutions for PDEs and Landau-de Gennes.pdf"
+    },
+    {
+      "title": "Incorporating Continuous Dependence Qualifies Physics-Informed Neural Networks for Operator Learning",
+      "zotero_key": "SSVACDUX",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Incorporating Continuous Dependence Qualifies Physics-Informed Neural Networks f.pdf"
+    },
+    {
+      "title": "Adversarial Vulnerabilities in Neural Operator Digital Twins: Gradient-Free Attacks on Nuclear Thermal-Hydraulic Surrogates",
+      "zotero_key": "ZIQS8IP5",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Adversarial Vulnerabilities in Neural Operator Digital Twins Gradient-Free Attac.pdf"
+    },
+    {
+      "title": "A Hybrid Conditional Diffusion-DeepONet Framework for High-Fidelity Stress Prediction in Hyperelastic Materials",
+      "zotero_key": "UHIPCDBU",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A Hybrid Conditional Diffusion-DeepONet Framework for High-Fidelity Stress Predi.pdf"
+    },
+    {
+      "title": "A neural operator framework for solving inverse scattering problems",
+      "zotero_key": "ANRI8SJK",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A neural operator framework for solving inverse scattering problems.pdf"
+    },
+    {
+      "title": "Neural-POD: A Plug-and-Play Neural Operator Framework for Infinite-Dimensional Functional Nonlinear Proper Orthogonal Decomposition",
+      "zotero_key": "5ICNURQ6",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Neural-POD A Plug-and-Play Neural Operator Framework for Infinite-Dimensional Fu.pdf"
+    },
+    {
+      "title": "ArGEnT: Arbitrary Geometry-encoded Transformer for Operator Learning",
+      "zotero_key": "TNCD69IF",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/ArGEnT Arbitrary Geometry-encoded Transformer for Operator Learning.pdf"
+    },
+    {
+      "title": "Are Deep Learning Based Hybrid PDE Solvers Reliable? Why Training Paradigms and Update Strategies Matter",
+      "zotero_key": "3TCVTIU5",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Are Deep Learning Based Hybrid PDE Solvers Reliable Why Training Paradigms and U.pdf"
+    },
+    {
+      "title": "Finite Element Eigenfunction Network (FEENet): A Hybrid Framework for Solving PDEs on Complex Geometries",
+      "zotero_key": "G489MH7H",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Finite Element Eigenfunction Network (FEENet) A Hybrid Framework for Solving PDE.pdf"
+    },
+    {
+      "title": "Physics-informed neural network surrogate modeling of single particle model for lithium-ion batteries",
+      "zotero_key": "9ZSWF9N8",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physics-informed neural network surrogate modeling of single particle model for .pdf"
+    },
+    {
+      "title": "Deep Learning in Geotechnical Engineering: A Critical Assessment of PINNs and Operator Learning",
+      "zotero_key": "F4MX97NI",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Deep Learning in Geotechnical Engineering A Critical Assessment of PINNs and Ope.pdf"
+    },
+    {
+      "title": "DeepONet-accelerated Bayesian inversion for moving boundary problems",
+      "zotero_key": "B9DMEJB6",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/DeepONet-accelerated Bayesian inversion for moving boundary problems.pdf"
+    },
+    {
+      "title": "BumpNet: A Sparse MLP Framework for Learning PDE Solutions",
+      "zotero_key": "9TNCGD7Z",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/BumpNet A Sparse MLP Framework for Learning PDE Solutions.pdf"
+    },
+    {
+      "title": "AI-Accelerated Operator Learning Framework for Rarefied Microflows",
+      "zotero_key": "BQVHZ3I2",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/AI-Accelerated Operator Learning Framework for Rarefied Microflows.pdf"
+    },
+    {
+      "title": "Hybrid Iterative Solvers with Geometry-Aware Neural Preconditioners for Parametric PDEs",
+      "zotero_key": "XQXXZFUP",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Hybrid Iterative Solvers with Geometry-Aware Neural Preconditioners for Parametr.pdf"
+    },
+    {
+      "title": "Learning to Control PDEs with Differentiable Predictive Control and Time-Integrated Neural Operators",
+      "zotero_key": "V3HC99N2",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Learning to Control PDEs with Differentiable Predictive Control and Time-Integra.pdf"
+    },
+    {
+      "title": "Transcending Sparse Measurement Limits: Operator-Learning-Driven Data Super-Resolution for Inverse Source Problem",
+      "zotero_key": "W9V89RHF",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Transcending Sparse Measurement Limits Operator-Learning-Driven Data Super-Resol.pdf"
+    },
+    {
+      "title": "Towards Universal Solvers: Using PGD Attack in Active Learning to Increase Generalizability of Neural Operators as Knowledge Distillation from Numerical PDE Solvers",
+      "zotero_key": "7BS3IMTK",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Towards Universal Solvers Using PGD Attack in Active Learning to Increase Genera.pdf"
+    },
+    {
+      "title": "AMORE: Adaptive Multi-Output Operator Network for Stiff Chemical Kinetics",
+      "zotero_key": "9Z74AWMT",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/AMORE Adaptive Multi-Output Operator Network for Stiff Chemical Kinetics.pdf"
+    },
+    {
+      "title": "PO-CKAN:Physics Informed Deep Operator Kolmogorov Arnold Networks with Chunk Rational Structure",
+      "zotero_key": "9GHS952H",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/PO-CKANPhysics Informed Deep Operator Kolmogorov Arnold Networks with Chunk Rati.pdf"
+    },
+    {
+      "title": "Vector-Valued Reproducing Kernel Banach Spaces for Neural Networks and Operators",
+      "zotero_key": "HURAU798",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Vector-Valued Reproducing Kernel Banach Spaces for Neural Networks and Operators.pdf"
+    },
+    {
+      "title": "Deep set based operator learning with uncertainty quantification",
+      "zotero_key": "7Z3SJX7N",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Deep set based operator learning with uncertainty quantification.pdf"
+    },
+    {
+      "title": "Latent Twins",
+      "zotero_key": "S42WTFT5",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Latent Twins.pdf"
+    },
+    {
+      "title": "FEDONet : Fourier-Embedded DeepONet for Spectrally Accurate Operator Learning",
+      "zotero_key": "NU4FU7Q3",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/FEDONet Fourier-Embedded DeepONet for Spectrally Accurate Operator Learning.pdf"
+    },
+    {
+      "title": "Learning Rarefied Gas Dynamics with Physics-Enforced Neural Networks",
+      "zotero_key": "GVPM5SV5",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Learning Rarefied Gas Dynamics with Physics-Enforced Neural Networks.pdf"
+    },
+    {
+      "title": "Physics-Informed Time-Integrated DeepONet: Temporal Tangent Space Operator Learning for High-Accuracy Inference",
+      "zotero_key": "GGCUW4PV",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physics-Informed Time-Integrated DeepONet Temporal Tangent Space Operator Learni.pdf"
+    },
+    {
+      "title": "Robust stabilization of hyperbolic PDE-ODE systems via Neural Operator-approximated gain kernels",
+      "zotero_key": "T64IU6XC",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Robust stabilization of hyperbolic PDE-ODE systems via Neural Operator-approxima.pdf"
+    },
+    {
+      "title": "Low-rank adaptive physics-informed HyperDeepONets for solving differential equations",
+      "zotero_key": "BHJVCRBZ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Low-rank adaptive physics-informed HyperDeepONets for solving differential equat.pdf"
+    },
+    {
+      "title": "DPNO: A Dual Path Architecture For Neural Operator",
+      "zotero_key": "SBSEIXBT",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/DPNO A Dual Path Architecture For Neural Operator.pdf"
+    },
+    {
+      "title": "Resolution-Independent Machine Learning Heat Flux Closure for ICF Plasmas",
+      "zotero_key": "MMRGQ6DX",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Resolution-Independent Machine Learning Heat Flux Closure for ICF Plasmas.pdf"
+    },
+    {
+      "title": "Translation Invariance of Neural Operators for the FitzHugh-Nagumo Model",
+      "zotero_key": "V82TPEBF",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Translation Invariance of Neural Operators for the FitzHugh-Nagumo Model.pdf"
+    },
+    {
+      "title": "Comparing Physics-Informed and Neural ODE Approaches for Modeling Nonlinear Biological Systems: A Case Study Based on the Morris-Lecar Model",
+      "zotero_key": "W3WKCVB7",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Comparing Physics-Informed and Neural ODE Approaches for Modeling Nonlinear Biol.pdf"
+    },
+    {
+      "title": "Real-time control of multiphase processes with learned operators",
+      "zotero_key": "J4D3ANKF",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Real-time control of multiphase processes with learned operators.pdf"
+    },
+    {
+      "title": "Utilising a learned forward operator in the inverse problem of photoacoustic tomography",
+      "zotero_key": "EQSZTXRG",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Utilising a learned forward operator in the inverse problem of photoacoustic tom.pdf"
+    },
+    {
+      "title": "DDR MERIT River Geometry Predictions",
+      "zotero_key": "UME26ZA8",
+      "pdf": false
+    },
+    {
+      "title": "Code for: Knowledge Distilled Physics-Informed Neural Networks (KD-PINN)",
+      "zotero_key": "G245IJ8P",
+      "pdf": false
+    },
+    {
+      "title": "Code for: Knowledge Distilled Physics-Informed Neural Networks (KD-PINN)",
+      "zotero_key": "WNRANIG8",
+      "pdf": false
+    },
+    {
+      "title": "Digital Twin of the Human Brain A Clinical-Grade Computational Framework Integrating Neuroimaging Physics, Biophysical Simulation, and Geometric Deep Learning for Neurological Disease Modeling",
+      "zotero_key": "JDN7MDB4",
+      "pdf": false
+    },
+    {
+      "title": "Multiscale Credible Systems Framework for the Tetra-Shield Protocol: Integrating ASME V&V 40 Standards for Arterial Rehabilitation and Prevention of Cardiovascular Events",
+      "zotero_key": "78KZITQE",
+      "pdf": false
+    },
+    {
+      "title": "Overview on Predictive Maintenance Techniques for Turbomachinery",
+      "zotero_key": "QMWWEDV9",
+      "pdf": false
+    },
+    {
+      "title": "Multiscale Credible Systems Framework for the Tetra-Shield Protocol: Integrating ASME V&V 40 Standards for Arterial Rehabilitation and Prevention of Cardiovascular Events",
+      "zotero_key": "S4BSC9HE",
+      "pdf": false
+    },
+    {
+      "title": "Digital Twin of the Human Brain A Clinical-Grade Computational Framework Integrating Neuroimaging Physics, Biophysical Simulation, and Geometric Deep Learning for Neurological Disease Modeling",
+      "zotero_key": "MWT4A8JW",
+      "pdf": false
+    },
+    {
+      "title": "CPINN: Complex-valued Physics-Informed Neural Networks",
+      "zotero_key": "2NJ6FJU4",
+      "pdf": false
+    },
+    {
+      "title": "From Generative Bits to Industrial Atoms: A Sensorium–Simulation–Actuation Framework for Physics-Informed AI in Cyber-Physical Systems",
+      "zotero_key": "KRDVS853",
+      "pdf": false
+    },
+    {
+      "title": "DDR MERIT River Geometry Predictions",
+      "zotero_key": "8KSMS6TF",
+      "pdf": false
+    },
+    {
+      "title": "PHYSICS-INFORMED NEURAL NETWORKS FOR SOLVING SECOND-ORDER BOUNDARY VALUE PROBLEMS: A COMPARATIVE STUDY WITH FEM AND FINITE DIFFERENCE METHODS",
+      "zotero_key": "J6PZ66HB",
+      "pdf": false
+    },
+    {
+      "title": "Physics-Informed Deep Learning for Human Action Recognition: A Biomechanical Approach",
+      "zotero_key": "UEADGFAH",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physics-Informed Deep Learning for Human Action Recognition A Biomechanical Appr.pdf"
+    },
+    {
+      "title": "From Generative Bits to Industrial Atoms: A Sensorium–Simulation–Actuation Framework for Physics-Informed AI in Cyber-Physical Systems",
+      "zotero_key": "5H7AFDJR",
+      "pdf": false
+    },
+    {
+      "title": "CPINN: Complex-valued Physics-Informed Neural Networks",
+      "zotero_key": "R2A6GQGU",
+      "pdf": false
+    },
+    {
+      "title": "Neural Network Solutions for First-Order Differential Equations: A Physics-Informed Perspective",
+      "zotero_key": "MK5PUEB6",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Neural Network Solutions for First-Order Differential Equations A Physics-Inform.pdf"
+    },
+    {
+      "title": "Leveraging physics-informed neural networks (PINNs) for scalable bioprocess prediction and optimization",
+      "zotero_key": "4ANCGJ49",
+      "pdf": false
+    },
+    {
+      "title": "Left atrial flow and thrombosis risk from 4D CT contrast dynamics by physics-informed neural network and indicator dilution theory",
+      "zotero_key": "S2FZMXFM",
+      "pdf": false
+    },
+    {
+      "title": "A multi-stage physics-informed neural network for fretting fatigue life prediction of aluminum alloy",
+      "zotero_key": "ZZAHUQSE",
+      "pdf": false
+    },
+    {
+      "title": "Fracture Analysis of Functionally Graded Plates under Thermo-Mechanical Loading Using Mesh Enriched Physics-Informed Neural Networks (M-PINNs)",
+      "zotero_key": "EUWUHFED",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Fracture Analysis of Functionally Graded Plates under Thermo-Mechanical Loading .pdf"
+    },
+    {
+      "title": "Mathematical Analysis of ParaQNN: A Paraconsistent Neural Architecture for Equation-Free Discovery of Open Quantum Systems",
+      "zotero_key": "7AKH5VSC",
+      "pdf": false
+    },
+    {
+      "title": "Seamless Indoor and Outdoor Navigation Using IMU-GNSS Sensor Data Fusion",
+      "zotero_key": "XQT5CB4P",
+      "pdf": false
+    },
+    {
+      "title": "Physics-informed neural network for thermal property inversion of airport pavement multilayer materials under icing conditions",
+      "zotero_key": "BWNQV7SH",
+      "pdf": false
+    },
+    {
+      "title": "Emerging Sustainability Practices: Education, Green Hydrogen, and Methodological Approaches and Analyses for Sustainability Challenges",
+      "zotero_key": "ZISQW5FT",
+      "pdf": false
+    },
+    {
+      "title": "Ball grid array solder joints thermal profile prediction and recipe optimization with physics-informed neural network",
+      "zotero_key": "7QFT7AN9",
+      "pdf": false
+    },
+    {
+      "title": "Correction: Neurorobotics for automotive manufacturing industry in era of embodied intelligence: a mini review",
+      "zotero_key": "PTR8S9KI",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Correction Neurorobotics for automotive manufacturing industry in era of embodie.pdf"
+    },
+    {
+      "title": "A Vorticity-Enhanced Physics-Informed Neural Network with Logarithmic Reynolds Embedding",
+      "zotero_key": "BKX5KN45",
+      "pdf": false
+    },
+    {
+      "title": "Multiplexed Detection and Quantification of Glucose and Lactate during Cancer Proliferation: An Integration of Experimental and Computational Approaches",
+      "zotero_key": "NNDDTAVR",
+      "pdf": false
+    },
+    {
+      "title": "A PRISMA–Based and PICOC–Framed Systematic Review on Physics-Informed Neural Networks, TinyML, and Edge–Cloud Collaborative Frameworks for Real–Time Photovoltaic Performance Monitoring",
+      "zotero_key": "39A7NSDU",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A PRISMA–Based and PICOC–Framed Systematic Review on Physics-Informed Neural Net.pdf"
+    },
+    {
+      "title": "AI-driven adaptive vibration control in smart plate systems: a sustainable approach for next-generation sports engineering",
+      "zotero_key": "8BH2DREP",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/AI-driven adaptive vibration control in smart plate systems a sustainable approa.pdf"
+    },
+    {
+      "title": "Physics-informed neural operator for forecasting vehicle-induced bridge vibration trajectories",
+      "zotero_key": "K7IB4IPC",
+      "pdf": false
+    },
+    {
+      "title": "Physics-informed machine learning for mapping of composition and mechanical properties in 316L/AlCrFeNi multi-material alloys fabricated by directed energy deposition",
+      "zotero_key": "H7DD9XSE",
+      "pdf": false
+    },
+    {
+      "title": "Physics-informed machine learning for mapping of composition and mechanical properties in 316L/AlCrFeNi multi-material alloys fabricated by directed energy deposition",
+      "zotero_key": "EX2US9EU",
+      "pdf": false
+    },
+    {
+      "title": "Physics-informed machine learning for mapping of composition and mechanical properties in 316L/AlCrFeNi multi-material alloys fabricated by directed energy deposition",
+      "zotero_key": "MRT7MJ59",
+      "pdf": false
+    },
+    {
+      "title": "NonlinearSolve.jl",
+      "zotero_key": "HHJH5DFA",
+      "pdf": false
+    },
+    {
+      "title": "NonlinearSolve.jl",
+      "zotero_key": "BD82247Z",
+      "pdf": false
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.24.0",
+      "zotero_key": "RAH657CW",
+      "pdf": false
+    },
+    {
+      "title": "Convolutional versus graph-based surrogate models for inter-farm wake prediction using multi-fidelity transfer learning",
+      "zotero_key": "PR7NUKZT",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Convolutional versus graph-based surrogate models for inter-farm wake prediction.pdf"
+    },
+    {
+      "title": "Optimising pandemic response through vaccination strategies using neural networks",
+      "zotero_key": "CRJ53K3M",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Optimising pandemic response through vaccination strategies using neural network.pdf"
+    },
+    {
+      "title": "BSTModelKit.jl: A Julia Package for Constructing, Solving, and Analyzing Biochemical Systems Theory Models",
+      "zotero_key": "WCEUNWW6",
+      "pdf": false
+    },
+    {
+      "title": "Advances on Model Merging for Physics-Informed Neural Networks (PINNs)",
+      "zotero_key": "BUSSVQGQ",
+      "pdf": false
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.23.2",
+      "zotero_key": "F3AGHI9Q",
+      "pdf": false
+    },
+    {
+      "title": "ODINN-SciML/ODINN.jl: v1.1.0",
+      "zotero_key": "BP7BMIQ6",
+      "pdf": false
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.23.1",
+      "zotero_key": "XUUD7G3D",
+      "pdf": false
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.23.0",
+      "zotero_key": "325XPKTW",
+      "pdf": false
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.22.1",
+      "zotero_key": "JNQGW8DB",
+      "pdf": false
+    },
+    {
+      "title": "NonlinearSolve.jl",
+      "zotero_key": "9BTPB2MT",
+      "pdf": false
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.22.0",
+      "zotero_key": "QCRCK8DW",
+      "pdf": false
+    },
+    {
+      "title": "Modern Machine Learning in Thin Film Device Development",
+      "zotero_key": "3XDWIX7I",
+      "pdf": false
+    },
+    {
+      "title": "Efficiently training SciML models with derivative-informed training data using order truncated imaginary numbers",
+      "zotero_key": "ERPTH9RE",
+      "pdf": false
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.21.2",
+      "zotero_key": "CAEQC8IN",
+      "pdf": false
+    },
+    {
+      "title": "EpiAware/CensoredDistributions.jl: v0.2.6",
+      "zotero_key": "CFNDUH65",
+      "pdf": false
+    },
+    {
+      "title": "Beyond Reynolds Generalisation - Non-Parametric Out-of-Distribution Turbulence Prediction for Neural PDE Solvers",
+      "zotero_key": "SAAPPQ32",
+      "pdf": false
+    },
+    {
+      "title": "Generalization Bounds and Statistical Guarantees for Multi-Task and Multiple Operator Learning with MNO Networks",
+      "zotero_key": "9IGEERWZ",
+      "pdf": false
+    },
+    {
+      "title": "Beyond Reynolds Generalisation - Non-Parametric Out-of-Distribution Turbulence Prediction for Neural PDE Solvers",
+      "zotero_key": "REPC4W7A",
+      "pdf": false
+    },
+    {
+      "title": "Physics-informed neural network modelling of the Schrödinger equation for the coulomb potential and quantum harmonic oscillator",
+      "zotero_key": "VFTJZ2ZA",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physics-informed neural network modelling of the Schrödinger equation for the co.pdf"
+    },
+    {
+      "title": "An Improved Physics-Informed Neural Network For Nonsmooth Stick-Slip Dynamic Analysis",
+      "zotero_key": "KFZCWVWI",
+      "pdf": false
+    },
+    {
+      "title": "Diffusion models with physics-guided inference for solving partial differential equations",
+      "zotero_key": "P5WAQGAX",
+      "pdf": false
+    },
+    {
+      "title": "A hybrid bio-inspired model for predicting urban air pollution using deep learning",
+      "zotero_key": "8GETDMUC",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A hybrid bio-inspired model for predicting urban air pollution using deep learni.pdf"
+    },
+    {
+      "title": "Construction and Application of a Tactile Somatosensory Comfort Model for Scrubbing Tasks",
+      "zotero_key": "C65HRHK4",
+      "pdf": false
+    },
+    {
+      "title": "Machine Learning and Deep Learning Approaches in Thermal Remote Sensing: A Systematic Review (2018–2026)",
+      "zotero_key": "4Z3A6EG8",
+      "pdf": false
+    },
+    {
+      "title": "Surrogates for Physics-Based and Data-Driven Modelling of Parametric Systems: Review and New Perspectives",
+      "zotero_key": "A6XEZU9Z",
+      "pdf": false
+    },
+    {
+      "title": "A Comparative Analysis of Machine Learning Models for Climate Change Prediction and Climate Risk Assessment",
+      "zotero_key": "V7SHPMDV",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A Comparative Analysis of Machine Learning Models for Climate Change Prediction .pdf"
+    },
+    {
+      "title": "GREENKAN: Structured Spatiotemporal Green-Function Neural Operators with Interpretable Kernel Decomposition.",
+      "zotero_key": "WIGIUDV7",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/GREENKAN Structured Spatiotemporal Green-Function Neural Operators with Interpre.pdf"
+    },
+    {
+      "title": "Generalization Bounds for Physics-Informed Neural Networks for the Incompressible Navier-Stokes Equations",
+      "zotero_key": "JWDVU8JR",
+      "pdf": false
+    },
+    {
+      "title": "Physics-informed neural network simulation of a nonlinear climate-policy system with threshold-activated mitigation feedbacks",
+      "zotero_key": "W9TCCUUQ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physics-informed neural network simulation of a nonlinear climate-policy system .pdf"
+    },
+    {
+      "title": "PINNs in PDE Constrained Optimal Control Problems: Direct vs Indirect Methods",
+      "zotero_key": "2T6NTUCP",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/PINNs in PDE Constrained Optimal Control Problems Direct vs Indirect Methods.pdf"
+    },
+    {
+      "title": "BSTModelKit.jl: A Julia Package for Constructing, Solving, and Analyzing Biochemical Systems Theory Models",
+      "zotero_key": "HFNIRTED",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/BSTModelKit.jl A Julia Package for Constructing, Solving, and Analyzing Biochemi.pdf"
+    },
+    {
+      "title": "Enhancing material behavior discovery using embedding-oriented Physically-Guided Neural Networks with Internal Variables",
+      "zotero_key": "42FK5QNV",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Enhancing material behavior discovery using embedding-oriented Physically-Guided.pdf"
+    },
+    {
+      "title": "Data-efficient operator learning for solving high Mach number fluid flow problems",
+      "zotero_key": "JSUA2M7H",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Data-efficient operator learning for solving high Mach number fluid flow problem.pdf"
+    },
+    {
+      "title": "Differentiable Simulator For Dynamic & Stochastic Optimal Gas & Power Flows",
+      "zotero_key": "Q7IB79VB",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Differentiable Simulator For Dynamic & Stochastic Optimal Gas & Power Flows.pdf"
+    },
+    {
+      "title": "Automated Translation and Accelerated Solving of Differential Equations on Multiple GPU Platforms",
+      "zotero_key": "7UBDNFUD",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Automated Translation and Accelerated Solving of Differential Equations on Multi.pdf"
+    },
+    {
+      "title": "Zeroth-Order SciML: Non-intrusive Integration of Scientific Software with Deep Learning",
+      "zotero_key": "CFHD8JWR",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Zeroth-Order SciML Non-intrusive Integration of Scientific Software with Deep Le.pdf"
+    },
+    {
+      "title": "ReservoirComputing.jl: An Efficient and Modular Library for Reservoir Computing Models",
+      "zotero_key": "5SMZAAF3",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/ReservoirComputing.jl An Efficient and Modular Library for Reservoir Computing M.pdf"
+    },
+    {
+      "title": "Differential elimination for dynamical models via projections with applications to structural identifiability",
+      "zotero_key": "G5PNSWGA",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Differential elimination for dynamical models via projections with applications .pdf"
+    },
+    {
+      "title": "A Geometry-Aware Operator Learning Framework for Interface Problems on Varying Domains",
+      "zotero_key": "ZNUWURRS",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A Geometry-Aware Operator Learning Framework for Interface Problems on Varying D.pdf"
+    },
+    {
+      "title": "Lotka-Sharpe Neural Operators for Control of Population PDEs",
+      "zotero_key": "3ND8RFZP",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Lotka-Sharpe Neural Operators for Control of Population PDEs.pdf"
+    },
+    {
+      "title": "Simple yet Effective: Low-Rank Spatial Attention for Neural Operators",
+      "zotero_key": "ATSX2XVH",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Simple yet Effective Low-Rank Spatial Attention for Neural Operators.pdf"
+    },
+    {
+      "title": "Lattice-Boltzmann-Driven Physics-Informed Neural Networks for Droplet Wettability on Rough Surfaces",
+      "zotero_key": "ZGF3Z5D3",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Lattice-Boltzmann-Driven Physics-Informed Neural Networks for Droplet Wettabilit.pdf"
+    },
+    {
+      "title": "Amalgamation of Physics-Informed Neural Network and LBM for the Prediction of Unsteady Fluid Flows in Fractal-Rough Microchannels",
+      "zotero_key": "72RZPKW2",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Amalgamation of Physics-Informed Neural Network and LBM for the Prediction of Un.pdf"
+    },
+    {
+      "title": "Reduced-order modelling of flutter oscillations using normal forms and scientific machine learning.",
+      "zotero_key": "VIIS53KT",
+      "pdf": false
+    },
+    {
+      "title": "Goal oriented error estimation for adaptive sampling of PINNS",
+      "zotero_key": "N7PRUWAT",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Goal oriented error estimation for adaptive sampling of PINNS.pdf"
+    },
+    {
+      "title": "On Neural Scaling Laws for Weather Emulation through Continual Training",
+      "zotero_key": "SF2A2H9K",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/On Neural Scaling Laws for Weather Emulation through Continual Training.pdf"
+    },
+    {
+      "title": "Symbolic--KAN: Kolmogorov-Arnold Networks with Discrete Symbolic Structure for Interpretable Learning",
+      "zotero_key": "BD5V3QQ2",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Symbolic--KAN Kolmogorov-Arnold Networks with Discrete Symbolic Structure for In.pdf"
+    },
+    {
+      "title": "Benchmarking Scientific Machine Learning Models for Air Quality Data",
+      "zotero_key": "WSC5XT8C",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Benchmarking Scientific Machine Learning Models for Air Quality Data.pdf"
+    },
+    {
+      "title": "Scientific Machine Learning-assisted Model Discovery from Telemetry Data",
+      "zotero_key": "UMVJGVS7",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Scientific Machine Learning-assisted Model Discovery from Telemetry Data.pdf"
+    },
+    {
+      "title": "Manifold-Orthogonal Dual-spectrum Extrapolation for Parameterized Physics-Informed Neural Networks",
+      "zotero_key": "5D76A7AF",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Manifold-Orthogonal Dual-spectrum Extrapolation for Parameterized Physics-Inform.pdf"
+    },
+    {
+      "title": "Data-Free PINNs for Compressible Flows: Mitigating Spectral Bias and Gradient Pathologies via Mach-Guided Scaling and Hybrid Convolutions",
+      "zotero_key": "UGITW8NG",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Data-Free PINNs for Compressible Flows Mitigating Spectral Bias and Gradient Pat.pdf"
+    },
+    {
+      "title": "Robust Parameter and State Estimation in Multiscale Neuronal Systems Using Physics-Informed Neural Networks",
+      "zotero_key": "MQCTKPSA",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Robust Parameter and State Estimation in Multiscale Neuronal Systems Using Physi.pdf"
+    },
+    {
+      "title": "Generalization Bounds and Statistical Guarantees for Multi-Task and Multiple Operator Learning with MNO Networks",
+      "zotero_key": "9JCAFFBR",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Generalization Bounds and Statistical Guarantees for Multi-Task and Multiple Ope.pdf"
+    },
+    {
+      "title": "Revisiting Conservativeness in Fluid Dynamics: Failure of Non-Conservative PINNs and a Path-Integral Remedy",
+      "zotero_key": "PJ6UXFMR",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Revisiting Conservativeness in Fluid Dynamics Failure of Non-Conservative PINNs .pdf"
+    },
+    {
+      "title": "Physics-informed neural networks for solving two-phase flow problems with moving interfaces",
+      "zotero_key": "SD7WQTMN",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physics-informed neural networks for solving two-phase flow problems with moving.pdf"
+    },
+    {
+      "title": "Predictor-Based Output-Feedback Control of Linear Systems with Time-Varying Input and Measurement Delays via Neural-Approximated Prediction Horizons",
+      "zotero_key": "42ZTVMMN",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Predictor-Based Output-Feedback Control of Linear Systems with Time-Varying Inpu.pdf"
+    },
+    {
+      "title": "Diffusion models with physics-guided inference for solving partial differential equations",
+      "zotero_key": "F73Q27QR",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Diffusion models with physics-guided inference for solving partial differential .pdf"
+    },
+    {
+      "title": "Sampling-Horizon Neural Operator Predictors for Nonlinear Control under Delayed Inputs",
+      "zotero_key": "RXTVGS4V",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Sampling-Horizon Neural Operator Predictors for Nonlinear Control under Delayed .pdf"
+    },
+    {
+      "title": "Lie Generator Networks for Nonlinear Partial Differential Equations",
+      "zotero_key": "PGP9Q8J9",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Lie Generator Networks for Nonlinear Partial Differential Equations.pdf"
+    },
+    {
+      "title": "A Unified Weighted-Loss Physics-Informed Neural Network for Boundary Layer Problems in Singularly Perturbed PDEs",
+      "zotero_key": "BGMIVBER",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A Unified Weighted-Loss Physics-Informed Neural Network for Boundary Layer Probl.pdf"
+    },
+    {
+      "title": "A Unified Multiscale Auxiliary PINN Framework for Generalized Phonon Transport",
+      "zotero_key": "NPAQ5VQZ",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A Unified Multiscale Auxiliary PINN Framework for Generalized Phonon Transport.pdf"
+    },
+    {
+      "title": "Physics-Guided Transformer (PGT): Physics-Aware Attention Mechanism for PINNs",
+      "zotero_key": "U244HJ9V",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Physics-Guided Transformer (PGT) Physics-Aware Attention Mechanism for PINNs.pdf"
+    },
+    {
+      "title": "Subject-Specific Low-Field MRI Synthesis via a Neural Operator",
+      "zotero_key": "KDQKAQQD",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Subject-Specific Low-Field MRI Synthesis via a Neural Operator.pdf"
+    },
+    {
+      "title": "Generalization Bounds for Physics-Informed Neural Networks for the Incompressible Navier-Stokes Equations",
+      "zotero_key": "HDN94855",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Generalization Bounds for Physics-Informed Neural Networks for the Incompressibl.pdf"
+    },
+    {
+      "title": "PICS: A Partition-of-unity Information-geometric Certified Solver for Coupled Partial Differential Equations",
+      "zotero_key": "GF9K8C39",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/PICS A Partition-of-unity Information-geometric Certified Solver for Coupled Par.pdf"
+    },
+    {
+      "title": "Spatio-Temporal Uncertainty-Modulated Physics-Informed Neural Networks for Solving Hyperbolic Conservation Laws with Strong Shocks",
+      "zotero_key": "GDSG8UAM",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/Spatio-Temporal Uncertainty-Modulated Physics-Informed Neural Networks for Solvi.pdf"
+    },
+    {
+      "title": "RHYME-XT: A Neural Operator for Spatiotemporal Control Systems",
+      "zotero_key": "ZTC2MK4T",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/RHYME-XT A Neural Operator for Spatiotemporal Control Systems.pdf"
+    },
+    {
+      "title": "A Mean-Field Game Model For Large-Scale Attrition in Attacker-Defender Systems",
+      "zotero_key": "HUF2KX2R",
+      "pdf": true,
+      "pdf_path": "/shared/jake/projects/paper-curation/pdfs/A Mean-Field Game Model For Large-Scale Attrition in Attacker-Defender Systems.pdf"
+    }
+  ],
+  "duplicates": [
+    {
+      "title": "Verification and validation for trustworthy scientific machine learning",
+      "existing_key": "CETWJUP8"
+    },
+    {
+      "title": "Scientific machine learning (SciML) for building technology: A new paradigm for design and operations",
+      "existing_key": "ZXH7WMK6"
+    },
+    {
+      "title": "Performance Assessment on Neural Operator Surrogate Models For Porous Media Flows",
+      "existing_key": "I6XIAI2U"
+    },
+    {
+      "title": "Modeling the Alps across large spatial and temporal scales using theInstructed Glacier Model (IGM)",
+      "existing_key": "KD3B46NF"
+    },
+    {
+      "title": "ODINN.jl: A new modular, hybrid, differentiable glacier model",
+      "existing_key": "ZXNTXITP"
+    },
+    {
+      "title": "A Study of Universal ODE Approaches to Predicting Soil Organic Carbon",
+      "existing_key": "GWSBKEVB"
+    },
+    {
+      "title": "Two Teachers Better Than One: Hardware-Physics Co-Guided Distributed Scientific Machine Learning",
+      "existing_key": "6UAKQ4TU"
+    },
+    {
+      "title": "Enhanced Solution for the Advection–Diffusion–Reaction Equation Using the Physics-Informed Neural Network Technique",
+      "existing_key": "4EXTZQJF"
+    },
+    {
+      "title": "Physics-Informed Neural Network Digital Twin for Dynamic Tray-Wise Modeling of Distillation Columns under Transient Operating Conditions",
+      "existing_key": "KD37C88N"
+    },
+    {
+      "title": "Convolutional neural network techniques for the efficient solution of fluid flow in porous media",
+      "existing_key": "K99K6WGP"
+    },
+    {
+      "title": "Two Teachers Better Than One: Hardware-Physics Co-Guided Distributed Scientific Machine Learning",
+      "existing_key": "6UAKQ4TU"
+    },
+    {
+      "title": "A study of Universal ODE approaches to predicting soil organic carbon",
+      "existing_key": "GWSBKEVB"
+    },
+    {
+      "title": "Verification and Validation for Trustworthy Scientific Machine Learning",
+      "existing_key": "CETWJUP8"
+    },
+    {
+      "title": "Physics-Informed Neural Network Digital Twin for Dynamic Tray-Wise Modeling of Distillation Columns under Transient Operating Conditions",
+      "existing_key": "KD37C88N"
+    },
+    {
+      "title": "SIMR-NO: A Spectrally-Informed Multi-Resolution Neural Operator for Turbulent Flow Super-Resolution",
+      "existing_key": "5TM4BGJM"
+    },
+    {
+      "title": "Development of physics-informed machine learning methods for structural analysis and parameter identification",
+      "existing_key": "XPUHMWCV"
+    },
+    {
+      "title": "SLE-FNO: Single-Layer Extensions for Task-Agnostic Continual Learning in Fourier Neural Operators",
+      "existing_key": "2V5MPNXA"
+    },
+    {
+      "title": "A Continuous-Variable Quantum Fourier Layer: Applications to Filtering and PDE Solving",
+      "existing_key": "57DE3P8P"
+    },
+    {
+      "title": "Linear-Nonlinear Fusion Neural Operator for Partial Differential Equations",
+      "existing_key": "H239CS8A"
+    },
+    {
+      "title": "Hybrid DeepONet Architectures for Porous Media Flow Simulation",
+      "existing_key": "NWGQQ5QB"
+    },
+    {
+      "title": "Linear-Nonlinear Fusion Neural Operator for Partial Differential Equations",
+      "existing_key": "H239CS8A"
+    },
+    {
+      "title": "Deep Neural ODE Operator Networks for PDEs",
+      "existing_key": "JGRJA5CV"
+    },
+    {
+      "title": "PI-JEPA: Label-Free Surrogate Pretraining for Coupled Multiphysics Simulation via Operator-Split Latent Prediction",
+      "existing_key": "6RHAAWAI"
+    },
+    {
+      "title": "PINNs for Stochastic Dynamics: Modeling Brownian Motion via Verlet Integration",
+      "existing_key": "K9TIHRPZ"
+    },
+    {
+      "title": "FARGO3D Training and Test Data: Orszag-Tang vortex for FNO-MHD surrogate",
+      "existing_key": "WN8H4NAT"
+    },
+    {
+      "title": "FARGO3D Training and Test Data: Orszag-Tang vortex for FNO-MHD surrogate",
+      "existing_key": "WN8H4NAT"
+    },
+    {
+      "title": "F-FNO basin-scale tsunami surrogate model (code, weights and training data sample)",
+      "existing_key": "VE52XX7R"
+    },
+    {
+      "title": "Performance of Neural and Polynomial Operator Surrogates",
+      "existing_key": "CRC8SXMX"
+    },
+    {
+      "title": "FARGO3D Pre-trained FNO Model Weights: Orzsag-Tang vortex",
+      "existing_key": "DP5KNNBF"
+    },
+    {
+      "title": "F-FNO basin-scale tsunami surrogate model (code, weights and training data sample)",
+      "existing_key": "VE52XX7R"
+    },
+    {
+      "title": "Artificial intelligence for ocean phenomena forecasting",
+      "existing_key": "7PGH54KU"
+    },
+    {
+      "title": "FARGO3D Pre-trained FNO Model Weights: Orzsag-Tang vortex",
+      "existing_key": "DP5KNNBF"
+    },
+    {
+      "title": "PI-JEPA: Label-Free Surrogate Pretraining for Coupled Multiphysics Simulation via Operator-Split Latent Prediction",
+      "existing_key": "6RHAAWAI"
+    },
+    {
+      "title": "Performance of Neural and Polynomial Operator Surrogates",
+      "existing_key": "CRC8SXMX"
+    }
+  ],
+  "failed_pdf": [
+    {
+      "title": "RAMS: Residual‐Based Adversarial‐Gradient Moving Sample Method for Scientific Machine Learning in Solving Partial Differential Equations",
+      "zotero_key": "VVFX2QDP",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "<b>Scientific Machine Learning, Differentiable Simulation, and Astroinformatics</b>",
+      "zotero_key": "KVQKWBB8",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "<b>Scientific Machine Learning, Differentiable Simulation, and Astroinformatics</b>",
+      "zotero_key": "9K48EMBX",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "LUMOS: Democratizing SciML Workflows with L0-Regularized Learning for Unified Feature and Parameter Adaptation",
+      "zotero_key": "XEZFPNZ7",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Learning Data-Efficient and Generalizable Neural Operators via Fundamental Physics Knowledge",
+      "zotero_key": "BBPQH6ZV",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "A Unified Physics-Informed Neural Network for Modeling Coupled Electro- and Elastodynamic Wave Propagation Using Three-Stage Loss Optimization",
+      "zotero_key": "BN4M9GII",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Conquering the Curse of Dimensionality with Graph-Enhanced Scientific Machine Learning",
+      "zotero_key": "FGUAHQP3",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Conquering the Curse of Dimensionality with Graph-Enhanced Scientific Machine Learning",
+      "zotero_key": "XX38WENN",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "A Benchmarking Study for Algorithm Selection in Scientific Machine Learning (SciML): PINN vs. gPINN for Solving Partial Differential Equations",
+      "zotero_key": "HZ92D9IH",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Physiologically Informed Deep Learning: A Multi-Scale Framework for Next-Generation PBPK Modeling",
+      "zotero_key": "64CCJJUG",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "ATLAS : Adaptive Self-Evolutionary Research Agent with Task-Distributed Multi-LLM Supporters",
+      "zotero_key": "W6UA3ZNX",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Multimodal Scientific Learning Beyond Diffusions and Flows",
+      "zotero_key": "ATWJZ9JI",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Rapport d'activité de l'équipe ALGO du Cerfacs pour l'année 2025",
+      "zotero_key": "6NDIKH8R",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Deep learning driven uncertainty quantification analysis for combustion modeling of turbulent non-premixed jet flames",
+      "zotero_key": "VABD6UH9",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Deflation-PINNs: Learning Multiple Solutions for PDEs and Landau-de Gennes",
+      "zotero_key": "DPWV7MRS",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Incorporating Continuous Dependence Qualifies Physics-Informed Neural Networks for Operator Learning",
+      "zotero_key": "DNU9KJ4V",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Certified Implicit Neural Operators on Periodic Sobolev Spaces",
+      "zotero_key": "H3RZICHR",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Certified Implicit Neural Operators on Periodic Sobolev Spaces",
+      "zotero_key": "D4PCKJ3F",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Adversarial Vulnerabilities in Neural Operator Digital Twins: Gradient-Free Attacks on Nuclear Thermal-Hydraulic Surrogates",
+      "zotero_key": "8KZ5GSTG",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "A Hybrid Conditional Diffusion-DeepONet Framework for High-Fidelity Stress Prediction in Hyperelastic Materials",
+      "zotero_key": "G45K98WH",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "DDR MERIT River Geometry Predictions",
+      "zotero_key": "UME26ZA8",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Code for: Knowledge Distilled Physics-Informed Neural Networks (KD-PINN)",
+      "zotero_key": "G245IJ8P",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Code for: Knowledge Distilled Physics-Informed Neural Networks (KD-PINN)",
+      "zotero_key": "WNRANIG8",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Digital Twin of the Human Brain A Clinical-Grade Computational Framework Integrating Neuroimaging Physics, Biophysical Simulation, and Geometric Deep Learning for Neurological Disease Modeling",
+      "zotero_key": "JDN7MDB4",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Multiscale Credible Systems Framework for the Tetra-Shield Protocol: Integrating ASME V&V 40 Standards for Arterial Rehabilitation and Prevention of Cardiovascular Events",
+      "zotero_key": "78KZITQE",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Overview on Predictive Maintenance Techniques for Turbomachinery",
+      "zotero_key": "QMWWEDV9",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Multiscale Credible Systems Framework for the Tetra-Shield Protocol: Integrating ASME V&V 40 Standards for Arterial Rehabilitation and Prevention of Cardiovascular Events",
+      "zotero_key": "S4BSC9HE",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Digital Twin of the Human Brain A Clinical-Grade Computational Framework Integrating Neuroimaging Physics, Biophysical Simulation, and Geometric Deep Learning for Neurological Disease Modeling",
+      "zotero_key": "MWT4A8JW",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "CPINN: Complex-valued Physics-Informed Neural Networks",
+      "zotero_key": "2NJ6FJU4",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "From Generative Bits to Industrial Atoms: A Sensorium–Simulation–Actuation Framework for Physics-Informed AI in Cyber-Physical Systems",
+      "zotero_key": "KRDVS853",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "DDR MERIT River Geometry Predictions",
+      "zotero_key": "8KSMS6TF",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "PHYSICS-INFORMED NEURAL NETWORKS FOR SOLVING SECOND-ORDER BOUNDARY VALUE PROBLEMS: A COMPARATIVE STUDY WITH FEM AND FINITE DIFFERENCE METHODS",
+      "zotero_key": "J6PZ66HB",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "From Generative Bits to Industrial Atoms: A Sensorium–Simulation–Actuation Framework for Physics-Informed AI in Cyber-Physical Systems",
+      "zotero_key": "5H7AFDJR",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "CPINN: Complex-valued Physics-Informed Neural Networks",
+      "zotero_key": "R2A6GQGU",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Leveraging physics-informed neural networks (PINNs) for scalable bioprocess prediction and optimization",
+      "zotero_key": "4ANCGJ49",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Left atrial flow and thrombosis risk from 4D CT contrast dynamics by physics-informed neural network and indicator dilution theory",
+      "zotero_key": "S2FZMXFM",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "A multi-stage physics-informed neural network for fretting fatigue life prediction of aluminum alloy",
+      "zotero_key": "ZZAHUQSE",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Mathematical Analysis of ParaQNN: A Paraconsistent Neural Architecture for Equation-Free Discovery of Open Quantum Systems",
+      "zotero_key": "7AKH5VSC",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Seamless Indoor and Outdoor Navigation Using IMU-GNSS Sensor Data Fusion",
+      "zotero_key": "XQT5CB4P",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Physics-informed neural network for thermal property inversion of airport pavement multilayer materials under icing conditions",
+      "zotero_key": "BWNQV7SH",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Emerging Sustainability Practices: Education, Green Hydrogen, and Methodological Approaches and Analyses for Sustainability Challenges",
+      "zotero_key": "ZISQW5FT",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Ball grid array solder joints thermal profile prediction and recipe optimization with physics-informed neural network",
+      "zotero_key": "7QFT7AN9",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "A Vorticity-Enhanced Physics-Informed Neural Network with Logarithmic Reynolds Embedding",
+      "zotero_key": "BKX5KN45",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Multiplexed Detection and Quantification of Glucose and Lactate during Cancer Proliferation: An Integration of Experimental and Computational Approaches",
+      "zotero_key": "NNDDTAVR",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Physics-informed neural operator for forecasting vehicle-induced bridge vibration trajectories",
+      "zotero_key": "K7IB4IPC",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Physics-informed machine learning for mapping of composition and mechanical properties in 316L/AlCrFeNi multi-material alloys fabricated by directed energy deposition",
+      "zotero_key": "H7DD9XSE",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Physics-informed machine learning for mapping of composition and mechanical properties in 316L/AlCrFeNi multi-material alloys fabricated by directed energy deposition",
+      "zotero_key": "EX2US9EU",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Physics-informed machine learning for mapping of composition and mechanical properties in 316L/AlCrFeNi multi-material alloys fabricated by directed energy deposition",
+      "zotero_key": "MRT7MJ59",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "NonlinearSolve.jl",
+      "zotero_key": "HHJH5DFA",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "NonlinearSolve.jl",
+      "zotero_key": "BD82247Z",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.24.0",
+      "zotero_key": "RAH657CW",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "BSTModelKit.jl: A Julia Package for Constructing, Solving, and Analyzing Biochemical Systems Theory Models",
+      "zotero_key": "WCEUNWW6",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Advances on Model Merging for Physics-Informed Neural Networks (PINNs)",
+      "zotero_key": "BUSSVQGQ",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.23.2",
+      "zotero_key": "F3AGHI9Q",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "ODINN-SciML/ODINN.jl: v1.1.0",
+      "zotero_key": "BP7BMIQ6",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.23.1",
+      "zotero_key": "XUUD7G3D",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.23.0",
+      "zotero_key": "325XPKTW",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.22.1",
+      "zotero_key": "JNQGW8DB",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "NonlinearSolve.jl",
+      "zotero_key": "9BTPB2MT",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.22.0",
+      "zotero_key": "QCRCK8DW",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Modern Machine Learning in Thin Film Device Development",
+      "zotero_key": "3XDWIX7I",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Efficiently training SciML models with derivative-informed training data using order truncated imaginary numbers",
+      "zotero_key": "ERPTH9RE",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "SciML/JumpProcesses.jl: v9.21.2",
+      "zotero_key": "CAEQC8IN",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "EpiAware/CensoredDistributions.jl: v0.2.6",
+      "zotero_key": "CFNDUH65",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Beyond Reynolds Generalisation - Non-Parametric Out-of-Distribution Turbulence Prediction for Neural PDE Solvers",
+      "zotero_key": "SAAPPQ32",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Generalization Bounds and Statistical Guarantees for Multi-Task and Multiple Operator Learning with MNO Networks",
+      "zotero_key": "9IGEERWZ",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Beyond Reynolds Generalisation - Non-Parametric Out-of-Distribution Turbulence Prediction for Neural PDE Solvers",
+      "zotero_key": "REPC4W7A",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "An Improved Physics-Informed Neural Network For Nonsmooth Stick-Slip Dynamic Analysis",
+      "zotero_key": "KFZCWVWI",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Diffusion models with physics-guided inference for solving partial differential equations",
+      "zotero_key": "P5WAQGAX",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Construction and Application of a Tactile Somatosensory Comfort Model for Scrubbing Tasks",
+      "zotero_key": "C65HRHK4",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Machine Learning and Deep Learning Approaches in Thermal Remote Sensing: A Systematic Review (2018–2026)",
+      "zotero_key": "4Z3A6EG8",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Surrogates for Physics-Based and Data-Driven Modelling of Parametric Systems: Review and New Perspectives",
+      "zotero_key": "A6XEZU9Z",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Generalization Bounds for Physics-Informed Neural Networks for the Incompressible Navier-Stokes Equations",
+      "zotero_key": "JWDVU8JR",
+      "reason": "모든 전략 실패"
+    },
+    {
+      "title": "Reduced-order modelling of flutter oscillations using normal forms and scientific machine learning.",
+      "zotero_key": "VIIS53KT",
+      "reason": "모든 전략 실패"
+    }
+  ]
+}

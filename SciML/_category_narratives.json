@@ -1,0 +1,1580 @@
+[
+  {
+    "category": "Applied Classification and Material Science",
+    "paper_count": 14,
+    "sub_category_counts": {
+      "Physics-Informed Neural Networks": 4,
+      "Environmental Monitoring Applications": 3,
+      "Machine Learning Optimization": 3,
+      "Adaptive Control Systems": 2,
+      "Uncertainty Quantification Methods": 2
+    },
+    "time_span": "2020-2026",
+    "sub_themes": [
+      {
+        "name": "Physics-Informed Neural Networks",
+        "paper_count": 4,
+        "start": "2020",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "LARGE",
+        "key_developments": [
+          "PDE solving for functionally graded materials (DeepNetBeam, 2024)",
+          "Residual-based adaptive methods with variational framework (2026)",
+          "Derivative-informed training optimization (2026)",
+          "Biomedical cardiac simulation integration (2025)",
+          "Smart materials vibration control (2026)",
+          "Hybrid physics-augmented models for environmental prediction (2026)"
+        ],
+        "representative_tools": [
+          "DeepNetBeam",
+          "PINN",
+          "Deep Energy Method (DEM)",
+          "Neural Operators",
+          "Physics-Augmented PINN (SAPINN)",
+          "Dual Weighted Residual (DWR) framework"
+        ]
+      },
+      {
+        "name": "Environmental Monitoring Applications",
+        "paper_count": 3,
+        "start": "2020",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "MEDIUM",
+        "key_developments": [
+          "Magnetic navigation signal enhancement (2020)",
+          "Climate change prediction literature review (2026)",
+          "Urban air quality prediction with bio-inspired optimization (2026)",
+          "Multi-modal sensor data integration",
+          "Adaptive forecasting systems",
+          "Physics-constrained environmental models"
+        ],
+        "representative_tools": [
+          "LSTM",
+          "Transformer architectures",
+          "SAPINN-HMRFO hybrid model",
+          "Hierarchical Manta Ray Foraging Optimization (HMRFO)"
+        ]
+      },
+      {
+        "name": "Machine Learning Optimization",
+        "paper_count": 3,
+        "start": "2025",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "MEDIUM",
+        "key_developments": [
+          "Quasi-Monte Carlo methods for high-dimensional integration (2025)",
+          "Gaussian Process regression scaling (2025)",
+          "Preconditioner design for SGD (2025)",
+          "Deterministic curvature-based optimization (2026)",
+          "Adaptive sampling strategies (2026)",
+          "Algorithm-architecture co-design (2026)"
+        ],
+        "representative_tools": [
+          "QMCPy",
+          "FastGPs",
+          "Preconditioner matrices",
+          "Dual Weighted Residual (DWR)",
+          "Second-order optimization methods"
+        ]
+      },
+      {
+        "name": "Adaptive Control Systems",
+        "paper_count": 2,
+        "start": "2026",
+        "end": "2026",
+        "status": "EMERGING",
+        "relative_size": "SMALL",
+        "key_developments": [
+          "PINN-based vibration control in smart materials (2026)",
+          "Neurorobotics for manufacturing (2026)",
+          "Sensor-actuator integration",
+          "Performance optimization under constraints",
+          "Distributed adaptive systems",
+          "Embodied intelligence frameworks"
+        ],
+        "representative_tools": [
+          "Physics-Informed Neural Networks (PINNs)",
+          "Piezoelectric systems",
+          "Smart plate systems (CA-UHPA core)",
+          "Embodied Intelligence frameworks"
+        ]
+      },
+      {
+        "name": "Uncertainty Quantification Methods",
+        "paper_count": 2,
+        "start": "2022",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "MEDIUM",
+        "key_developments": [
+          "Comprehensive UQ library for neural differential equations (2022)",
+          "Goal-oriented error estimation (2026)",
+          "Adaptive sampling for UQ (2026)",
+          "Parametric uncertainty propagation",
+          "Confidence intervals for predictions",
+          "Multi-source uncertainty integration"
+        ],
+        "representative_tools": [
+          "NeuralUQ",
+          "Dual Weighted Residual (DWR) framework",
+          "DeepONet",
+          "Bayesian approaches for SciML"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "2020",
+        "label": "Environmental Signal Processing Challenge",
+        "type": "Turning Point",
+        "description": "Magnetic navigation problem establishes ML-based signal enhancement as applied domain; motivates development of specialized neural architectures for geophysical applications"
+      },
+      {
+        "year": "2022",
+        "label": "Comprehensive UQ Infrastructure",
+        "type": "Paradigm Shift",
+        "description": "NeuralUQ library release marks maturation of uncertainty quantification for neural differential equations; enables principled probabilistic SciML workflows"
+      },
+      {
+        "year": "2024",
+        "label": "Integrated SciML Framework for Materials",
+        "type": "Conceptual Shift",
+        "description": "DeepNetBeam demonstrates successful integration of multiple SciML approaches (PINN, DEM, neural operators) for structural analysis; validates comparative methodology"
+      },
+      {
+        "year": "2025",
+        "label": "Algorithmic Foundations Solidify",
+        "type": "Paradigm Shift",
+        "description": "QMCPy, FastGPs, and preconditioner design papers establish efficient computational foundations; optimization theory catches up with PINN practice"
+      },
+      {
+        "year": "2025",
+        "label": "Physics-Data Hybrid Paradigm",
+        "type": "Paradigm Shift",
+        "description": "Comprehensive SciML review and cardiac simulation application demonstrate maturity of hybrid modeling; shift from pure data-driven to integrated approaches"
+      },
+      {
+        "year": "2026",
+        "label": "Adaptive & Real-Time Deployment",
+        "type": "Turning Point",
+        "description": "Emergence of adaptive control systems and goal-oriented error estimation marks transition from offline modeling to online optimization; neurorobotics and smart materials applications demonstrate industrial readiness"
+      }
+    ],
+    "interactions": [
+      {
+        "from": "Physics-Informed Neural Networks",
+        "to": "Machine Learning Optimization",
+        "type": "FEED",
+        "description": "PINN training requirements drive development of specialized optimization algorithms (deterministic, curvature-aware) distinct from classical ML"
+      },
+      {
+        "from": "Machine Learning Optimization",
+        "to": "Physics-Informed Neural Networks",
+        "type": "ENABLE",
+        "description": "Algorithmic advances (preconditioners, QMC, adaptive sampling) directly improve PINN training efficiency and convergence"
+      },
+      {
+        "from": "Physics-Informed Neural Networks",
+        "to": "Uncertainty Quantification Methods",
+        "type": "ENABLE",
+        "description": "UQ frameworks provide confidence bounds and adaptive sampling strategies for PINN outputs"
+      },
+      {
+        "from": "Uncertainty Quantification Methods",
+        "to": "Physics-Informed Neural Networks",
+        "type": "FEED",
+        "description": "Goal-oriented error estimation and adaptive sampling inform principled PINN training strategies"
+      },
+      {
+        "from": "Environmental Monitoring Applications",
+        "to": "Physics-Informed Neural Networks",
+        "type": "FEED",
+        "description": "Environmental constraints (conservation laws, thermodynamics) naturally embed into PINN formulations"
+      },
+      {
+        "from": "Physics-Informed Neural Networks",
+        "to": "Environmental Monitoring Applications",
+        "type": "ENABLE",
+        "description": "Hybrid physics-data models improve environmental prediction accuracy and physical consistency"
+      },
+      {
+        "from": "Physics-Informed Neural Networks",
+        "to": "Adaptive Control Systems",
+        "type": "SPAWN",
+        "description": "Trained PINN models deploy in real-time closed-loop control systems for smart materials and robotics"
+      },
+      {
+        "from": "Machine Learning Optimization",
+        "to": "Adaptive Control Systems",
+        "type": "ENABLE",
+        "description": "Real-time optimization algorithms and adaptive sampling support dynamic decision-making in control systems"
+      },
+      {
+        "from": "Uncertainty Quantification Methods",
+        "to": "Adaptive Control Systems",
+        "type": "ENABLE",
+        "description": "Confidence-aware predictions inform control decisions under uncertainty"
+      },
+      {
+        "from": "Environmental Monitoring Applications",
+        "to": "Adaptive Control Systems",
+        "type": "FEED",
+        "description": "Environmental predictions feed into control objectives; real-time adaptation responds to monitored changes"
+      }
+    ],
+    "emergence_decline": [
+      {
+        "event": "emerge",
+        "field": "Adaptive Control Systems",
+        "year": "2026",
+        "description": "Maturation of PINN training methods and real-time optimization algorithms enables deployment in dynamic systems; sports engineering and manufacturing applications drive practical adoption"
+      },
+      {
+        "event": "emerge",
+        "field": "Goal-Oriented Error Estimation",
+        "year": "2026",
+        "description": "Dual Weighted Residual framework provides principled approach to adaptive sampling; shifts PINN training from ad-hoc to theoretically grounded"
+      },
+      {
+        "event": "emerge",
+        "field": "Neurorobotics & Embodied Intelligence",
+        "year": "2026",
+        "description": "Integration of neural computation with physical systems; response to manufacturing industry demands for dynamic responsiveness in multi-variant production"
+      },
+      {
+        "event": "emerge",
+        "field": "Bio-Inspired Optimization Hybrid Models",
+        "year": "2026",
+        "description": "Manta ray foraging and other nature-inspired algorithms combined with physics-augmented neural networks; addresses multi-objective optimization in environmental applications"
+      },
+      {
+        "event": "decline",
+        "field": "Signal Processing as Standalone Domain",
+        "year": "2024",
+        "description": "Magnetic navigation and environmental sensing increasingly framed within hybrid physics-data models rather than classical signal processing; absorbed into PINN methodology"
+      }
+    ],
+    "current_state_summary": "Applied Classification and Material Science in SciML is in a state of rapid maturation and deployment (2020-2026). Physics-Informed Neural Networks remain the dominant methodology, now extended to diverse applications from structural analysis to cardiac simulation to environmental monitoring, with specialized optimization algorithms and uncertainty quantification frameworks providing essential infrastructure. The field is transitioning from offline modeling to real-time adaptive systems, as evidenced by emerging applications in smart materials control and neurorobotics. Environmental monitoring has evolved from signal processing challenges to comprehensive climate and air quality prediction using hybrid physics-data models. The integration of physics constraints, data-driven learning, rigorous optimization, and uncertainty quantification represents a mature paradigm shift toward trustworthy, interpretable machine learning for scientific and engineering applications."
+  },
+  {
+    "category": "Control Systems and Differential Operators",
+    "paper_count": 12,
+    "sub_category_counts": {
+      "Neural Operator Control": 4,
+      "Learning Dynamical Systems": 3,
+      "PDE-Constrained Optimization": 2,
+      "Feedback Control Design": 2,
+      "Uncertainty Quantification Methods": 1
+    },
+    "time_span": "2021-2026",
+    "sub_themes": [
+      {
+        "name": "Neural Operator Control",
+        "paper_count": 4,
+        "start": "2025",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "LARGE",
+        "key_developments": [
+          "DeepONet backstepping kernel learning for hyperbolic PDE-ODE systems (2025)",
+          "Lotka-Sharpe neural operators for population PDE control with stability guarantees (2026)",
+          "RHYME-XT Galerkin-flow learning framework for spatiotemporal control (2026)",
+          "Sampling-horizon predictor feedback for delayed nonlinear systems (2026)"
+        ],
+        "representative_tools": [
+          "Deep Operator Networks (DeepONets)",
+          "Galerkin projection with neural basis functions",
+          "Flow learning",
+          "Neural operator approximation of inverse delay mappings"
+        ]
+      },
+      {
+        "name": "Learning Dynamical Systems",
+        "paper_count": 3,
+        "start": "2021",
+        "end": "2025",
+        "status": "ACCELERATING",
+        "relative_size": "MEDIUM",
+        "key_developments": [
+          "Offline RL via soft Hamilton-Jacobi-Bellman equations (SciPhy RL, 2021)",
+          "Conditional Gaussian Koopman Networks for partially observed systems (2025)",
+          "Diffusion models unified as PDE solvers for inverse problems (2025)"
+        ],
+        "representative_tools": [
+          "Neural Physics-Informed PDEs",
+          "Soft Hamilton-Jacobi-Bellman equations",
+          "Conditional Gaussian Koopman Networks (CGKN)",
+          "Diffusion models as PDE solvers"
+        ]
+      },
+      {
+        "name": "PDE-Constrained Optimization",
+        "paper_count": 2,
+        "start": "2025",
+        "end": "2026",
+        "status": "EMERGING",
+        "relative_size": "MEDIUM",
+        "key_developments": [
+          "Time-Integrated DeepONets with Differentiable Predictive Control (2025)",
+          "Direct vs. indirect PINN methods for semilinear parabolic PDE optimal control (2026)"
+        ],
+        "representative_tools": [
+          "Time-Integrated Deep Operator Networks (TI-DeepONets)",
+          "Differentiable Predictive Control (DPC)",
+          "Physics-Informed Neural Networks (PINNs)",
+          "Automatic differentiation for policy optimization"
+        ]
+      },
+      {
+        "name": "Feedback Control Design",
+        "paper_count": 2,
+        "start": "2023",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "MEDIUM",
+        "key_developments": [
+          "Hamilton-Jacobi PDEs for continual learning without catastrophic forgetting (2023)",
+          "Predictor feedback with neural operator inverse delay mapping (2026)"
+        ],
+        "representative_tools": [
+          "Time-dependent Hamiltonian frameworks",
+          "Hamilton-Jacobi PDEs",
+          "Neural operator approximation",
+          "Predictor feedback control"
+        ]
+      },
+      {
+        "name": "Uncertainty Quantification Methods",
+        "paper_count": 1,
+        "start": "2024",
+        "end": "2024",
+        "status": "EMERGING",
+        "relative_size": "SMALL",
+        "key_developments": [
+          "Viscous Hamilton-Jacobi PDE reinterpretation of Bayesian inference (2024)"
+        ],
+        "representative_tools": [
+          "Viscous Hamilton-Jacobi PDEs",
+          "Posterior mean and covariance recovery via spatial gradients and Hessians"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "2021",
+        "label": "Offline RL Enters SciML",
+        "type": "Turning Point",
+        "description": "SciPhy RL demonstrates neural PDE solvers for distributional policy learning via soft HJB equations; establishes supervised learning as alternative to RL algorithms in control."
+      },
+      {
+        "year": "2023",
+        "label": "HJ PDEs as Meta-Framework",
+        "type": "Paradigm Shift",
+        "description": "Continual learning paper reveals Hamilton-Jacobi equations as unifying bridge between control theory and machine learning; catalyzes theoretical convergence across subfields."
+      },
+      {
+        "year": "2024",
+        "label": "UQ Reframing via PDEs",
+        "type": "Conceptual Shift",
+        "description": "Viscous HJ PDE interpretation of Bayesian inference opens new algorithmic pathways; positions uncertainty quantification as PDE-native problem rather than post-hoc analysis."
+      },
+      {
+        "year": "2025",
+        "label": "Operator Networks Mature",
+        "type": "Turning Point",
+        "description": "TI-DeepONets, CGKN, and diffusion-PDE unification demonstrate neural operators as dominant paradigm; end-to-end differentiable control emerges as standard approach."
+      },
+      {
+        "year": "2026",
+        "label": "Practical Control Robustness",
+        "type": "Turning Point",
+        "description": "RHYME-XT, sampling-horizon predictors, and Lotka-Sharpe operators address real-world delays, sampling, and stability constraints; SciML control transitions toward deployment readiness."
+      }
+    ],
+    "interactions": [
+      {
+        "from": "Neural Operator Control",
+        "to": "Learning Dynamical Systems",
+        "type": "FEED",
+        "description": "Operator architectures (DeepONets, RHYME-XT) generalize to state prediction and dynamics learning; neural operators become universal approximators for both control and dynamics."
+      },
+      {
+        "from": "Neural Operator Control",
+        "to": "PDE-Constrained Optimization",
+        "type": "ENABLE",
+        "description": "Learned operators serve as differentiable surrogate models; TI-DeepONets enable end-to-end optimization of control policies via automatic differentiation."
+      },
+      {
+        "from": "Learning Dynamical Systems",
+        "to": "Feedback Control Design",
+        "type": "FEED",
+        "description": "Learned dynamics (Koopman embeddings, diffusion models) inform controller synthesis; predictor feedback leverages learned system models."
+      },
+      {
+        "from": "Learning Dynamical Systems",
+        "to": "Uncertainty Quantification Methods",
+        "type": "RESPOND",
+        "description": "Diffusion models encode epistemic uncertainty; UQ methods provide principled uncertainty estimates for learned dynamics."
+      },
+      {
+        "from": "PDE-Constrained Optimization",
+        "to": "Feedback Control Design",
+        "type": "FEED",
+        "description": "Optimal trajectories and control laws from optimization inform feedback controller design; DPC provides reference trajectories."
+      },
+      {
+        "from": "PDE-Constrained Optimization",
+        "to": "Uncertainty Quantification Methods",
+        "type": "RESPOND",
+        "description": "Robust optimization under model uncertainty; UQ informs constraint tightening in optimal control problems."
+      },
+      {
+        "from": "Feedback Control Design",
+        "to": "Neural Operator Control",
+        "type": "FEED",
+        "description": "Predictor feedback structures generalize to operator learning; classical control theory informs neural operator architecture design."
+      },
+      {
+        "from": "Uncertainty Quantification Methods",
+        "to": "Neural Operator Control",
+        "type": "FEED",
+        "description": "Uncertainty-aware operator learning; viscous HJ PDE framework extends to probabilistic operator approximation."
+      },
+      {
+        "from": "Feedback Control Design",
+        "to": "Learning Dynamical Systems",
+        "type": "ENABLE",
+        "description": "HJ PDE theory (continual learning, 2023) provides theoretical foundations for learning dynamics without catastrophic forgetting."
+      }
+    ],
+    "emergence_decline": [
+      {
+        "event": "emerge",
+        "field": "Neural Operator Control",
+        "year": "2025",
+        "description": "DeepONets and operator learning architectures scale to spatiotemporal PDE control; 4 papers in 2025-2026 signal rapid field maturation and architectural diversity."
+      },
+      {
+        "event": "emerge",
+        "field": "PDE-Constrained Optimization",
+        "year": "2025",
+        "description": "Time-integrated operators and differentiable predictive control create new optimization paradigm; previously scattered across RL and classical control literature."
+      },
+      {
+        "event": "emerge",
+        "field": "Uncertainty Quantification Methods",
+        "year": "2024",
+        "description": "Viscous HJ PDE reinterpretation opens UQ as distinct SciML control subfield; previously implicit in robust control and Bayesian inference."
+      },
+      {
+        "event": "decline",
+        "field": "Standalone Reinforcement Learning",
+        "year": "2021",
+        "description": "Offline RL methods (SciPhy) give way to PDE-native formulations; RL language absorbed into Hamilton-Jacobi PDE framework by 2023-2025."
+      }
+    ],
+    "current_state_summary": "Control Systems and Differential Operators in SciML has converged on neural operator architectures and Hamilton-Jacobi PDE frameworks as unifying mathematical languages (2025-2026). The field is accelerating toward practical deployment, with recent work addressing real-world challenges (input delays, non-uniform sampling, stability guarantees) while maintaining theoretical rigor. Uncertainty quantification is emerging as a distinct subfield via PDE reinterpretation, and end-to-end differentiable control via automatic differentiation is becoming standard, positioning SciML control for near-term applications in PDE-constrained systems."
+  },
+  {
+    "category": "Neural Network Optimization and Training",
+    "paper_count": 25,
+    "sub_category_counts": {
+      "Training Optimization Strategies": 9,
+      "Physics-Informed Neural Networks": 5,
+      "Operator Learning Methods": 4,
+      "Uncertainty Quantification Techniques": 4,
+      "Domain-Specific Applications": 3
+    },
+    "time_span": "2021–2026",
+    "sub_themes": [
+      {
+        "name": "Training Optimization Strategies",
+        "paper_count": 9,
+        "start": "2024",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "LARGE",
+        "key_developments": [
+          "Heavy-Tailed Self-Regularization theory applied to layer-wise scheduling (TempBalance, 2024)",
+          "Eigenspectrum analysis bias correction via FARMS (2025)",
+          "Adversarial active learning with PGD for out-of-distribution generalization (2025)",
+          "RAMS: residual-based adversarial gradient sampling (2026)",
+          "LUMOS: automated feature selection and pruning via L0-regularization (2026)",
+          "SpecMuon: spectral-aware optimizer for PINNs (2026)",
+          "Generalization bounds for Multiple Neural Operators (2026)",
+          "EPIC: hardware-physics co-guided distributed learning (2026)"
+        ],
+        "representative_tools": [
+          "TempBalance",
+          "FARMS",
+          "PGD adversarial active learning",
+          "RAMS",
+          "LUMOS",
+          "SpecMuon",
+          "EPIC",
+          "Heavy-Tailed Self-Regularization theory"
+        ]
+      },
+      {
+        "name": "Physics-Informed Neural Networks",
+        "paper_count": 5,
+        "start": "2021",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "LARGE",
+        "key_developments": [
+          "Trivial solution collapse identified in data-scarce regimes; Latin Hypercube Sampling solution (2021)",
+          "Derivative-constrained learning via IReLU and denormalization (2023)",
+          "Low-rank adaptive parameterization (LoRA) for HyperDeepONets (2025)",
+          "Semi-explicit Neural DAEs with constraint manifold projection (PNODE, 2025)",
+          "Physics-informed operator learning with knowledge distillation for hemodynamics (2025)",
+          "Vorticity-enhanced PINNs with logarithmic Reynolds embedding (VE-PINN, 2026)"
+        ],
+        "representative_tools": [
+          "Latin Hypercube Sampling",
+          "IReLU activation",
+          "PI-LoRA-HyperDeepONets",
+          "PNODE (Projected Neural ODE)",
+          "VE-PINN",
+          "Knowledge distillation for PINNs"
+        ]
+      },
+      {
+        "name": "Operator Learning Methods",
+        "paper_count": 4,
+        "start": "2025",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "MEDIUM",
+        "key_developments": [
+          "Convolutional Neural Operators (CNO) extended to few-shot learning (2025)",
+          "Neural Linear Transform (NLT) for transfer learning in PDE solving (2025)",
+          "Permutation-invariant set-based operators with set transformers (UQ-SONet, 2025)",
+          "ArGEnT: geometry-encoded Transformer for arbitrary complex domains (2026)",
+          "Low-Rank Spatial Attention (LRSA) for global PDE interactions (2026)",
+          "SIMR-NO: spectrally-informed multi-resolution operators for turbulent flow (2026)"
+        ],
+        "representative_tools": [
+          "CNO (Convolutional Neural Operator)",
+          "NLT (Neural Linear Transform)",
+          "Set Transformer",
+          "UQ-SONet",
+          "ArGEnT",
+          "LRSA",
+          "SIMR-NO",
+          "DeepONet"
+        ]
+      },
+      {
+        "name": "Uncertainty Quantification Techniques",
+        "paper_count": 4,
+        "start": "2025",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "MEDIUM",
+        "key_developments": [
+          "Identification of UQ failure modes in out-of-domain neural operator predictions (2025)",
+          "DiverseNO and Operator-ProbConserv for diversity-encouraging and physics-constrained UQ (2025)",
+          "Permutation-invariant UQ framework combining Set Transformers and cVAE (UQ-SONet, 2025)",
+          "Distribution-free conformal prediction for neural operators (CMCO, 2025)",
+          "Application to combustion modeling and virtual sensing (2026)"
+        ],
+        "representative_tools": [
+          "DiverseNO",
+          "Operator-ProbConserv",
+          "UQ-SONet",
+          "CMCO (Conformalized Monte Carlo Operator)",
+          "Monte Carlo dropout",
+          "Split conformal prediction",
+          "cVAE (conditional Variational Autoencoder)"
+        ]
+      },
+      {
+        "name": "Domain-Specific Applications",
+        "paper_count": 3,
+        "start": "2025",
+        "end": "2026",
+        "status": "EMERGING",
+        "relative_size": "SMALL",
+        "key_developments": [
+          "Physics-informed operator learning for hemodynamic modeling via knowledge distillation (2025)",
+          "Neural scaling laws for weather emulation with continual training (2026)",
+          "H2LO: coordinate-image separated neural operator for MRI synthesis (2026)",
+          "EPIC: distributed SciML for Full-Waveform Inversion with hardware-physics co-optimization (2026)"
+        ],
+        "representative_tools": [
+          "Knowledge distillation",
+          "Swin Transformer",
+          "Continual training",
+          "H2LO (High-to-Low field Operator)",
+          "EPIC framework",
+          "IsoFLOP curves"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "2021",
+        "label": "Trivial Solution Crisis in PINNs",
+        "type": "Turning Point",
+        "description": "Discovery that physics-informed neural networks collapse to constant solutions in data-scarce regimes; triggers systematic focus on sampling strategies, loss weighting, and collocation point optimization."
+      },
+      {
+        "year": "2023",
+        "label": "Derivative-Constrained Learning Formalized",
+        "type": "Conceptual Shift",
+        "description": "IReLU activation functions, denormalization, and label rescaling establish principled training of networks with partial derivative constraints; extends PINN expressiveness and stability."
+      },
+      {
+        "year": "2024",
+        "label": "Heavy-Tailed Self-Regularization Applied to Optimization",
+        "type": "Paradigm Shift",
+        "description": "TempBalance and FARMS methods translate HT-SR theory into practical layer-wise adaptive scheduling; marks shift from monolithic loss weighting to layer-aware optimization."
+      },
+      {
+        "year": "2025",
+        "label": "Operator Learning Maturation & UQ Integration",
+        "type": "Turning Point",
+        "description": "CNO few-shot learning, set-based permutation-invariant operators, and conformal UQ frameworks converge; neural operators become production-ready with principled uncertainty estimates."
+      },
+      {
+        "year": "2026",
+        "label": "Spectral & Multi-Resolution Paradigm Emergence",
+        "type": "Paradigm Shift",
+        "description": "SIMR-NO, LRSA, and SpecMuon establish spectral guidance as unifying principle across optimization, operators, and physics constraints; marks conceptual shift toward frequency-aware learning."
+      },
+      {
+        "year": "2026",
+        "label": "Domain-Specific Deployment Acceleration",
+        "type": "Turning Point",
+        "description": "EPIC, H2LO, and weather scaling laws demonstrate end-to-end SciML pipelines in biomedical, geophysical, and climate domains; emergence of production-grade applications."
+      }
+    ],
+    "interactions": [
+      {
+        "from": "Training Optimization Strategies",
+        "to": "Physics-Informed Neural Networks",
+        "type": "FEED",
+        "description": "Layer-wise scheduling (TempBalance), spectral guidance (SpecMuon), and adversarial active learning improve PINN convergence and generalization; optimization innovations directly enable PINN scalability."
+      },
+      {
+        "from": "Training Optimization Strategies",
+        "to": "Operator Learning Methods",
+        "type": "FEED",
+        "description": "Adversarial active learning and RAMS sampling strategies enhance operator training efficiency; generalization bounds provide theoretical guarantees for neural operator architectures."
+      },
+      {
+        "from": "Training Optimization Strategies",
+        "to": "Uncertainty Quantification Techniques",
+        "type": "ENABLE",
+        "description": "Stable, well-balanced training via layer-wise scheduling enables reliable uncertainty estimation; reduces UQ failure modes in out-of-domain predictions."
+      },
+      {
+        "from": "Physics-Informed Neural Networks",
+        "to": "Operator Learning Methods",
+        "type": "MERGE",
+        "description": "Low-rank parameterization (LoRA), spectral enhancements (VE-PINN), and constraint manifold projection (PNODE) flow into operator architectures; PINNs provide physical constraints for operator training."
+      },
+      {
+        "from": "Operator Learning Methods",
+        "to": "Uncertainty Quantification Techniques",
+        "type": "FEED",
+        "description": "Permutation-invariant set-based operators naturally support UQ; flexible architectures enable integration of conformal prediction and cVAE-based uncertainty frameworks."
+      },
+      {
+        "from": "Uncertainty Quantification Techniques",
+        "to": "Domain-Specific Applications",
+        "type": "ENABLE",
+        "description": "Distribution-free conformal methods and physics-constrained UQ enable trustworthy deployment in safety-critical biomedical, weather, and geophysical domains."
+      },
+      {
+        "from": "All Sub-themes",
+        "to": "Domain-Specific Applications",
+        "type": "MERGE",
+        "description": "Optimization strategies, PINN theory, operator architectures, and UQ techniques converge in real-world applications (hemodynamics, weather, MRI, seismic inversion)."
+      }
+    ],
+    "emergence_decline": [
+      {
+        "event": "emerge",
+        "field": "Layer-wise Adaptive Optimization",
+        "year": "2024",
+        "description": "Heavy-Tailed Self-Regularization theory provides theoretical foundation; TempBalance scheduler operationalizes layer-wise learning rate balancing, replacing monolithic approaches."
+      },
+      {
+        "event": "emerge",
+        "field": "Permutation-Invariant Operator Learning",
+        "year": "2025",
+        "description": "Set Transformers and cVAE frameworks enable handling of irregular, unordered sensor data; unlocks new application domains beyond fixed-sensor DeepONet paradigm."
+      },
+      {
+        "event": "emerge",
+        "field": "Spectral-Aware Optimization",
+        "year": "2026",
+        "description": "SpecMuon, LRSA, and SIMR-NO establish spectral guidance as core principle; marks shift from gradient-only to frequency-informed methods across optimization and operators."
+      },
+      {
+        "event": "emerge",
+        "field": "Distribution-Free Uncertainty Quantification",
+        "year": "2025",
+        "description": "Conformal prediction methods decouple uncertainty from distributional assumptions; enables deployment in safety-critical domains without strong distributional priors."
+      },
+      {
+        "event": "decline",
+        "field": "Monolithic Loss Weighting",
+        "year": "2024",
+        "description": "Replaced by adaptive, layer-wise, and adversarial sampling strategies; manual tuning becomes obsolete as automated methods (LUMOS, RAMS) take over."
+      },
+      {
+        "event": "decline",
+        "field": "Fixed-Sensor Operator Learning",
+        "year": "2025",
+        "description": "Permutation-invariant set-based methods supersede DeepONet's fixed sensor assumption; flexibility becomes standard requirement for modern operator architectures."
+      }
+    ],
+    "current_state_summary": "As of 2026, Neural Network Optimization and Training has reached a mature, integrated state characterized by spectral-aware optimization, permutation-invariant operators, and distribution-free uncertainty quantification. Training Optimization Strategies have evolved from layer-wise scheduling to adversarial active learning and automated model design, providing robust infrastructure for all downstream applications. Physics-Informed Neural Networks and Operator Learning Methods have converged through low-rank parameterization and spectral enhancements, enabling scalable, efficient solvers for complex PDEs. Uncertainty Quantification has emerged as a critical requirement, with conformal prediction and physics-constrained methods enabling trustworthy deployment in biomedical, climate, and geophysical domains. The field is now transitioning from research-focused algorithm development toward production-grade scientific machine learning pipelines that integrate optimization, physics constraints, uncertainty quantification, and domain-specific knowledge."
+  },
+  {
+    "category": "Operator Learning and Neural Surrogates",
+    "paper_count": 30,
+    "sub_category_counts": {
+      "Physics-Informed Learning Methods": 10,
+      "Neural Operator Architectures": 9,
+      "Domain-Specific Applications": 4,
+      "Attention and Transformer Mechanisms": 4,
+      "PDE Solution Surrogates": 3
+    },
+    "time_span": "2022–2026",
+    "sub_themes": [
+      {
+        "name": "Physics-Informed Learning Methods",
+        "paper_count": 10,
+        "start": "2022",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "LARGE",
+        "key_developments": [
+          "Federated PINNs for heterogeneous data (2024)",
+          "Spectral bias mitigation in compressible flows (2026)",
+          "Deflation strategies for multi-solution discovery (2026)",
+          "Temporal integration via PITI-DeepONet (2025)",
+          "Partition-of-unity regularization (2025)",
+          "Spiking neural operators and QIF neurons (2022–2025)"
+        ],
+        "representative_tools": [
+          "FedPINN",
+          "FedDeepONet",
+          "PITI-DeepONet",
+          "PIP²Net",
+          "Deflation-PINNs",
+          "SNO",
+          "QIF neurons"
+        ]
+      },
+      {
+        "name": "Neural Operator Architectures",
+        "paper_count": 9,
+        "start": "2022",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "LARGE",
+        "key_developments": [
+          "KAN-based operators emerge (2025)",
+          "Dual-path architectures inspired by ResNet/DenseNet (2025)",
+          "Green's function and structured kernels (2025–2026)",
+          "Sparse basis expansions via BumpNet (2025)",
+          "Linear-nonlinear fusion (2026)",
+          "Reproducing kernel Banach space theory (2025)",
+          "Lie generator networks for Koopman lifting (2026)"
+        ],
+        "representative_tools": [
+          "BubbleOKAN",
+          "PO-CKAN",
+          "Symbolic-KAN",
+          "DPNO",
+          "GREENKAN",
+          "BumpNet",
+          "LNF-NO",
+          "Lie Generator Networks",
+          "vv-RKBS"
+        ]
+      },
+      {
+        "name": "Attention and Transformer Mechanisms",
+        "paper_count": 4,
+        "start": "2023",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "MEDIUM",
+        "key_developments": [
+          "Parameter-guided channel attention (2023–2025)",
+          "Physics-aware self-attention in Transformers (2026)",
+          "Latent dynamics with multiple shooting (2023)",
+          "Spatiotemporal attention fusion (2025)",
+          "Adaptive loss weighting for stiff systems (2025)"
+        ],
+        "representative_tools": [
+          "CAPE",
+          "GOKU-UI",
+          "Physics-Guided Transformer (PGT)",
+          "GREENKAN (KAN-based hypernetworks)",
+          "AMORE"
+        ]
+      },
+      {
+        "name": "PDE Solution Surrogates",
+        "paper_count": 3,
+        "start": "2025",
+        "end": "2026",
+        "status": "EMERGING",
+        "relative_size": "SMALL",
+        "key_developments": [
+          "Non-Markovian and path-dependent processes (2025)",
+          "Singular perturbation and boundary layer methods (2025)",
+          "Reduced basis neural operators with discretization invariance (2025)"
+        ],
+        "representative_tools": [
+          "MFNO (Mirror-padded FNO)",
+          "PVD-ONet",
+          "ReBaNO"
+        ]
+      },
+      {
+        "name": "Domain-Specific Applications",
+        "paper_count": 4,
+        "start": "2025",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "MEDIUM",
+        "key_developments": [
+          "Battery simulation with parameter embedding (2025)",
+          "Stiff chemical kinetics (2025)",
+          "Traffic flow and conservation laws (2025)",
+          "Neutron transport surrogates (2026)",
+          "Materials discovery with dimensionality reduction (2025)"
+        ],
+        "representative_tools": [
+          "PE-FNO",
+          "AMORE",
+          "PI-DeepONet",
+          "Neural Operator Surrogates (DeepONet, FNO)",
+          "PGNNIV"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "2022",
+        "label": "Neuromorphic Operators Emerge",
+        "type": "Turning Point",
+        "description": "Spiking Neural Operators introduce energy-efficient function regression; establishes alternative to dense architectures; SNOs reduce energy consumption while maintaining DeepONet-level performance."
+      },
+      {
+        "year": "2023",
+        "label": "Attention Enters Operator Learning",
+        "type": "Paradigm Shift",
+        "description": "GOKU-UI and CAPE demonstrate that attention mechanisms and parameter guidance stabilize latent dynamics and PDE solvers; marks shift toward adaptive, problem-aware architectures; multiple shooting training improves long-horizon forecasting."
+      },
+      {
+        "year": "2024",
+        "label": "Federated & Distributed Operator Learning",
+        "type": "Turning Point",
+        "description": "FedPINN and FedDeepONet enable decentralized PDE solving across heterogeneous data; addresses privacy and scalability in scientific computing; responds to real-world data silos."
+      },
+      {
+        "year": "2025",
+        "label": "KAN Revolution in Operators",
+        "type": "Paradigm Shift",
+        "description": "BubbleOKAN, PO-CKAN, and Symbolic-KAN replace MLP-based operators with spline/RBF expansions; achieves interpretability and high-frequency spectral fidelity; marks fundamental shift from dense to structured basis representations."
+      },
+      {
+        "year": "2025",
+        "label": "Temporal Integration & Long-Horizon Accuracy",
+        "type": "Turning Point",
+        "description": "PITI-DeepONet learns time-derivative operators and integrates via classical schemes; overcomes trajectory divergence in long-time PDE forecasting; enables practical deployment for multi-step prediction."
+      },
+      {
+        "year": "2025",
+        "label": "Non-Markovian Surrogates & Path-Dependent Processes",
+        "type": "Conceptual Shift",
+        "description": "MFNO with Wong-Zakai theory extends operator learning beyond Markovian regimes; handles fractional Brownian motion and memory effects; broadens applicability to stochastic systems."
+      },
+      {
+        "year": "2026",
+        "label": "Structured Latent Spaces & Koopman Lifting",
+        "type": "Paradigm Shift",
+        "description": "Lie Generator Networks and GREENKAN lift nonlinear PDEs to interpretable linear latent spaces; enables provably stable spectral approaches; unifies operator learning with classical dynamical systems theory."
+      },
+      {
+        "year": "2026",
+        "label": "Physics-Guided Transformers",
+        "type": "Conceptual Shift",
+        "description": "Physics-Guided Transformer (PGT) embeds PDE structure directly into self-attention; demonstrates field reconstruction from sparse data without explicit residuals; marks shift toward implicit physics encoding in attention."
+      },
+      {
+        "year": "2026",
+        "label": "Symbolic-Neural Hybrids",
+        "type": "Turning Point",
+        "description": "Symbolic-KAN embeds discrete symbolic structure into continuous learning; achieves compact closed-form representations; responds to demand for interpretability without sacrificing expressiveness."
+      }
+    ],
+    "interactions": [
+      {
+        "from": "Physics-Informed Learning Methods",
+        "to": "Neural Operator Architectures",
+        "type": "FEED",
+        "description": "PINN principles (residual constraints, loss weighting) flow into operator design; PO-CKAN integrates PINN framework with KAN; PITI-DeepONet combines temporal integration with physics constraints."
+      },
+      {
+        "from": "Neural Operator Architectures",
+        "to": "Physics-Informed Learning Methods",
+        "type": "FEED",
+        "description": "Architectural innovations (KAN, structured kernels, Lie generators) enable more stable and interpretable physics-informed training; ReBaNO and vv-RKBS provide theoretical foundations for PINN design."
+      },
+      {
+        "from": "Attention and Transformer Mechanisms",
+        "to": "Physics-Informed Learning Methods",
+        "type": "ENABLE",
+        "description": "Parameter-guided and physics-aware attention enhance PINN training stability; CAPE and PGT modulate loss weighting and field reconstruction; adaptive mechanisms reduce spectral bias."
+      },
+      {
+        "from": "Attention and Transformer Mechanisms",
+        "to": "Neural Operator Architectures",
+        "type": "ENABLE",
+        "description": "Attention mechanisms provide adaptive kernel selection and weighting; GREENKAN uses KAN-based hypernetworks for conditional kernel generation; enables problem-aware architecture adaptation."
+      },
+      {
+        "from": "Neural Operator Architectures",
+        "to": "Domain-Specific Applications",
+        "type": "SPAWN",
+        "description": "DeepONet, FNO, KAN variants deployed directly in battery, chemistry, traffic, and neutron transport; PE-FNO, AMORE, PI-DeepONet are domain-specific instantiations of base architectures."
+      },
+      {
+        "from": "Domain-Specific Applications",
+        "to": "Neural Operator Architectures",
+        "type": "RESPOND",
+        "description": "Domain constraints (stiffness, conservation laws, parameter sensitivity) drive architectural refinements; AMORE's adaptive loss and AMORE's multi-output design respond to chemical kinetics challenges."
+      },
+      {
+        "from": "PDE Solution Surrogates",
+        "to": "Physics-Informed Learning Methods",
+        "type": "FEED",
+        "description": "ReBaNO's greedy offline construction and PVD-ONet's asymptotic matching inform physics-informed training strategies; provide mathematical rigor for surrogate design."
+      },
+      {
+        "from": "PDE Solution Surrogates",
+        "to": "Domain-Specific Applications",
+        "type": "ENABLE",
+        "description": "MFNO, PVD-ONet, ReBaNO provide specialized surrogates for multiscale, non-Markovian, and boundary-layer-dominated problems; enable accurate modeling in complex domains."
+      },
+      {
+        "from": "Physics-Informed Learning Methods",
+        "to": "Attention and Transformer Mechanisms",
+        "type": "FEED",
+        "description": "PINN residual weighting strategies inspire adaptive attention mechanisms; loss balancing principles inform parameter-guided channel attention design."
+      },
+      {
+        "from": "Domain-Specific Applications",
+        "to": "Physics-Informed Learning Methods",
+        "type": "FEED",
+        "description": "Real-world application insights (battery parameter sensitivity, traffic conservation laws, chemical stiffness) drive innovations in physics-informed constraints and loss design."
+      }
+    ],
+    "emergence_decline": [
+      {
+        "event": "emerge",
+        "field": "Kolmogorov-Arnold Networks in Operator Learning",
+        "year": "2025",
+        "description": "Triggered by need for interpretability, high-frequency spectral fidelity, and compact representations; spline/RBF basis expansions outperform MLPs on stiff and oscillatory problems; BubbleOKAN, PO-CKAN, Symbolic-KAN demonstrate superiority."
+      },
+      {
+        "event": "emerge",
+        "field": "Federated & Distributed Operator Learning",
+        "year": "2024",
+        "description": "Driven by data privacy regulations, heterogeneous data sources, and need for decentralized scientific computing; FedPINN and FedDeepONet enable collaborative learning without centralizing sensitive data."
+      },
+      {
+        "event": "emerge",
+        "field": "Non-Markovian & Path-Dependent Surrogates",
+        "year": "2025",
+        "description": "Emerges from need to handle fractional Brownian motion, memory effects, and path-dependent SDEs; MFNO with Wong-Zakai theory extends classical operator learning beyond Markovian assumptions."
+      },
+      {
+        "event": "emerge",
+        "field": "Symbolic-Neural Hybrids",
+        "year": "2026",
+        "description": "Symbolic-KAN embeds discrete symbolic structure into continuous learning; responds to demand for compact, interpretable, and compositional representations; enables closed-form symbolic discovery."
+      },
+      {
+        "event": "emerge",
+        "field": "Physics-Guided Transformers",
+        "year": "2026",
+        "description": "PGT embeds PDE structure directly into self-attention mechanisms; enables field reconstruction from sparse observations without explicit residual constraints; marks shift toward implicit physics encoding."
+      },
+      {
+        "event": "decline",
+        "field": "Dense MLP Operators",
+        "year": "2025",
+        "description": "Gradually absorbed into KAN and structured kernel frameworks; MLPs remain as baseline but no longer dominant for high-frequency, stiff, or interpretability-critical problems; replaced by spline/RBF and symbolic variants."
+      },
+      {
+        "event": "decline",
+        "field": "Purely Data-Driven Operator Learning",
+        "year": "2024",
+        "description": "Increasingly supplemented by physics-informed constraints, federated learning, and attention mechanisms; pure black-box approaches lose favor in favor of hybrid physics-neural methods."
+      }
+    ],
+    "current_state_summary": "As of 2026, Operator Learning and Neural Surrogates is in a state of rapid maturation and diversification. Physics-Informed Learning Methods remain the foundational pillar (10 papers), providing stability and constraint; Neural Operator Architectures (9 papers) have undergone a paradigm shift toward KAN-based and structured kernel representations, driven by demand for interpretability and spectral fidelity. Attention and Transformer Mechanisms (4 papers) have permeated all sub-themes, enabling adaptive, problem-aware learning. Domain-Specific Applications (4 papers) are accelerating, validating architectures across battery, chemistry, traffic, and nuclear domains, while PDE Solution Surrogates (3 papers) emerge as a specialized mathematical foundation for non-Markovian and multiscale problems. Key trends include the 2025 KAN revolution, the 2026 rise of physics-guided transformers and Koopman lifting, and the growing integration of symbolic-neural hybrids. The field is moving toward interpretable, mathematically rigorous, and domain-aware operator learning, with federated and distributed approaches addressing real-world data challenges. Future directions likely include neuromorphic hardware acceleration, further symbolic-neural integration, and extension to higher-dimensional and non-Euclidean domains."
+  },
+  {
+    "category": "Physics-Informed Inverse Problems",
+    "paper_count": 42,
+    "sub_category_counts": {
+      "Physics-Informed Neural Networks": 13,
+      "Neural Operator Learning": 12,
+      "Uncertainty Quantification Methods": 8,
+      "Inverse Problem Solvers": 6,
+      "Coupled Multiphysics Problems": 3
+    },
+    "time_span": "2023–2026",
+    "sub_themes": [
+      {
+        "name": "Physics-Informed Neural Networks",
+        "paper_count": 13,
+        "start": "2023",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "LARGE",
+        "key_developments": [
+          "Foundational PINN architectures for degenerate parabolic and Burgers' equations (2023–2024)",
+          "Global PINNs (GPINNs) overcome accuracy limitations via nodal association (2025)",
+          "Weighted-loss frameworks for boundary layer and singularly perturbed problems (2026)",
+          "Quasi-Newton optimization (SSBFGS, SSBroyden) for improved training (2025)",
+          "Physics-guided diffusion models with inference-time constraints (2026)",
+          "Multiscale Auxiliary PINN (MTNet) for nanoscale thermal transport (2026)",
+          "Loss landscape visualization and geometric analysis (2026)"
+        ],
+        "representative_tools": [
+          "PINNs",
+          "Deep Ritz method",
+          "GPINNs",
+          "MTNet",
+          "Physics-guided diffusion models",
+          "SSBFGS/SSBroyden optimizers"
+        ]
+      },
+      {
+        "name": "Neural Operator Learning",
+        "paper_count": 12,
+        "start": "2025",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "LARGE",
+        "key_developments": [
+          "DeepONet & Fourier Neural Operators (FNO) as foundational frameworks (2025)",
+          "FEDONet adds Fourier embeddings for spectral accuracy (2025)",
+          "Geometry-aware operators: Geo-DeepONet, FEENet, extension-based frameworks (2025–2026)",
+          "Multimodal operators fusing images, scalars, and geometric constraints (2025)",
+          "Hybrid quantum-classical operators: CV-QFL, HQ-LP-FNO (2026)",
+          "Discontinuous Galerkin integration for non-smooth PDEs (DG-FEONet, 2026)",
+          "Conditional diffusion-DeepONet for hyperelastic stress prediction (2026)",
+          "Computational complexity assessment and parameter efficiency improvements (2026)"
+        ],
+        "representative_tools": [
+          "DeepONet",
+          "Fourier Neural Operator (FNO)",
+          "FEDONet",
+          "Geo-DeepONet",
+          "FEENet",
+          "Res-FNO",
+          "CV-QFL",
+          "HQ-LP-FNO",
+          "DG-FEONet"
+        ]
+      },
+      {
+        "name": "Uncertainty Quantification Methods",
+        "paper_count": 8,
+        "start": "2024",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "MEDIUM",
+        "key_developments": [
+          "L0+SVGD for sparse high-dimensional UQ (2024)",
+          "Physics-constrained Polynomial Chaos Expansion (PC²) (2024)",
+          "Seismic inversion with uncertainty propagation (2024)",
+          "Bayesian PINNs for transformer prognostics (2025)",
+          "DeepONet-accelerated Bayesian inversion for moving boundaries (2025)",
+          "Neural Measures for random PDE solution distributions (2025)",
+          "Latent Twins framework for unified ODE/PDE UQ (2025)",
+          "Polynomial Chaos Expansion for Operator Learning (PCE-OL, 2025)"
+        ],
+        "representative_tools": [
+          "L0+SVGD",
+          "Polynomial Chaos Expansion (PCE)",
+          "Bayesian PINNs",
+          "Ensemble Kalman Inversion (EKI)",
+          "Neural Measures",
+          "Latent Twins",
+          "Stein Variational Gradient Descent (SVGD)"
+        ]
+      },
+      {
+        "name": "Inverse Problem Solvers",
+        "paper_count": 6,
+        "start": "2025",
+        "end": "2026",
+        "status": "EMERGING",
+        "relative_size": "MEDIUM",
+        "key_developments": [
+          "MD-PNOP framework for PDE solver acceleration via learned preconditioning (2025)",
+          "Geo-DeepONet preconditioners in hybrid iterative solvers (2025)",
+          "DeepONet for data super-resolution in inverse source problems (Helmholtz, 2025)",
+          "Learned forward operators for photoacoustic tomography inversion (2026)",
+          "PICS: Partition-of-unity certified solver with structural admissibility guarantees (2026)",
+          "Hybrid classical-neural inverse scattering (DeepONet + LSM, 2026)",
+          "Mean-field game models for large-scale attacker-defender systems (2026)"
+        ],
+        "representative_tools": [
+          "MD-PNOP",
+          "Geo-DeepONet",
+          "DeepONet",
+          "FNO",
+          "PICS",
+          "Linear Sampling Method (LSM)",
+          "Mean-Field Games"
+        ]
+      },
+      {
+        "name": "Coupled Multiphysics Problems",
+        "paper_count": 3,
+        "start": "2026",
+        "end": "2026",
+        "status": "EMERGING",
+        "relative_size": "SMALL",
+        "key_developments": [
+          "Unified PINN for electro-elastodynamic systems in piezoelectric materials (2026)",
+          "Mesh-based PINN (M-PINN) with crack-tip enrichment for thermo-mechanical fracture (2026)",
+          "Finite element-guided physics-informed operator learning for coupled PDEs (2026)"
+        ],
+        "representative_tools": [
+          "Unified PINN",
+          "M-PINN",
+          "Crack-tip enrichment functions",
+          "FE-guided operator learning"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "2024",
+        "label": "Accuracy Crisis & Correction",
+        "type": "Paradigm Shift",
+        "description": "Global PINNs (GPINNs) and weighted-loss frameworks emerge to address fundamental PINN accuracy limitations. First rigorous generalization bounds derived for Navier-Stokes PINNs via Rademacher complexity analysis."
+      },
+      {
+        "year": "2025",
+        "label": "Operator Learning Maturation",
+        "type": "Turning Point",
+        "description": "FEDONet, Geo-DeepONet, and multimodal operators demonstrate that learned operators can handle complex geometries, multiple modalities, and extrapolation. Neural operators transition from research to practical deployment in biomechanics and porous media."
+      },
+      {
+        "year": "2025",
+        "label": "Probabilistic SciML Consolidation",
+        "type": "Conceptual Shift",
+        "description": "Bayesian PINNs, Neural Measures, PCE-OL, and Latent Twins establish uncertainty quantification as standard practice. UQ becomes integral to inverse problems rather than optional add-on."
+      },
+      {
+        "year": "2026",
+        "label": "Hybrid Quantum-Classical Emergence",
+        "type": "Emerging Paradigm",
+        "description": "CV-QFL and HQ-LP-FNO demonstrate viability of quantum-classical neural operators. Quantum advantage in parameter efficiency for high-dimensional problems signals shift toward quantum-enhanced SciML."
+      },
+      {
+        "year": "2026",
+        "label": "Certified & Adaptive Solvers",
+        "type": "Turning Point",
+        "description": "PICS and a posteriori certificate fields introduce formal guarantees (structural admissibility, error bounds) into neural inverse solvers. Bridges gap between classical numerics and deep learning."
+      }
+    ],
+    "interactions": [
+      {
+        "from": "Physics-Informed Neural Networks",
+        "to": "Uncertainty Quantification Methods",
+        "type": "FEED",
+        "description": "Bayesian PINNs integrate probabilistic frameworks into PINN architectures; UQ methods respond to PINN accuracy concerns."
+      },
+      {
+        "from": "Physics-Informed Neural Networks",
+        "to": "Coupled Multiphysics Problems",
+        "type": "SPAWN",
+        "description": "PINN extensions (weighted loss, auxiliary variables, enrichment functions) enable handling of coupled multiphysics systems."
+      },
+      {
+        "from": "Neural Operator Learning",
+        "to": "Inverse Problem Solvers",
+        "type": "MERGE",
+        "description": "Learned operators (DeepONet, FNO) serve as forward models in inverse problems; data super-resolution and gradient-based optimization accelerated by operator surrogates."
+      },
+      {
+        "from": "Neural Operator Learning",
+        "to": "Uncertainty Quantification Methods",
+        "type": "FEED",
+        "description": "PCE-OL and Neural Measures extend UQ to operator learning; operators provide efficient surrogates for Bayesian inversion."
+      },
+      {
+        "from": "Uncertainty Quantification Methods",
+        "to": "Inverse Problem Solvers",
+        "type": "ENABLE",
+        "description": "Bayesian inversion, certified solvers (PICS), and a posteriori certificates enable formal guarantees in neural inverse solvers."
+      },
+      {
+        "from": "Inverse Problem Solvers",
+        "to": "Coupled Multiphysics Problems",
+        "type": "ENABLE",
+        "description": "Coupled PDE solvers and FE-guided operator learning enable efficient inversion of multiphysics systems."
+      },
+      {
+        "from": "Coupled Multiphysics Problems",
+        "to": "Physics-Informed Neural Networks",
+        "type": "RESPOND",
+        "description": "Multiphysics applications drive demand for enhanced PINN architectures and training strategies."
+      }
+    ],
+    "emergence_decline": [
+      {
+        "event": "emerge",
+        "field": "Neural Operator Learning",
+        "year": "2025",
+        "description": "Maturation of DeepONet and FNO frameworks; geometric awareness (Geo-DeepONet, FEENet) and multimodal fusion enable practical applications beyond academic benchmarks."
+      },
+      {
+        "event": "emerge",
+        "field": "Inverse Problem Solvers (as distinct sub-theme)",
+        "year": "2025",
+        "description": "Consolidation of operator-based inversion, certified solvers, and hybrid classical-neural methods into coherent sub-field with distinct identity."
+      },
+      {
+        "event": "emerge",
+        "field": "Coupled Multiphysics Problems",
+        "year": "2026",
+        "description": "First dedicated papers on unified PINN frameworks for coupled PDEs; reflects engineering demand from piezoelectrics, fracture mechanics, and thermal-mechanical systems."
+      },
+      {
+        "event": "emerge",
+        "field": "Quantum-Classical Hybrid Operators",
+        "year": "2026",
+        "description": "CV-QFL and HQ-LP-FNO demonstrate quantum advantage in parameter efficiency; signals shift toward quantum-enhanced SciML."
+      },
+      {
+        "event": "decline",
+        "field": "Deterministic PINN Paradigm",
+        "year": "2025",
+        "description": "Bayesian and probabilistic variants increasingly dominant; pure deterministic PINNs absorbed into broader probabilistic frameworks."
+      },
+      {
+        "event": "decline",
+        "field": "Standalone Operator Learning",
+        "year": "2026",
+        "description": "Pure operator learning merges with physics constraints, geometry awareness, and UQ; no longer isolated from inverse problems and multiphysics applications."
+      }
+    ],
+    "current_state_summary": "Physics-Informed Inverse Problems (2023–2026) has evolved from isolated PINN and operator learning paradigms into a tightly integrated ecosystem. Physics-Informed Neural Networks remain foundational but increasingly incorporate probabilistic frameworks and global nodal interactions to overcome accuracy limitations. Neural Operator Learning has matured rapidly, with geometry-aware and multimodal variants enabling practical deployment. Uncertainty Quantification has transitioned from optional add-on to integral component across all sub-themes. Inverse Problem Solvers emerge as a distinct sub-field, leveraging learned operators and certified solvers with formal guarantees. Coupled Multiphysics Problems represent the newest frontier, driven by engineering applications. The field is moving toward hybrid quantum-classical architectures, formally certified solvers, and probabilistic SciML as standard practice."
+  },
+  {
+    "category": "Scientific Machine Learning Applications",
+    "paper_count": 72,
+    "sub_category_counts": {
+      "Scientific ML Applications": 20,
+      "Physics-Informed Neural Networks": 20,
+      "Neural Operators and Surrogates": 18,
+      "Differential Equations Learning": 8,
+      "Agentic and Automated Discovery": 6
+    },
+    "time_span": "2020-2026",
+    "sub_themes": [
+      {
+        "name": "Physics-Informed Neural Networks",
+        "paper_count": 20,
+        "start": "2020",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "LARGE",
+        "key_developments": [
+          "Distributed training (DiffNet, DeepFusion) enabling 1024×1024 resolution (2020)",
+          "Conservation law enforcement via ProbConserv (2023)",
+          "Hybrid solver architectures combining classical numerics with neural approximation (2023–2026)",
+          "Biological and disease modeling expansion (2024–2026)",
+          "Reliability and failure analysis (2024–2026): truncation errors, conservativeness failures",
+          "Power systems and infrastructure applications (2025–2026)"
+        ],
+        "representative_tools": [
+          "DiffNet",
+          "DeepFusion",
+          "CoolPINNs",
+          "ProbConserv",
+          "Lattice-Boltzmann-Driven K-PINN",
+          "OkadaTorch",
+          "PI-PINN",
+          "Physics-aware Anderson Acceleration",
+          "Verlet-PINN"
+        ]
+      },
+      {
+        "name": "Neural Operators and Surrogates",
+        "paper_count": 18,
+        "start": "2022",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "LARGE",
+        "key_developments": [
+          "Operator architecture diversification (DeepONet, FNO, NODE-ONet, GNS) (2022–2026)",
+          "Explicit geometry encoding via Signed Distance Fields (2024–2026)",
+          "Data efficiency improvements: Foundation Models reduce sample needs by 25–50% (2024)",
+          "Multiphase and complex flow specialization (2023–2026)",
+          "Benchmark datasets and rigorous evaluation (SuperBench 2023, MPF-Bench 2025)",
+          "Rarefied and kinetic flow operators (2025–2026)"
+        ],
+        "representative_tools": [
+          "ReservoirComputing.jl",
+          "DeepONet",
+          "FNO (Fourier Neural Operator)",
+          "Neural Basis Functions (NBF)",
+          "PI-DeepONet",
+          "NODE-ONet",
+          "Graph Neural Simulators (GNS)",
+          "Full-field Extended DeepONet (FExD)",
+          "Hybrid DeepONet",
+          "Uni-Flow"
+        ]
+      },
+      {
+        "name": "Differential Equations Learning",
+        "paper_count": 8,
+        "start": "2021",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "MEDIUM",
+        "key_developments": [
+          "Universal Differential Equations (UDE) as unifying hybrid framework (2021–2026)",
+          "Structural identifiability and symbolic recovery (2021–2026)",
+          "ODE/SDE acceleration and GPU automation (2023–2026)",
+          "Chaotic and nonlinear dynamics modeling (2024–2026)",
+          "Node-wise and distributed system scaling (2025–2026)",
+          "Comparative methodology: Neural ODE vs. UDE benchmarking (2024–2026)"
+        ],
+        "representative_tools": [
+          "DifferentialEquations.jl",
+          "Neural ODE",
+          "Universal Differential Equations (UDE)",
+          "SINDy (Sparse Identification of Nonlinear Dynamics)",
+          "BSTModelKit.jl",
+          "Symbolic-numeric integration"
+        ]
+      },
+      {
+        "name": "Scientific ML Applications",
+        "paper_count": 20,
+        "start": "2021",
+        "end": "2026",
+        "status": "ACCELERATING",
+        "relative_size": "LARGE",
+        "key_developments": [
+          "Subsurface and geoscience applications with critical validation (2021–2025)",
+          "Energy and infrastructure optimization (gas-power flows, plasma control, wind farms) (2023–2026)",
+          "Materials and manufacturing (powder bed fusion, battery management) (2023–2026)",
+          "Environmental and climate monitoring (air quality, thermal sensing) (2023–2026)",
+          "Biological and medical applications (disease modeling, ultrasound imaging, vaccination) (2023–2026)",
+          "Methodological foundations: robust learning, function space geometry, interpretability (2022–2026)"
+        ],
+        "representative_tools": [
+          "Push (Bayesian Deep Learning library)",
+          "SuperBench (SR benchmark dataset)",
+          "MPF-Bench (multiphase flow dataset)",
+          "Differentiable programming frameworks",
+          "Mixed precision training",
+          "Uncertainty quantification methods"
+        ]
+      },
+      {
+        "name": "Agentic and Automated Discovery",
+        "paper_count": 6,
+        "start": "2023",
+        "end": "2026",
+        "status": "EMERGING",
+        "relative_size": "SMALL",
+        "key_developments": [
+          "LLM-driven code generation for SciML workflows (2023–2025)",
+          "Multi-agent collaborative systems (AgenticSciML, ATHENA) (2025–2026)",
+          "Automated kernel and algorithm synthesis (2023–2026)",
+          "Benchmarking and evaluation frameworks for automated discovery (2025–2026)",
+          "Evolutionary and adaptive strategy learning (EvoDPO) (2026)"
+        ],
+        "representative_tools": [
+          "MyCrunchGPT",
+          "ChatGPT-assisted SciML",
+          "AgenticSciML",
+          "ATHENA",
+          "SciML Agents",
+          "ATLAS",
+          "EvoDPO (Evolving Direct Preference Optimization)"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "year": "2020",
+        "label": "Distributed PINN Training Breakthrough",
+        "type": "Turning Point",
+        "description": "DiffNet + DeepFusion enables 1024×1024 resolution PDE solving with 2–3× speedup over SGD; marks shift from single-GPU to distributed high-resolution training."
+      },
+      {
+        "year": "2023",
+        "label": "Foundation Models Enter SciML",
+        "type": "Paradigm Shift",
+        "description": "SciML Foundation Models reduce data requirements by 25–50%; Vision Transformer benchmarking signals paradigm shift toward pre-trained, transferable representations."
+      },
+      {
+        "year": "2024",
+        "label": "Reliability Crisis Recognition",
+        "type": "Conceptual Shift",
+        "description": "'What You See Is Not What You Get' exposes truncation error artifacts in NeuralPDE; critical assessment of PINN/DeepONet/GNS in geotechnical engineering reveals systematic failures. Turning point toward skepticism and rigorous validation."
+      },
+      {
+        "year": "2024",
+        "label": "Geometry Becomes Explicit",
+        "type": "Paradigm Shift",
+        "description": "Signed Distance Field (SDF) encoding and geometry benchmarking establish that geometric representation is as important as architecture; shifts focus from black-box operators to structured encodings."
+      },
+      {
+        "year": "2025",
+        "label": "Agentic Systems Emerge",
+        "type": "Paradigm Shift",
+        "description": "AgenticSciML, ATHENA, SciML Agents introduce multi-agent orchestration and LLM-driven code generation; marks transition from manual to automated discovery pipelines."
+      },
+      {
+        "year": "2025",
+        "label": "Multiphase Flow Specialization",
+        "type": "Turning Point",
+        "description": "MPF-Bench, Hybrid DeepONet variants, and Uni-Flow demonstrate that complex multiscale phenomena require specialized architectures; generic operators prove insufficient."
+      },
+      {
+        "year": "2026",
+        "label": "Interpretability Redefined",
+        "type": "Conceptual Shift",
+        "description": "'On the definition and importance of interpretability in SciML' clarifies that interpretability ≠ sparsity; shifts focus to mechanistic understanding and causal inference."
+      }
+    ],
+    "interactions": [
+      {
+        "from": "Physics-Informed Neural Networks",
+        "to": "Neural Operators and Surrogates",
+        "type": "FEED INTO",
+        "description": "PINNs provide physics constraint templates and loss function designs that are adapted into Neural Operator frameworks (e.g., PI-DeepONet, physics-aware NODE-ONet)."
+      },
+      {
+        "from": "Physics-Informed Neural Networks",
+        "to": "Agentic and Automated Discovery",
+        "type": "ENABLE",
+        "description": "Differentiable loss functions and constraint mechanisms from PINNs enable automated solver synthesis in LLM-driven agents."
+      },
+      {
+        "from": "Neural Operators and Surrogates",
+        "to": "Differential Equations Learning",
+        "type": "MERGE WITH",
+        "description": "NODE-ONet and UDE-inspired architectures combine operator learning with differential equation structure; bidirectional influence."
+      },
+      {
+        "from": "Neural Operators and Surrogates",
+        "to": "Scientific ML Applications",
+        "type": "FEED INTO",
+        "description": "Operator surrogates (DeepONet, FNO, GNS) serve as production models for real-world applications in energy, materials, and environmental domains."
+      },
+      {
+        "from": "Differential Equations Learning",
+        "to": "Scientific ML Applications",
+        "type": "FEED INTO",
+        "description": "UDE and Neural ODE frameworks enable hybrid physics-data modeling for battery degradation, tumor growth, soil carbon, and smart grid applications."
+      },
+      {
+        "from": "Scientific ML Applications",
+        "to": "Physics-Informed Neural Networks",
+        "type": "RESPOND TO",
+        "description": "Real-world validation (2024–2026) reveals PINN limitations and drives methodological improvements (conservativeness, reliability, geometry encoding)."
+      },
+      {
+        "from": "Scientific ML Applications",
+        "to": "Neural Operators and Surrogates",
+        "type": "RESPOND TO",
+        "description": "Domain-specific challenges (multiphase flows, rarefied dynamics, complex geometries) drive specialization of operator architectures."
+      },
+      {
+        "from": "Agentic and Automated Discovery",
+        "to": "All Sub-themes",
+        "type": "SPAWN FROM",
+        "description": "Agentic systems consume methods from PINNs, Neural Operators, UDEs, and Applications as building blocks for automated discovery pipelines."
+      },
+      {
+        "from": "Differentiable Programming",
+        "to": "All Sub-themes",
+        "type": "ENABLE",
+        "description": "Automatic differentiation (JAX, PyTorch) unifies constraint enforcement, operator learning, and equation solving across all sub-themes."
+      },
+      {
+        "from": "Data Efficiency & Transfer Learning",
+        "to": "All Sub-themes",
+        "type": "ENABLE",
+        "description": "Foundation Models, multi-fidelity learning, and SDF-based geometry reduce sample complexity universally across PINNs, Operators, and Applications."
+      },
+      {
+        "from": "Uncertainty Quantification",
+        "to": "All Sub-themes",
+        "type": "ENABLE",
+        "description": "Ensemble methods, Bayesian frameworks, and probabilistic operators pervasively improve reliability across all sub-themes."
+      }
+    ],
+    "emergence_decline": [
+      {
+        "event": "emerge",
+        "field": "Physics-Informed Neural Networks",
+        "year": "2020",
+        "description": "Distributed training breakthrough (DiffNet + DeepFusion) enables practical large-scale PDE solving; foundational for all subsequent constraint-based methods."
+      },
+      {
+        "event": "emerge",
+        "field": "Neural Operators and Surrogates",
+        "year": "2022",
+        "status": "ACCELERATING",
+        "description": "ReservoirComputing.jl, DeepONet variants, and FNO extensions proliferate; become dominant surrogate paradigm for parametric PDE families."
+      },
+      {
+        "event": "emerge",
+        "field": "Agentic and Automated Discovery",
+        "year": "2023",
+        "description": "LLM integration (ChatGPT, multi-agent systems) shifts SciML from manual workflow to autonomous pipeline; represents fundamental paradigm shift."
+      },
+      {
+        "event": "emerge",
+        "field": "Multiphase Flow & Rarefied Dynamics Specialization",
+        "year": "2025",
+        "description": "Domain-specific operators (GNS, Hybrid DeepONet, Uni-Flow) emerge; generic architectures prove insufficient for complex physics."
+      },
+      {
+        "event": "decline",
+        "field": "Generic Operator Architectures",
+        "year": "2025",
+        "description": "Specialized, physics-aware variants (PI-DeepONet, NODE-ONet, Uni-Flow) and geometry-informed models (SDF-based) replace one-size-fits-all approaches."
+      },
+      {
+        "event": "decline",
+        "field": "Uncritical PINN Adoption",
+        "year": "2024",
+        "description": "Reliability concerns ('What You See Is Not What You Get,' conservativeness failures, geotechnical assessment) force more rigorous validation; PINN use becomes conditional on problem structure."
+      }
+    ],
+    "current_state_summary": "As of 2026, Scientific Machine Learning has matured into a diverse, interconnected ecosystem dominated by Physics-Informed Neural Networks and Neural Operators (each ~28% of the field), with rigorous real-world validation via Scientific ML Applications (~28%). The field is transitioning from generic, constraint-based methods toward domain-specific, geometry-aware, and increasingly automated approaches, driven by critical reliability assessments (2024–2026) that exposed truncation errors and conservativeness failures. Agentic and Automated Discovery (~8%), though smallest, exhibits the steepest growth trajectory, signaling an emerging paradigm shift toward autonomous solver synthesis and multi-agent orchestration. Interpretability, trustworthiness, and explicit geometry encoding (Signed Distance Fields) have become central concerns, while specialized architectures for multiphase flows and rarefied dynamics reflect the field's maturation toward domain-specific solutions. The convergence of differentiable programming, uncertainty quantification, and data-efficient transfer learning across all sub-themes suggests that future progress will depend on integrating these cross-cutting capabilities rather than advancing individual methods in isolation."
+  }
+]

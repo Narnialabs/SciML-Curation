@@ -1,0 +1,3587 @@
+{
+  "1186_Distributional_Offline_Continuous-Time_Reinforcement_Learnin": [
+    {
+      "slug": "1233_Leveraging_Hamilton-Jacobi_PDEs_with_time-dependent_Hamilton",
+      "relation": "foundation",
+      "reason": "Hamilton-Jacobi-Bellman 방정식을 신경망으로 학습하는 공통 이론적 기반을 공유하며 시간-종속 Hamiltonian 프레임워크 확장에 활용됨"
+    },
+    {
+      "slug": "1235_Leveraging_viscous_Hamilton-Jacobi_PDEs_for_uncertainty_quan",
+      "relation": "extension",
+      "reason": "베이지안 추론과 강화학습의 연결점에서 viscous HJ PDE 관점으로 불확실성 정량화 문제를 재해석하는 일반화된 접근"
+    },
+    {
+      "slug": "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear",
+      "relation": "alternative",
+      "reason": "동역학계 학습에서 UDE와 신경 PDE 방식의 서로 다른 연속시간 모델링 접근법 비교"
+    }
+  ],
+  "1231_Learning_to_Control_PDEs_with_Differentiable_Predictive_Cont": [
+    {
+      "slug": "1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System",
+      "relation": "extension",
+      "reason": "TI-DeepONets의 갈러킨 투영 기반 신경 연산자 설계가 RHYME-XT의 입력-아핀 PDE 제어 프레임워크로 확장됨"
+    },
+    {
+      "slug": "1287_PINNs_in_PDE_Constrained_Optimal_Control_Problems_Direct_vs",
+      "relation": "alternative",
+      "reason": "PDE 제어 최적화에서 미분가능 예측 제어와 PINN 직접/간접 방법의 상이한 구현 전략 비교"
+    },
+    {
+      "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+      "relation": "foundation",
+      "reason": "시간-적분 DeepONet 기술의 이론적 근거가 Physics-Informed Time-Integrated 방법론에 제공됨"
+    }
+  ],
+  "1233_Leveraging_Hamilton-Jacobi_PDEs_with_time-dependent_Hamilton": [
+    {
+      "slug": "1186_Distributional_Offline_Continuous-Time_Reinforcement_Learnin",
+      "relation": "extension",
+      "reason": "시간-종속 Hamiltonian을 갖는 HJ PDE가 연속강화학습의 soft HJB 방정식 이론을 지속학습 문제로 일반화"
+    },
+    {
+      "slug": "1235_Leveraging_viscous_Hamilton-Jacobi_PDEs_for_uncertainty_quan",
+      "relation": "alternative",
+      "reason": "Hamilton-Jacobi PDE의 정규화 학습 해석과 viscous HJ PDE의 베이지안 추론 해석이 제공하는 상보적 관점"
+    },
+    {
+      "slug": "1245_Model_Balancing_Helps_Low-data_Training_and_Fine-tuning",
+      "relation": "application",
+      "reason": "모델 균형 최적화 방법이 시간-종속 Hamiltonian 학습 문제의 계산 효율성 향상에 적용 가능"
+    }
+  ],
+  "1235_Leveraging_viscous_Hamilton-Jacobi_PDEs_for_uncertainty_quan": [
+    {
+      "slug": "1233_Leveraging_Hamilton-Jacobi_PDEs_with_time-dependent_Hamilton",
+      "relation": "counterpoint",
+      "reason": "viscous HJ PDE 기반 베이지안 접근이 규제화 학습과 정규화 프레임워크의 상이한 해석 제공"
+    },
+    {
+      "slug": "1175_Deep_set_based_operator_learning_with_uncertainty_quantifica",
+      "relation": "extension",
+      "reason": "불확실성 정량화를 위해 DeepSet 기반 연산자 학습과 HJ PDE 기울기/Hessian 복구 방법 결합 가능"
+    },
+    {
+      "slug": "1210_Generalization_Bounds_for_Physics-Informed_Neural_Networks_f",
+      "relation": "foundation",
+      "reason": "PDE 제약 최적화의 일반화 경계 이론이 viscous HJ PDE 기반 UQ 방법의 수렴성 분석 근거 제공"
+    }
+  ],
+  "1238_Lotka-Sharpe_Neural_Operators_for_Control_of_Population_PDEs": [
+    {
+      "slug": "1307_Robust_stabilization_of_hyperbolic_PDE-ODE_systems_via_Neura",
+      "relation": "alternative",
+      "reason": "인구 PDE 제어에서 신경 연산자 기반 Lotka-Sharpe 학습과 DeepONet 백스테핑 커널 학습의 상이한 제어 합성 전략"
+    },
+    {
+      "slug": "1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System",
+      "relation": "extension",
+      "reason": "입력-아핀 PIDE의 신경 연산자 대리모델이 나이-구조화 포식자-피식자 PDE 제어의 구체적 응용 사례"
+    },
+    {
+      "slug": "1152_BubbleOKAN_A_Physics-Informed_Interpretable_Neural_Operator",
+      "relation": "application",
+      "reason": "물리정보 해석가능 신경 연산자 BubbleOKAN이 생물 개체군 PDE의 동역학 학습에 적용 가능"
+    }
+  ],
+  "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and": [
+    {
+      "slug": "1174_Deep_Neural_ODE_Operator_Networks_for_PDEs",
+      "relation": "alternative",
+      "reason": "부분관측 비선형 동역학 학습에서 조건부 가우시안 쿠프만 네트워크와 신경 ODE 연산자의 상이한 잠재 표현 방식"
+    },
+    {
+      "slug": "1337_Unifying_and_extending_Diffusion_Models_through_PDEs_for_sol",
+      "relation": "extension",
+      "reason": "확산 모델의 PDE 관점 유도가 부분관측 상태 추론의 조건부 동역학 학습에 통합 가능"
+    },
+    {
+      "slug": "1188_Effective_Latent_Differential_Equation_Models_via_Attention",
+      "relation": "foundation",
+      "reason": "주의 메커니즘 기반 잠재 미분방정식 모델이 조건부 쿠프만 임베딩의 표현력 향상에 기여"
+    }
+  ],
+  "1287_PINNs_in_PDE_Constrained_Optimal_Control_Problems_Direct_vs": [
+    {
+      "slug": "1231_Learning_to_Control_PDEs_with_Differentiable_Predictive_Cont",
+      "relation": "alternative",
+      "reason": "반선형 포물선형 PDE 최적제어에서 PINN 직접/간접 방법과 TI-DeepONet 미분가능 예측 제어의 수렴성 및 효율성 비교"
+    },
+    {
+      "slug": "1115_A_physics-informed_deep_learning_approach_for_solving_strong",
+      "relation": "foundation",
+      "reason": "강제 미분방정식 풀이의 물리정보 신경망 방법론이 PDE 제약 최적제어의 PINN 구현 기반 제공"
+    },
+    {
+      "slug": "1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network",
+      "relation": "application",
+      "reason": "PINN 최적화 기법이 PDE 제약 최적제어 문제의 수렴 가속화에 적용됨"
+    }
+  ],
+  "1293_Predictor-Based_Output-Feedback_Control_of_Linear_Systems_wi": [
+    {
+      "slug": "1308_Sampling-Horizon_Neural_Operator_Predictors_for_Nonlinear_Co",
+      "relation": "extension",
+      "reason": "시간 변화 지연 예측 궤환 제어가 샘플링-지평 신경 연산자 예측기로 입력 지연과 샘플링된 측정값을 포함하도록 확장"
+    },
+    {
+      "slug": "1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System",
+      "relation": "alternative",
+      "reason": "역 지연 함수 신경 연산자 근사와 RHYME-XT의 갈러킨 기반 신경 연산자가 다른 제어 시스템 기하학 처리 방식"
+    },
+    {
+      "slug": "1281_Physics-Informed_Operator_Learning_for_Hemodynamic_Modeling",
+      "relation": "application",
+      "reason": "신경 연산자 기반 예측기 피드백 설계가 혈역학적 모델링 등 실제 동적 시스템 제어에 적용됨"
+    }
+  ],
+  "1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System": [
+    {
+      "slug": "1231_Learning_to_Control_PDEs_with_Differentiable_Predictive_Cont",
+      "relation": "alternative",
+      "reason": "시공간 제어 시스템의 갈러킨 투영 신경 연산자 대리모델과 TI-DeepONet 미분가능 예측 제어의 상이한 입력-아핀 PDE 처리"
+    },
+    {
+      "slug": "1307_Robust_stabilization_of_hyperbolic_PDE-ODE_systems_via_Neura",
+      "relation": "extension",
+      "reason": "RHYME-XT 신경 연산자 프레임워크가 하이퍼볼릭 PDE-ODE 계에 적용되어 마르코프 점프 동역학 제어로 확장"
+    },
+    {
+      "slug": "1278_Physics-Guided_Transformer_PGT_Physics-Aware_Attention_Mecha",
+      "relation": "application",
+      "reason": "물리-인식 변환기 아키텍처가 RHYME-XT의 시공간 신경 연산자 설계에 주의 메커니즘으로 통합 가능"
+    }
+  ],
+  "1307_Robust_stabilization_of_hyperbolic_PDE-ODE_systems_via_Neura": [
+    {
+      "slug": "1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System",
+      "relation": "extension",
+      "reason": "DeepONet 백스테핑 커널 학습이 RHYME-XT 신경 연산자 프레임워크의 구체적 제어 합성 응용으로 하이퍼볼릭 계에 적용"
+    },
+    {
+      "slug": "1238_Lotka-Sharpe_Neural_Operators_for_Control_of_Population_PDEs",
+      "relation": "alternative",
+      "reason": "마르코프 점프 파라미터 PDE-ODE 안정화와 포식자-피식자 개체군 제어에서 신경 연산자 백스테핑의 서로 다른 적용"
+    },
+    {
+      "slug": "1219_Hybrid_Iterative_Solvers_with_Geometry-Aware_Neural_Precondi",
+      "relation": "foundation",
+      "reason": "기하-인식 신경 전조건자 방법론이 DeepONet 기반 피드백 제어기의 수치적 안정성 개선에 기여"
+    }
+  ],
+  "1308_Sampling-Horizon_Neural_Operator_Predictors_for_Nonlinear_Co": [
+    {
+      "slug": "1293_Predictor-Based_Output-Feedback_Control_of_Linear_Systems_wi",
+      "relation": "extension",
+      "reason": "샘플링-지평 신경 연산자 예측기가 시간 변화 지연의 기본 예측 궤환 제어를 입력 지연 및 비균일 샘플링으로 확장"
+    },
+    {
+      "slug": "1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System",
+      "relation": "alternative",
+      "reason": "샘플링된 측정값과 입력 지연을 다루는 신경 연산자 설계와 RHYME-XT의 갈러킨 기반 접근의 시간 이산화 처리 차이"
+    },
+    {
+      "slug": "1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv",
+      "relation": "foundation",
+      "reason": "주의 기반 시공간 신경 연산자가 샘플링-지평 예측기의 적응형 동역학 학습에 활용 가능"
+    }
+  ],
+  "1337_Unifying_and_extending_Diffusion_Models_through_PDEs_for_sol": [
+    {
+      "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+      "relation": "extension",
+      "reason": "확산 모델의 PDE 관점 통합이 부분관측 동역학의 조건부 확산 기반 상태 추론 및 역문제 해결로 확장"
+    },
+    {
+      "slug": "1182_Diffusion_models_with_physics-guided_inference_for_solving_p",
+      "relation": "alternative",
+      "reason": "확산 모델 역문제 해결의 PDE 이론 기반과 물리-유도 확산 추론의 상보적 확률론적 관점"
+    },
+    {
+      "slug": "1171_Deep_Generative_Models_that_Solve_PDEs_Distributed_Computing",
+      "relation": "application",
+      "reason": "PDE 기반 확산 모델 프레임워크가 분산 계산 생성 모델로 고차원 PDE 해 공간 샘플링에 적용됨"
+    }
+  ],
+  "1104_A_Comparative_Analysis_of_Machine_Learning_Models_for_Climat": [
+    {
+      "slug": "1148_Benchmarking_Scientific_Machine_Learning_Models_for_Air_Qual",
+      "relation": "application",
+      "reason": "기후변화 예측과 대기질 예측 모두 환경 모니터링을 위한 머신러닝 모델 비교 분석이라는 공통 관점을 제공한다."
+    },
+    {
+      "slug": "1156_Combining_physics-based_and_data-driven_models_advancing_the",
+      "relation": "extension",
+      "reason": "물리 기반과 데이터 기반 모델 결합의 SciML 프레임워크를 환경 모니터링 분야에 적용한 구체적 사례를 보여준다."
+    },
+    {
+      "slug": "1221_Introduction_to_optimization_methods_for_training_SciML_mode",
+      "relation": "foundation",
+      "reason": "기후 데이터의 글로벌 결합과 이방성을 고려한 SciML 최적화 방법이 기후 예측 모델 학습의 이론적 기반이 된다."
+    }
+  ],
+  "1109_A_hybrid_bio-inspired_model_for_predicting_urban_air_polluti": [
+    {
+      "slug": "1148_Benchmarking_Scientific_Machine_Learning_Models_for_Air_Qual",
+      "relation": "alternative",
+      "reason": "물리정보신경망 기반 대기오염 예측 방법으로, 동일한 환경 모니터링 문제에 대한 다른 딥러닝 접근법을 제시한다."
+    },
+    {
+      "slug": "1241_Machine_Learning_and_Deep_Learning_Approaches_in_Thermal_Rem",
+      "relation": "extension",
+      "reason": "머신러닝의 열 제거 응용과 유사하게 하이브리드 딥러닝 모델이 환경 감지 시스템에 실질적으로 적용되는 과정을 보여준다."
+    },
+    {
+      "slug": "1221_Introduction_to_optimization_methods_for_training_SciML_mode",
+      "relation": "foundation",
+      "reason": "바이오영감 최적화 알고리즘의 효율성은 SciML 모델 학습에서 곡률 정보 활용과 유사한 이론적 배경을 공유한다."
+    }
+  ],
+  "1125_A_variational_framework_for_residual-based_adaptivity_in_neu": [
+    {
+      "slug": "1213_Goal_oriented_error_estimation_for_adaptive_sampling_of_PINN",
+      "relation": "extension",
+      "reason": "잔차 기반 적응형 방법의 변분 프레임워크와 목표 지향 오차 추정기가 PINNs 학습의 표본 최적화를 위한 원칙적 접근법을 통합한다."
+    },
+    {
+      "slug": "1122_A_Unified_Multiscale_Auxiliary_PINN_Framework_for_Generalize",
+      "relation": "application",
+      "reason": "다중 스케일 auxiliary PINN 프레임워크에서 변분 프레임워크 기반 잔차 적응성이 구체적으로 구현되고 검증된다."
+    },
+    {
+      "slug": "1210_Generalization_Bounds_for_Physics-Informed_Neural_Networks_f",
+      "relation": "counterpoint",
+      "reason": "PINNs의 일반화 경계 이론이 잔차 기반 적응형 방법의 수렴성과 안정성에 대한 수학적 근거를 제공한다."
+    }
+  ],
+  "1133_AI-driven_adaptive_vibration_control_in_smart_plate_systems": [
+    {
+      "slug": "1140_Applications_of_Scientific_Machine_Learning_for_the_Analysis",
+      "relation": "application",
+      "reason": "스포츠 공학의 스마트 플레이트 진동 제어에 PINNs를 적용한 사례로, 실구조 공학 문제에 대한 SciML의 실제 활용을 보여준다."
+    },
+    {
+      "slug": "1281_Physics-Informed_Operator_Learning_for_Hemodynamic_Modeling",
+      "relation": "extension",
+      "reason": "물리정보신경망을 생역학 모델링에 적용한 사례로, 적응형 제어 시스템에서의 PINNs 활용을 보다 복잡한 시스템으로 확장한다."
+    },
+    {
+      "slug": "1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System",
+      "relation": "alternative",
+      "reason": "신경 연산자 기반 시공간 제어 시스템과 PINNs 기반 진동 제어가 스마트 시스템 최적화를 위한 대안적 접근법을 제시한다."
+    }
+  ],
+  "1134_Algorithms_and_Scientific_Software_for_Quasi-Monte_Carlo_Fas": [
+    {
+      "slug": "1140_Applications_of_Scientific_Machine_Learning_for_the_Analysis",
+      "relation": "foundation",
+      "reason": "QMC, 가우시안 프로세스, PDE 모델링을 위한 효율적 알고리즘과 소프트웨어가 SciML 응용의 계산 기반을 제공한다."
+    },
+    {
+      "slug": "1264_NeuralUQ_A_comprehensive_library_for_uncertainty_quantificat",
+      "relation": "application",
+      "reason": "신경미분방정식과 신경 연산자의 불확실성 정량화가 QMCPy와 FastGPs의 고차원 적분 및 보간 능력을 활용한 구체적 사례이다."
+    },
+    {
+      "slug": "1221_Introduction_to_optimization_methods_for_training_SciML_mode",
+      "relation": "extension",
+      "reason": "준몬테카를로 방법과 가우시안 프로세스의 최적화 이론이 SciML 모델 훈련을 위한 결정론적 곡률 활용 방법의 수학적 기초를 제공한다."
+    }
+  ],
+  "1140_Applications_of_Scientific_Machine_Learning_for_the_Analysis": [
+    {
+      "slug": "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust",
+      "relation": "extension",
+      "reason": "함수경사재 다공성 보 해석을 위한 PINN, DEM, 신경 연산자의 통합 프레임워크가 3D 산업 응용으로 확장된 신경 연산자 비교 분석이다."
+    },
+    {
+      "slug": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+      "relation": "application",
+      "reason": "신경 연산자를 통한 PDE 해 학습이 구조역학의 함수경사재 문제 해결에 구체적으로 적용되고 검증된다."
+    },
+    {
+      "slug": "1270_On_the_definition_and_importance_of_interpretability_in_scie",
+      "relation": "foundation",
+      "reason": "SciML 해석가능성과 정의의 중요성이 DeepNetBeam 프레임워크에서 여러 신경 연산자 방법의 상대적 장단점 평가의 이론적 근거가 된다."
+    }
+  ],
+  "1156_Combining_physics-based_and_data-driven_models_advancing_the": [
+    {
+      "slug": "1254_Multimodal_Neural_Operators_for_Real-Time_Biomechanical_Mode",
+      "relation": "extension",
+      "reason": "물리 기반과 데이터 기반 모델 결합 원리가 생역학 모델링에서 다중 신경 연산자를 통해 실시간 심장 기능 예측으로 확장된다."
+    },
+    {
+      "slug": "1283_Physiologically_Informed_Deep_Learning_A_Multi-Scale_Framewo",
+      "relation": "application",
+      "reason": "심층 신경망의 생리 정보화 프레임워크가 심장 기능 시뮬레이션에서 물리 기반 SciML의 다중 스케일 접근을 구현한다."
+    },
+    {
+      "slug": "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear",
+      "relation": "foundation",
+      "reason": "물리정보신경망과 신경 연산자의 이론적 기초인 범용 미분방정식 개념이 혼합 모델링 전략의 수학적 정당성을 제공한다."
+    }
+  ],
+  "1164_Correction_Neurorobotics_for_automotive_manufacturing_indust": [
+    {
+      "slug": "1133_AI-driven_adaptive_vibration_control_in_smart_plate_systems",
+      "relation": "extension",
+      "reason": "신경로봇공학과 구현된 지능을 활용한 산업용 로봇의 적응형 제어가 스마트 플레이트 진동 제어의 자동차 제조 산업 버전이다."
+    },
+    {
+      "slug": "1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System",
+      "relation": "application",
+      "reason": "신경 연산자 기반 시공간 제어 시스템이 다품종 소량 생산 환경에서 동적 로봇 제어를 위해 신경로봇공학 프레임워크에 통합된다."
+    },
+    {
+      "slug": "1231_Learning_to_Control_PDEs_with_Differentiable_Predictive_Cont",
+      "relation": "alternative",
+      "reason": "신경 연산자를 이용한 제어와 신경로봇공학의 지능형 제어가 산업 제조 자동화를 위한 상이한 인공지능 접근법을 대표한다."
+    }
+  ],
+  "1178_Designing_Preconditioners_for_SGD_Local_Conditioning_Noise_F": [
+    {
+      "slug": "1221_Introduction_to_optimization_methods_for_training_SciML_mode",
+      "relation": "extension",
+      "reason": "전치조건자를 통한 SGD 기하학적 최적화가 SciML 모델의 수렴 가속화와 노이즈 저감을 위한 구체적 알고리즘으로 구현된다."
+    },
+    {
+      "slug": "1258_Muon_with_Spectral_Guidance_Efficient_Optimization_for_Scien",
+      "relation": "application",
+      "reason": "Muon with Spectral Guidance가 전치조건자 이론을 과학 머신러닝 모델 훈련에 적용하여 효율성을 향상시킨 구체적 사례이다."
+    },
+    {
+      "slug": "1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network",
+      "relation": "alternative",
+      "reason": "PINNs 최적화기 개선과 SGD 전치조건자 설계가 과학 머신러닝 훈련 가속화를 위한 상이한 수학적 전략을 제시한다."
+    }
+  ],
+  "1213_Goal_oriented_error_estimation_for_adaptive_sampling_of_PINN": [
+    {
+      "slug": "1125_A_variational_framework_for_residual-based_adaptivity_in_neu",
+      "relation": "foundation",
+      "reason": "목표 지향 오차 추정기의 이중 가중 잔차 프레임워크가 변분 형식의 적응형 샘플링 원칙에 기반한다."
+    },
+    {
+      "slug": "1332_Towards_Universal_Solvers_Using_PGD_Attack_in_Active_Learnin",
+      "relation": "application",
+      "reason": "PGD 공격을 활용한 능동 학습이 PINNs의 적응형 샘플링 전략을 개선하는 구체적 방법론을 제시한다."
+    },
+    {
+      "slug": "1345_Visualizing_the_loss_landscapes_of_physics-informed_neural_n",
+      "relation": "counterpoint",
+      "reason": "손실 경계 시각화가 목표 지향 오차 추정의 최적 샘플링 분포 선택이 실제 PINNs 훈련 동역학에서 어떻게 작동하는지 보여준다."
+    }
+  ],
+  "1221_Introduction_to_optimization_methods_for_training_SciML_mode": [
+    {
+      "slug": "1189_Efficiently_training_SciML_models_with_derivative-informed_t",
+      "relation": "extension",
+      "reason": "SciML 최적화 방법 입문서가 도함수 정보를 활용한 훈련 데이터와 결정론적 곡률 방법의 실제 구현으로 확장된다."
+    },
+    {
+      "slug": "1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network",
+      "relation": "application",
+      "reason": "PINNs 최적화기 개선 연구가 전역 결합과 이방성을 고려한 SciML 최적화 원칙을 구체적으로 구현한다."
+    },
+    {
+      "slug": "1258_Muon_with_Spectral_Guidance_Efficient_Optimization_for_Scien",
+      "relation": "alternative",
+      "reason": "Spectral Guidance를 통한 효율적 최적화가 고전 확률적 1차 방법 대신 SciML 모델 훈련에 적합한 대안적 최적화 전략을 제시한다."
+    }
+  ],
+  "1264_NeuralUQ_A_comprehensive_library_for_uncertainty_quantificat": [
+    {
+      "slug": "1134_Algorithms_and_Scientific_Software_for_Quasi-Monte_Carlo_Fas",
+      "relation": "extension",
+      "reason": "신경미분방정식과 신경 연산자의 불확실성 정량화 라이브러리가 QMC와 가우시안 프로세스 기반 고차원 UQ 방법을 SciML에 통합한다."
+    },
+    {
+      "slug": "1210_Generalization_Bounds_for_Physics-Informed_Neural_Networks_f",
+      "relation": "foundation",
+      "reason": "PINNs의 일반화 경계 이론이 NeuralUQ 라이브러리의 불확실성 정량화 방법들의 통계적 근거를 제공한다."
+    },
+    {
+      "slug": "1341_Using_Uncertainty_Quantification_to_Characterize_and_Improve",
+      "relation": "application",
+      "reason": "불확실성 정량화를 통한 모델 신뢰도 개선과 실패 특성화가 NeuralUQ 라이브러리의 핵심 사용 사례를 보여준다."
+    }
+  ],
+  "1319_Signal_Enhancement_for_Magnetic_Navigation_Challenge_Problem": [
+    {
+      "slug": "1104_A_Comparative_Analysis_of_Machine_Learning_Models_for_Climat",
+      "relation": "application",
+      "reason": "항공 자기계의 신호 처리가 환경 모니터링과 유사하게 머신러닝을 통한 신호 향상에 활용되는 실제 센서 응용 사례이다."
+    },
+    {
+      "slug": "1172_Deep_learning_driven_uncertainty_quantification_analysis_for",
+      "relation": "alternative",
+      "reason": "신호 처리를 위한 머신러닝과 불확실성 정량화가 항공 센서 데이터에서 간섭 제거 정확도를 평가하는 상이한 방법론이다."
+    },
+    {
+      "slug": "1185_Distribution-Free_Uncertainty-Aware_Virtual_Sensing_via_Conf",
+      "relation": "extension",
+      "reason": "분포 자유 불확실성 정량화를 통한 가상 센싱이 항공 자기 신호 향상의 신뢰도 평가로 확장되는 사례를 제시한다."
+    }
+  ],
+  "1189_Efficiently_training_SciML_models_with_derivative-informed_t": [
+    {
+      "slug": "1221_Introduction_to_optimization_methods_for_training_SciML_mode",
+      "relation": "foundation",
+      "reason": "도함수 정보를 활용한 효율적인 SciML 모델 훈련이 SciML 최적화 방법의 이론적 배경과 실제 구현을 통합한다."
+    },
+    {
+      "slug": "1258_Muon_with_Spectral_Guidance_Efficient_Optimization_for_Scien",
+      "relation": "application",
+      "reason": "Spectral Guidance를 이용한 Muon 최적화기가 도함수 정보를 기반으로 SciML 모델 학습을 가속화하는 구체적 구현 사례이다."
+    },
+    {
+      "slug": "1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network",
+      "relation": "extension",
+      "reason": "PINNs 최적화기 개선 연구가 도함수 정보와 물리 제약조건을 동시에 고려한 최적화 방법으로 확장된다."
+    }
+  ],
+  "1126_A_Vorticity-Enhanced_Physics-Informed_Neural_Network_with_Lo": [
+    {
+      "slug": "1271_On_Training_Derivative-Constrained_Neural_Networks",
+      "relation": "extension",
+      "reason": "PINN의 미분 제약 학습을 개선하는 IReLU 활성화 함수가 와류 강화 PINN의 물리 손실 계산에 직접 적용 가능하다."
+    },
+    {
+      "slug": "1258_Muon_with_Spectral_Guidance_Efficient_Optimization_for_Scien",
+      "relation": "alternative",
+      "reason": "PINN 최적화 어려움을 해결하기 위해 SpecMuon의 스펙트럼 인식 최적화를 적용하면 VE-PINN의 수렴성을 향상시킬 수 있다."
+    },
+    {
+      "slug": "1123_A_Unified_Physics-Informed_Neural_Network_for_Modeling_Coupl",
+      "relation": "application",
+      "reason": "결합된 물리 시스템의 PINN 모델링에서 와류 수송 제약을 가중치 손실 프레임워크로 통합할 수 있다."
+    }
+  ],
+  "1130_Adversarial_Vulnerabilities_in_Neural_Operator_Digital_Twins": [
+    {
+      "slug": "1297_RAMS_Residual-based_adversarial-gradient_moving_sample_metho",
+      "relation": "alternative",
+      "reason": "신경 연산자의 적응형 샘플링을 통해 적대적 취약성을 완화하는 RAMS 방법이 디지털 쌍둥이의 견고성을 강화할 수 있다."
+    },
+    {
+      "slug": "1341_Using_Uncertainty_Quantification_to_Characterize_and_Improve",
+      "relation": "extension",
+      "reason": "불확실성 정량화가 신경 연산자 기반 디지털 쌍둥이의 적대적 공격에 대한 신뢰성 평가에 필수적이다."
+    },
+    {
+      "slug": "1332_Towards_Universal_Solvers_Using_PGD_Attack_in_Active_Learnin",
+      "relation": "alternative",
+      "reason": "PGD 스타일의 적대적 능동 학습으로 신경 연산자의 분포 외 견고성을 개선하여 적대적 취약성을 완화할 수 있다."
+    }
+  ],
+  "1142_ArGEnT_Arbitrary_Geometry-encoded_Transformer_for_Operator_L": [
+    {
+      "slug": "1239_Low-rank_adaptive_physics-informed_HyperDeepONets_for_solvin",
+      "relation": "extension",
+      "reason": "복잡한 기하학적 영역에서 HyperDeepONets의 매개변수 복잡성을 저감하기 위해 ArGEnT의 기하학적 인코딩을 저랭크 적응과 결합할 수 있다."
+    },
+    {
+      "slug": "1200_Fast_and_Generalizable_parameter-embedded_Neural_Operators_f",
+      "relation": "application",
+      "reason": "매개변수 임베딩 신경 연산자에서 임의의 기하학을 처리하기 위해 ArGEnT의 기하학적 정보 인코딩 전략을 활용할 수 있다."
+    },
+    {
+      "slug": "1108_A_Geometry-Aware_Operator_Learning_Framework_for_Interface_P",
+      "relation": "alternative",
+      "reason": "기하학-인식 연산자 학습 프레임워크와 ArGEnT의 기하학적 인코딩 접근법은 복잡한 영역 경계 문제 해결에 상호 보완적이다."
+    }
+  ],
+  "1162_Convolutional-neural-operator-based_transfer_learning_for_so": [
+    {
+      "slug": "1332_Towards_Universal_Solvers_Using_PGD_Attack_in_Active_Learnin",
+      "relation": "extension",
+      "reason": "CNO 기반 전이 학습의 소수 샘플 학습 성능을 지식 증류와 적대적 능동 학습으로 더욱 향상시킬 수 있다."
+    },
+    {
+      "slug": "1226_Learning_Data-Efficient_and_Generalizable_Neural_Operators_v",
+      "relation": "alternative",
+      "reason": "CNO의 전이 학습 접근법과 데이터 효율적 신경 연산자 학습은 모두 제한된 샘플에서 PDE 솔버 구성에 초점을 맞춘다."
+    },
+    {
+      "slug": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+      "relation": "application",
+      "reason": "CNN 기반 연산자의 매개변수별 채널 주의 메커니즘이 PDE 솔버의 전이 학습 효율성을 개선할 수 있다."
+    }
+  ],
+  "1172_Deep_learning_driven_uncertainty_quantification_analysis_for": [
+    {
+      "slug": "1175_Deep_set_based_operator_learning_with_uncertainty_quantifica",
+      "relation": "foundation",
+      "reason": "UQ-SONet 프레임워크의 순열 불변 연산자 설계가 불규칙한 센서 위치에서의 불확실성 정량화의 기초이다."
+    },
+    {
+      "slug": "1185_Distribution-Free_Uncertainty-Aware_Virtual_Sensing_via_Conf",
+      "relation": "extension",
+      "reason": "Deep Sets 기반 불확실성 정량화에 split conformal prediction을 추가하여 분포 무관적 불확실성 보증을 달성할 수 있다."
+    },
+    {
+      "slug": "1341_Using_Uncertainty_Quantification_to_Characterize_and_Improve",
+      "relation": "alternative",
+      "reason": "연산자 기반 불확실성 정량화의 영역 외 예측 성능 평가에서 다양성 장려와 물리 제약을 모두 고려할 수 있다."
+    }
+  ],
+  "1175_Deep_set_based_operator_learning_with_uncertainty_quantifica": [
+    {
+      "slug": "1172_Deep_learning_driven_uncertainty_quantification_analysis_for",
+      "relation": "counterpoint",
+      "reason": "순열 불변 UQ-SONet이 Deep Sets 기반 집합 변환기로 불규칙한 센서에 대응하는 반면, 표준 DeepONet의 고정 센서 제약을 극복한다."
+    },
+    {
+      "slug": "1185_Distribution-Free_Uncertainty-Aware_Virtual_Sensing_via_Conf",
+      "relation": "alternative",
+      "reason": "조건부 변분 자동부호화기 기반 불확실성 정량화와 conformal prediction은 신경 연산자의 불확실성을 표현하는 상이한 방식이다."
+    },
+    {
+      "slug": "1254_Multimodal_Neural_Operators_for_Real-Time_Biomechanical_Mode",
+      "relation": "application",
+      "reason": "다중양식 실시간 생체역학 모델링에서 순열 불변 연산자 학습의 불확실성 정량화가 필수적이다."
+    }
+  ],
+  "1185_Distribution-Free_Uncertainty-Aware_Virtual_Sensing_via_Conf": [
+    {
+      "slug": "1175_Deep_set_based_operator_learning_with_uncertainty_quantifica",
+      "relation": "extension",
+      "reason": "conformal prediction 기반 불확실성 정량화가 UQ-SONet의 cVAE 접근법에 분포 무관적 보증을 추가한다."
+    },
+    {
+      "slug": "1341_Using_Uncertainty_Quantification_to_Characterize_and_Improve",
+      "relation": "extension",
+      "reason": "몬테카를로 드롭아웃과 conformal prediction의 조합이 신경 연산자의 영역 외 불확실성 정량화 신뢰성을 개선한다."
+    },
+    {
+      "slug": "1147_Bayesian_Physics_Informed_Neural_Networks_for_Reliable_Trans",
+      "relation": "alternative",
+      "reason": "베이지안 PINN과 CMCO의 불확실성 정량화는 모두 신경 기반 모델의 신뢰성을 보증하지만 방법론이 다르다."
+    }
+  ],
+  "1190_Eigenspectrum_Analysis_of_Neural_Networks_without_Aspect_Rat": [
+    {
+      "slug": "1245_Model_Balancing_Helps_Low-data_Training_and_Fine-tuning",
+      "relation": "extension",
+      "reason": "FARMS 방법으로 개선된 고유스펙트럼 분석이 Heavy-Tailed Self-Regularization 이론을 기반으로 한 TempBalance 스케줄러의 이론적 정확성을 강화한다."
+    },
+    {
+      "slug": "1209_Generalization_Bounds_and_Statistical_Guarantees_for_Multi-T",
+      "relation": "alternative",
+      "reason": "신경망의 일반화 분석에서 종횡비 편향 제거와 covering number 기반 경계는 모두 신경 연산자 아키텍처의 이론적 이해를 제공한다."
+    },
+    {
+      "slug": "1178_Designing_Preconditioners_for_SGD_Local_Conditioning_Noise_F",
+      "relation": "application",
+      "reason": "고유스펙트럼 분석으로 개선된 신경망 특성화가 SGD 전조건화기 설계의 기초가 될 수 있다."
+    }
+  ],
+  "1209_Generalization_Bounds_and_Statistical_Guarantees_for_Multi-T": [
+    {
+      "slug": "1190_Eigenspectrum_Analysis_of_Neural_Networks_without_Aspect_Rat",
+      "relation": "extension",
+      "reason": "다중 신경 연산자의 covering number 기반 일반화 분석이 고유스펙트럼 분석을 통한 신경망 수렴 특성 이해를 보완한다."
+    },
+    {
+      "slug": "1210_Generalization_Bounds_for_Physics-Informed_Neural_Networks_f",
+      "relation": "foundation",
+      "reason": "PINN의 일반화 경계와 다중 신경 연산자의 통계적 보증은 모두 신경 기반 PDE 솔버의 이론적 기초이다."
+    },
+    {
+      "slug": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+      "relation": "alternative",
+      "reason": "매개변수별 채널 주의 신경 연산자의 표현 능력과 다중 신경 연산자의 일반화 트레이드오프는 아키텍처 설계의 상이한 관점이다."
+    }
+  ],
+  "1215_How_to_Avoid_Trivial_Solutions_in_Physics-Informed_Neural_Ne": [
+    {
+      "slug": "1271_On_Training_Derivative-Constrained_Neural_Networks",
+      "relation": "extension",
+      "reason": "Trivial 해 회피 방법과 미분 제약 신경망 학습은 모두 데이터 부족 환경에서 PINN의 수렴 문제를 다룬다."
+    },
+    {
+      "slug": "1297_RAMS_Residual-based_adversarial-gradient_moving_sample_metho",
+      "relation": "alternative",
+      "reason": "물리 손실 기울기 페널티와 적응형 샘플링은 모두 PINN 훈련의 효율성과 안정성을 개선하는 전략이다."
+    },
+    {
+      "slug": "1213_Goal_oriented_error_estimation_for_adaptive_sampling_of_PINN",
+      "relation": "application",
+      "reason": "PINN의 적응형 콜로케이션 포인트 샘플링이 목표 지향적 오류 추정 프레임워크에 통합될 수 있다."
+    }
+  ],
+  "1239_Low-rank_adaptive_physics-informed_HyperDeepONets_for_solvin": [
+    {
+      "slug": "1142_ArGEnT_Arbitrary_Geometry-encoded_Transformer_for_Operator_L",
+      "relation": "extension",
+      "reason": "저랭크 적응 HyperDeepONets이 복잡한 기하학적 영역을 처리하기 위해 ArGEnT의 기하학적 인코딩과 결합될 수 있다."
+    },
+    {
+      "slug": "1240_LUMOS_Democratizing_SciML_Workflows_with_L0-Regularized_Lear",
+      "relation": "alternative",
+      "reason": "LoRA를 통한 매개변수 복잡성 저감과 L0-정규화 기반 자동 모델 설계는 모두 SciML 모델의 효율성을 개선한다."
+    },
+    {
+      "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+      "relation": "application",
+      "reason": "저랭크 적응 기법이 시간 통합 DeepONet의 매개변수 효율성을 향상시킬 수 있다."
+    }
+  ],
+  "1240_LUMOS_Democratizing_SciML_Workflows_with_L0-Regularized_Lear": [
+    {
+      "slug": "1245_Model_Balancing_Helps_Low-data_Training_and_Fine-tuning",
+      "relation": "extension",
+      "reason": "L0-정규화 기반 자동 특성 선택이 모델 레이어 간 훈련 품질 불균형 측정 및 개선과 함께 전체 모델 설계를 최적화한다."
+    },
+    {
+      "slug": "1239_Low-rank_adaptive_physics-informed_HyperDeepONets_for_solvin",
+      "relation": "alternative",
+      "reason": "L0-정규화 매개변수 가지치기와 저랭크 적응은 모두 SciML 모델의 매개변수 효율성을 달성하는 상이한 방식이다."
+    },
+    {
+      "slug": "1221_Introduction_to_optimization_methods_for_training_SciML_mode",
+      "relation": "application",
+      "reason": "L0-정규화 기반 최적화 방법이 SciML 모델 훈련 최적화 방법론의 실제 구현으로 활용될 수 있다."
+    }
+  ],
+  "1245_Model_Balancing_Helps_Low-data_Training_and_Fine-tuning": [
+    {
+      "slug": "1240_LUMOS_Democratizing_SciML_Workflows_with_L0-Regularized_Lear",
+      "relation": "extension",
+      "reason": "모델 균형 조정을 통한 훈련 품질 개선이 L0-정규화 자동 설계 프레임워크의 초기 모델 구성 단계에 적용될 수 있다."
+    },
+    {
+      "slug": "1190_Eigenspectrum_Analysis_of_Neural_Networks_without_Aspect_Rat",
+      "relation": "foundation",
+      "reason": "Heavy-Tailed Self-Regularization 이론이 TempBalance의 모델 불균형 측정 및 보정의 이론적 기초이다."
+    },
+    {
+      "slug": "1258_Muon_with_Spectral_Guidance_Efficient_Optimization_for_Scien",
+      "relation": "alternative",
+      "reason": "계층별 학습률 스케줄링과 스펙트럼 인식 최적화는 모두 PINN과 신경 연산자의 최적화 어려움을 해결한다."
+    }
+  ],
+  "1258_Muon_with_Spectral_Guidance_Efficient_Optimization_for_Scien": [
+    {
+      "slug": "1245_Model_Balancing_Helps_Low-data_Training_and_Fine-tuning",
+      "relation": "extension",
+      "reason": "SpecMuon의 스펙트럼 인식 최적화가 Heavy-Tailed Self-Regularization 이론 기반의 모델 균형 조정을 신경망 모드별로 정제할 수 있다."
+    },
+    {
+      "slug": "1215_How_to_Avoid_Trivial_Solutions_in_Physics-Informed_Neural_Ne",
+      "relation": "alternative",
+      "reason": "Muon 옵티마이저의 직교화 업데이트와 물리 손실 기울기 페널티는 모두 PINN 훈련의 수렴성을 개선한다."
+    },
+    {
+      "slug": "1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network",
+      "relation": "application",
+      "reason": "SpecMuon의 효율적인 최적화 전략이 PINN 최적화기 선택 및 튜닝 문제 해결에 직접 적용 가능하다."
+    }
+  ],
+  "1269_On_Neural_Scaling_Laws_for_Weather_Emulation_through_Continu": [
+    {
+      "slug": "1104_A_Comparative_Analysis_of_Machine_Learning_Models_for_Climat",
+      "relation": "application",
+      "reason": "신경망 스케일링 법칙 연구 방법론이 기후 예측 머신러닝 모델의 계산 최적성 분석에 적용될 수 있다."
+    },
+    {
+      "slug": "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear",
+      "relation": "alternative",
+      "reason": "날씨 예측 신경망의 지속적 학습과 보편적 미분방정식은 모두 동적 과정 모델링에서 신경 기반 접근법이다."
+    },
+    {
+      "slug": "1323_Speeding_up_and_reducing_memory_usage_for_scientific_machine",
+      "relation": "application",
+      "reason": "스케일링 법칙 기반 계산 최적화가 SciML 모델의 메모리 사용량 감소 및 속도 향상에 활용될 수 있다."
+    }
+  ],
+  "1271_On_Training_Derivative-Constrained_Neural_Networks": [
+    {
+      "slug": "1215_How_to_Avoid_Trivial_Solutions_in_Physics-Informed_Neural_Ne",
+      "relation": "extension",
+      "reason": "미분 제약 신경망 훈련의 개선 방법이 데이터 부족 환경에서 trivial 해 회피에 기여할 수 있다."
+    },
+    {
+      "slug": "1126_A_Vorticity-Enhanced_Physics-Informed_Neural_Network_with_Lo",
+      "relation": "foundation",
+      "reason": "IReLU 활성화 함수와 정규화 제거는 PINN의 미분 계산 정확성을 개선하여 와류 강화 모델의 물리 손실 계산 기초가 된다."
+    },
+    {
+      "slug": "1318_Semi-Explicit_Neural_DAEs_Learning_Long-Horizon_Dynamical_Sy",
+      "relation": "application",
+      "reason": "미분 제약 신경망 학습 기법이 제약 다양체 투영 신경 미분방정식의 훈련에 활용될 수 있다."
+    }
+  ],
+  "1281_Physics-Informed_Operator_Learning_for_Hemodynamic_Modeling": [
+    {
+      "slug": "1332_Towards_Universal_Solvers_Using_PGD_Attack_in_Active_Learnin",
+      "relation": "extension",
+      "reason": "물리 정보 신경 연산자 학습에 지식 증류를 적용하여 영역 외 일반화 능력을 향상시킬 수 있다."
+    },
+    {
+      "slug": "1281_Physics-Informed_Operator_Learning_for_Hemodynamic_Modeling",
+      "relation": "alternative",
+      "reason": "복잡한 PINN과 신경 연산자 간 지식 증류는 훈련 효율성을 개선하는 방식이다."
+    },
+    {
+      "slug": "1123_A_Unified_Physics-Informed_Neural_Network_for_Modeling_Coupl",
+      "relation": "application",
+      "reason": "물리 정보 지식 증류가 결합된 물리 시스템의 신경 연산자 학습에 적용될 수 있다."
+    }
+  ],
+  "1297_RAMS_Residual-based_adversarial-gradient_moving_sample_metho": [
+    {
+      "slug": "1130_Adversarial_Vulnerabilities_in_Neural_Operator_Digital_Twins",
+      "relation": "extension",
+      "reason": "적응형 샘플링을 통한 잔차 최대화가 신경 연산자 디지털 쌍둥이의 적대적 취약성을 완화할 수 있다."
+    },
+    {
+      "slug": "1215_How_to_Avoid_Trivial_Solutions_in_Physics-Informed_Neural_Ne",
+      "relation": "alternative",
+      "reason": "적대 기울기 기반 샘플 이동과 물리 손실 기울기 페널티는 모두 PINN 훈련 효율성을 향상시킨다."
+    },
+    {
+      "slug": "1332_Towards_Universal_Solvers_Using_PGD_Attack_in_Active_Learnin",
+      "relation": "extension",
+      "reason": "RAMS의 적응형 샘플링이 PGD 스타일의 적대적 능동 학습과 결합되어 신경 연산자의 견고성을 더욱 향상시킬 수 있다."
+    }
+  ],
+  "1318_Semi-Explicit_Neural_DAEs_Learning_Long-Horizon_Dynamical_Sy": [
+    {
+      "slug": "1271_On_Training_Derivative-Constrained_Neural_Networks",
+      "relation": "extension",
+      "reason": "제약 다양체 투영 신경 ODE의 미분 계산이 IReLU 활성화 함수를 통해 정확도를 개선할 수 있다."
+    },
+    {
+      "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+      "relation": "alternative",
+      "reason": "반명시적 신경 DAE와 신경 ODE 접근법은 모두 장기 동적 시스템 학습을 다루지만 제약 처리 방식이 다르다."
+    },
+    {
+      "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+      "relation": "application",
+      "reason": "부분 관측 비선형 동역학 시스템 모델링에 제약 신경 미분방정식을 적용할 수 있다."
+    }
+  ],
+  "1320_Simple_yet_Effective_Low-Rank_Spatial_Attention_for_Neural_O": [
+    {
+      "slug": "1321_SIMR-NO_A_Spectrally-Informed_Multi-Resolution_Neural_Operat",
+      "relation": "extension",
+      "reason": "저랭크 공간 주의의 다중해상도 버전이 SIMR-NO의 분광 정보 활용과 함께 신경 연산자 효율성을 극대화할 수 있다."
+    },
+    {
+      "slug": "1237_Linear-Nonlinear_Fusion_Neural_Operator_for_Partial_Differen",
+      "relation": "alternative",
+      "reason": "저랭크 공간 주의와 선형-비선형 융합 신경 연산자는 모두 PDE 솔버의 계산 효율성과 정확도를 개선한다."
+    },
+    {
+      "slug": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+      "relation": "application",
+      "reason": "저랭크 근사를 기반으로 한 주의 메커니즘이 매개변수별 채널 주의 신경 연산자의 계산 비용을 감소시킬 수 있다."
+    }
+  ],
+  "1321_SIMR-NO_A_Spectrally-Informed_Multi-Resolution_Neural_Operat": [
+    {
+      "slug": "1320_Simple_yet_Effective_Low-Rank_Spatial_Attention_for_Neural_O",
+      "relation": "extension",
+      "reason": "다중해상도 신경 연산자에 저랭크 공간 주의를 통합하여 고해상도 복원의 계산 효율성을 개선할 수 있다."
+    },
+    {
+      "slug": "1202_FEDONet__Fourier-Embedded_DeepONet_for_Spectrally_Accurate_O",
+      "relation": "alternative",
+      "reason": "분광 정보 기반 다중해상도 신경 연산자와 Fourier 임베딩 DeepONet은 모두 스펙트럼 정확도를 활용한다."
+    },
+    {
+      "slug": "1226_Learning_Data-Efficient_and_Generalizable_Neural_Operators_v",
+      "relation": "application",
+      "reason": "SIMR-NO의 계층적 다중해상도 학습이 데이터 효율적 신경 연산자의 설계에 활용될 수 있다."
+    }
+  ],
+  "1325_Subject-Specific_Low-Field_MRI_Synthesis_via_a_Neural_Operat": [
+    {
+      "slug": "1142_ArGEnT_Arbitrary_Geometry-encoded_Transformer_for_Operator_L",
+      "relation": "application",
+      "reason": "기하학-인코딩 신경 연산자가 복잡한 MRI 센서 기하학을 처리하는 주제 특이적 신경 연산자 설계에 활용될 수 있다."
+    },
+    {
+      "slug": "1200_Fast_and_Generalizable_parameter-embedded_Neural_Operators_f",
+      "relation": "alternative",
+      "reason": "좌표-이미지 분리 신경 연산자와 매개변수 임베딩 신경 연산자는 모두 도메인 특이적 특성을 모델에 통합한다."
+    },
+    {
+      "slug": "1241_Machine_Learning_and_Deep_Learning_Approaches_in_Thermal_Rem",
+      "relation": "application",
+      "reason": "신경 연산자 기반 의료 이미징이 열전달 및 의료 응용의 신경 연산자 활용 사례로 확장될 수 있다."
+    }
+  ],
+  "1332_Towards_Universal_Solvers_Using_PGD_Attack_in_Active_Learnin": [
+    {
+      "slug": "1130_Adversarial_Vulnerabilities_in_Neural_Operator_Digital_Twins",
+      "relation": "extension",
+      "reason": "적대적 능동 학습이 신경 연산자 디지털 쌍둥이의 분포 외 적대적 취약성을 강화할 수 있다."
+    },
+    {
+      "slug": "1297_RAMS_Residual-based_adversarial-gradient_moving_sample_metho",
+      "relation": "extension",
+      "reason": "PGD 스타일의 적대적 샘플링과 RAMS의 잔차 기반 적응형 샘플링을 결합하여 신경 연산자 훈련을 강화할 수 있다."
+    },
+    {
+      "slug": "1341_Using_Uncertainty_Quantification_to_Characterize_and_Improve",
+      "relation": "extension",
+      "reason": "지식 증류 기반 다양성과 물리 제약 기반 확률 보존을 통합한 불확실성 정량화로 보편 솔버의 신뢰성을 향상시킬 수 있다."
+    }
+  ],
+  "1335_Two_Teachers_Better_Than_One_Hardware-Physics_Co-Guided_Dist": [
+    {
+      "slug": "1241_Machine_Learning_and_Deep_Learning_Approaches_in_Thermal_Rem",
+      "relation": "application",
+      "reason": "하드웨어-물리 공동 가이드 분산 학습이 열전달 및 의료 응용의 대규모 과학 머신러닝 배포에 적용될 수 있다."
+    },
+    {
+      "slug": "1323_Speeding_up_and_reducing_memory_usage_for_scientific_machine",
+      "relation": "extension",
+      "reason": "EPIC 프레임워크의 엣지-중앙 아키텍처가 메모리 및 속도 최적화된 SciML 모델 배포에 활용될 수 있다."
+    },
+    {
+      "slug": "1309_SciML_Agents_Write_the_Solver_Not_the_Solution",
+      "relation": "alternative",
+      "reason": "분산 SciML과 에이전트 기반 솔버 작성은 모두 복잡한 과학 문제의 자동화된 해결을 목표로 한다."
+    }
+  ],
+  "1341_Using_Uncertainty_Quantification_to_Characterize_and_Improve": [
+    {
+      "slug": "1175_Deep_set_based_operator_learning_with_uncertainty_quantifica",
+      "relation": "extension",
+      "reason": "순열 불변 UQ-SONet의 불확실성 정량화가 영역 외 예측 신뢰성 평가에 필수적이다."
+    },
+    {
+      "slug": "1185_Distribution-Free_Uncertainty-Aware_Virtual_Sensing_via_Conf",
+      "relation": "extension",
+      "reason": "conformal prediction 기반 분포 무관적 불확실성이 신경 연산자의 영역 외 성능 보증을 강화한다."
+    },
+    {
+      "slug": "1220_Improving_the_performance_of_Stein_variational_inference_thr",
+      "relation": "application",
+      "reason": "불확실성 정량화 기반 신경 연산자 평가가 Stein 변분 추론 성능 개선에 활용될 수 있다."
+    }
+  ],
+  "1136_AMORE_Adaptive_Multi-Output_Operator_Network_for_Stiff_Chemi": [
+    {
+      "slug": "1289_PO-CKANPhysics_Informed_Deep_Operator_Kolmogorov_Arnold_Netw",
+      "relation": "alternative",
+      "reason": "DeepONet 기반 신경 연산자 학습에서 적응형 손실 함수 vs. 물리-정보 기반 접근의 차이를 비교할 수 있음"
+    },
+    {
+      "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+      "relation": "extension",
+      "reason": "뻣뻣한 문제 해결을 위한 다중 출력 예측이 시간-적분 기반 신경 연산자와 결합될 수 있음"
+    },
+    {
+      "slug": "1193_Enhancing_material_behavior_discovery_using_embedding-orient",
+      "relation": "application",
+      "reason": "재료 거동 발견에서의 차원 축소 기법이 화학 동역학 뻣뻣함 문제에도 적용 가능함"
+    }
+  ],
+  "1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv": [
+    {
+      "slug": "1214_GREENKAN_Structured_Spatiotemporal_Green-Function_Neural_Ope",
+      "relation": "alternative",
+      "reason": "시공간 신경 연산자에서 주의 메커니즘 vs. Green 함수 기반 구조화된 커널의 해석 가능성 비교"
+    },
+    {
+      "slug": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+      "relation": "extension",
+      "reason": "매개변수 적응 신경망 PDE 솔버에 시공간 주의 메커니즘을 결합하여 성능 향상 가능"
+    },
+    {
+      "slug": "1278_Physics-Guided_Transformer_PGT_Physics-Aware_Attention_Mecha",
+      "relation": "counterpoint",
+      "reason": "Physics-Guided Transformer가 제안한 PDE 기반 주의 메커니즘과 GREENKAN의 구조화된 커널 접근의 상보 관계"
+    }
+  ],
+  "1152_BubbleOKAN_A_Physics-Informed_Interpretable_Neural_Operator": [
+    {
+      "slug": "1289_PO-CKANPhysics_Informed_Deep_Operator_Kolmogorov_Arnold_Netw",
+      "relation": "extension",
+      "reason": "KAN 기반 물리-정보 신경 연산자에서 고주파 특성 처리를 위한 스플라인-RBF 결합이 PO-CKAN에도 적용 가능"
+    },
+    {
+      "slug": "1153_BumpNet_A_Sparse_MLP_Framework_for_Learning_PDE_Solutions",
+      "relation": "alternative",
+      "reason": "고주파 동역학 학습에서 KAN 기반 접근 vs. 희소 MLP 기반 접근의 효율성 비교"
+    },
+    {
+      "slug": "1300_ReBaNO_Reduced_Basis_Neural_Operator_Mitigating_Generalizati",
+      "relation": "application",
+      "reason": "축소 기저 방법의 수학적 엄밀성이 물리-정보 KAN 기반 연산자의 일반화 개선에 활용 가능"
+    }
+  ],
+  "1153_BumpNet_A_Sparse_MLP_Framework_for_Learning_PDE_Solutions": [
+    {
+      "slug": "1152_BubbleOKAN_A_Physics-Informed_Interpretable_Neural_Operator",
+      "relation": "alternative",
+      "reason": "PDE 수치해 학습에서 희소 MLP와 스플라인 기저 vs. KAN 기반 고주파 근사의 효율성 비교"
+    },
+    {
+      "slug": "1237_Linear-Nonlinear_Fusion_Neural_Operator_for_Partial_Differen",
+      "relation": "extension",
+      "reason": "희소 기저 함수 확장이 선형-비선형 분리 신경 연산자의 네트워크 효율성 향상에 활용 가능"
+    },
+    {
+      "slug": "1226_Learning_Data-Efficient_and_Generalizable_Neural_Operators_v",
+      "relation": "application",
+      "reason": "희소 MLP 프레임워크가 데이터 효율적 신경 연산자 학습에 직접 적용 가능"
+    }
+  ],
+  "1169_Data-Free_PINNs_for_Compressible_Flows_Mitigating_Spectral_B": [
+    {
+      "slug": "1177_Deflation-PINNs_Learning_Multiple_Solutions_for_PDEs_and_Lan",
+      "relation": "extension",
+      "reason": "스펙트럼 편향 완화 기법이 비선형 PDE의 다중 해 학습에 적용되어 안정성 향상 가능"
+    },
+    {
+      "slug": "1182_Diffusion_models_with_physics-guided_inference_for_solving_p",
+      "relation": "alternative",
+      "reason": "PINN의 스펙트럼 편향 문제를 경사도 스케일링으로 해결 vs. 확산 모델 기반 접근의 차이"
+    },
+    {
+      "slug": "1230_Learning_Rarefied_Gas_Dynamics_with_Physics-Enforced_Neural",
+      "relation": "application",
+      "reason": "초음속 유동 PINN의 스펙트럼 편향 완화 기법이 희박 가스 역학 학습에도 적용 가능"
+    }
+  ],
+  "1177_Deflation-PINNs_Learning_Multiple_Solutions_for_PDEs_and_Lan": [
+    {
+      "slug": "1169_Data-Free_PINNs_for_Compressible_Flows_Mitigating_Spectral_B",
+      "relation": "extension",
+      "reason": "deflation loss를 통한 다중 해 찾기가 경사도 경직 완화와 결합되어 복잡한 비선형 문제 해결 강화"
+    },
+    {
+      "slug": "1236_Lie_Generator_Networks_for_Nonlinear_Partial_Differential_Eq",
+      "relation": "extension",
+      "reason": "Lie 생성원 네트워크의 선형 잠재공간과 deflation loss의 다중 해 학습이 상호 보완적"
+    },
+    {
+      "slug": "1288_PIP2_Net_Physics-informed_Partition_Penalty_Deep_Operator_Ne",
+      "relation": "application",
+      "reason": "Partition penalty 기반 안정화가 deflation loss의 수렴성을 개선할 수 있음"
+    }
+  ],
+  "1187_DPNO_A_Dual_Path_Architecture_For_Neural_Operator": [
+    {
+      "slug": "1237_Linear-Nonlinear_Fusion_Neural_Operator_for_Partial_Differen",
+      "relation": "alternative",
+      "reason": "ResNet/DenseNet 영감의 이중 경로 아키텍처 vs. 선형-비선형 명시 분리 설계의 성능 비교"
+    },
+    {
+      "slug": "1289_PO-CKANPhysics_Informed_Deep_Operator_Kolmogorov_Arnold_Netw",
+      "relation": "extension",
+      "reason": "이중 경로 아키텍처가 물리-정보 KAN 네트워크에 통합되어 학습 안정성 향상 가능"
+    },
+    {
+      "slug": "1216_Hybrid_DeepONet_Architectures_for_Porous_Media_Flow_Simulati",
+      "relation": "application",
+      "reason": "Hybrid DeepONet 아키텍처에 이중 경로 설계 원리 적용으로 다공성 매질 유동 모델 개선"
+    }
+  ],
+  "1188_Effective_Latent_Differential_Equation_Models_via_Attention": [
+    {
+      "slug": "1208_From_LIF_to_QIF_Toward_Differentiable_Spiking_Neurons_for_Sc",
+      "relation": "extension",
+      "reason": "잠재 미분방정식 모델의 주의 메커니즘이 스파이킹 뉴런 기반 신경 연산자에 적용 가능"
+    },
+    {
+      "slug": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+      "relation": "alternative",
+      "reason": "다중 슈팅 기반 훈련 vs. 채널 주의 기반 매개변수 적응의 신경 PDE 솔버 성능 비교"
+    },
+    {
+      "slug": "1318_Semi-Explicit_Neural_DAEs_Learning_Long-Horizon_Dynamical_Sy",
+      "relation": "application",
+      "reason": "주의 메커니즘과 다중 슈팅 전략이 Semi-Explicit Neural DAE의 장시간 동역학 학습 개선에 활용"
+    }
+  ],
+  "1193_Enhancing_material_behavior_discovery_using_embedding-orient": [
+    {
+      "slug": "1289_PO-CKANPhysics_Informed_Deep_Operator_Kolmogorov_Arnold_Netw",
+      "relation": "extension",
+      "reason": "물리 기반 신경망의 차원 축소와 전이학습이 물리-정보 KAN 기반 연산자의 확장성 문제 해결"
+    },
+    {
+      "slug": "1245_Model_Balancing_Helps_Low-data_Training_and_Fine-tuning",
+      "relation": "application",
+      "reason": "임베딩 기반 차원 축소 기법이 저데이터 훈련 및 미세조정의 모델 균형 개선에 활용 가능"
+    },
+    {
+      "slug": "1276_Performance_of_Neural_and_Polynomial_Operator_Surrogates",
+      "relation": "counterpoint",
+      "reason": "신경 연산자 대 다항식 연산자의 성능 비교에서 차원 축소 기법의 영향 분석 필요"
+    }
+  ],
+  "1200_Fast_and_Generalizable_parameter-embedded_Neural_Operators_f": [
+    {
+      "slug": "1136_AMORE_Adaptive_Multi-Output_Operator_Network_for_Stiff_Chemi",
+      "relation": "extension",
+      "reason": "매개변수 임베딩 신경 연산자가 적응형 손실 함수와 결합되어 다중 배터리 구성에 대한 일반화 향상"
+    },
+    {
+      "slug": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+      "relation": "alternative",
+      "reason": "매개변수 임베딩 푸리에 신경 연산자 vs. 채널 주의 기반 매개변수 적응의 조건부 학습 비교"
+    },
+    {
+      "slug": "1216_Hybrid_DeepONet_Architectures_for_Porous_Media_Flow_Simulati",
+      "relation": "application",
+      "reason": "매개변수 임베딩 기법이 다공성 매질 유동 시뮬레이션의 다양한 물리 조건 처리에 활용 가능"
+    }
+  ],
+  "1201_Federated_scientific_machine_learning_for_approximating_func": [
+    {
+      "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+      "relation": "extension",
+      "reason": "연합학습 기반 DeepONet이 시간-적분 신경 연산자와 결합되어 분산 PDE 문제 해결 강화"
+    },
+    {
+      "slug": "1341_Using_Uncertainty_Quantification_to_Characterize_and_Improve",
+      "relation": "application",
+      "reason": "연합학습의 불확실성 정량화 기법이 분산 SciML 모델의 신뢰성 평가에 활용 가능"
+    },
+    {
+      "slug": "1211_Geometry_Matters_Benchmarking_Scientific_ML_Approaches_for_F",
+      "relation": "application",
+      "reason": "FedDeepONet의 다이질적 데이터 처리가 기하학 인식 신경 연산자의 강건성 개선에 적용 가능"
+    }
+  ],
+  "1205_Fourier_Neural_Operators_for_Non-Markovian_ProcessesApproxim": [
+    {
+      "slug": "1324_Spiking_Neural_Operators_for_Scientific_Machine_Learning",
+      "relation": "extension",
+      "reason": "비-Markovian 프로세스용 Fourier 신경 연산자가 스파이킹 신경 연산자의 에너지 효율성과 결합 가능"
+    },
+    {
+      "slug": "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear",
+      "relation": "application",
+      "reason": "경로 의존적 SDE 학습 방법이 보편적 미분방정식의 확률적 동역학 모델링에 적용 가능"
+    },
+    {
+      "slug": "1286_PINNs_for_Stochastic_Dynamics_Modeling_Brownian_Motion_via_V",
+      "relation": "application",
+      "reason": "분수 Brown 운동 근사가 Brown 운동 모델링 PINN의 정확도 향상에 활용 가능"
+    }
+  ],
+  "1208_From_LIF_to_QIF_Toward_Differentiable_Spiking_Neurons_for_Sc": [
+    {
+      "slug": "1324_Spiking_Neural_Operators_for_Scientific_Machine_Learning",
+      "relation": "extension",
+      "reason": "미분 가능한 QIF 뉴런이 스파이킹 신경 연산자의 표현력 확대로 더 복잡한 SciML 문제 해결 가능"
+    },
+    {
+      "slug": "1188_Effective_Latent_Differential_Equation_Models_via_Attention",
+      "relation": "alternative",
+      "reason": "스파이킹 뉴런 기반 접근 vs. 주의 메커니즘 기반 잠재 동역학 모델의 에너지-정확도 트레이드오프"
+    },
+    {
+      "slug": "1261_Neural_Network_Solutions_for_First-Order_Differential_Equati",
+      "relation": "application",
+      "reason": "QIF 뉴런의 생물학적 해석 가능성이 신경 네트워크 기반 1계 미분방정식 해의 생리적 의미 부여에 활용"
+    }
+  ],
+  "1214_GREENKAN_Structured_Spatiotemporal_Green-Function_Neural_Ope": [
+    {
+      "slug": "1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv",
+      "relation": "alternative",
+      "reason": "Green 함수 기반 구조화 커널 vs. 주의 메커니즘의 시공간 신경 연산자 설계 철학 비교"
+    },
+    {
+      "slug": "1289_PO-CKANPhysics_Informed_Deep_Operator_Kolmogorov_Arnold_Netw",
+      "relation": "extension",
+      "reason": "GREENKAN의 KAN 기반 초네트워크가 물리-정보 KAN 연산자의 해석 가능성 강화에 적용 가능"
+    },
+    {
+      "slug": "1204_Finite_Element_Eigenfunction_Network_FEENet_A_Hybrid_Framewo",
+      "relation": "application",
+      "reason": "Green 함수 기반 구조화 설계가 고유함수 네트워크 기반 연산자의 정확도 향상에 활용 가능"
+    }
+  ],
+  "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At": [
+    {
+      "slug": "1200_Fast_and_Generalizable_parameter-embedded_Neural_Operators_f",
+      "relation": "extension",
+      "reason": "채널 주의 기반 매개변수 적응이 매개변수 임베딩 신경 연산자의 수렴 안정성 개선"
+    },
+    {
+      "slug": "1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv",
+      "relation": "alternative",
+      "reason": "채널 주의 기반 PDE 매개변수 적응 vs. 구조화된 시공간 커널의 매개변수 민감성 처리 비교"
+    },
+    {
+      "slug": "1240_LUMOS_Democratizing_SciML_Workflows_with_L0-Regularized_Lear",
+      "relation": "application",
+      "reason": "채널 주의 메커니즘이 L0 정규화 기반 저데이터 신경 연산자 학습의 선택적 특성 학습에 활용"
+    }
+  ],
+  "1236_Lie_Generator_Networks_for_Nonlinear_Partial_Differential_Eq": [
+    {
+      "slug": "1177_Deflation-PINNs_Learning_Multiple_Solutions_for_PDEs_and_Lan",
+      "relation": "extension",
+      "reason": "Lie 생성원의 선형 잠재공간이 deflation loss의 다중 해 식별을 더 안정적으로 수행 가능"
+    },
+    {
+      "slug": "1237_Linear-Nonlinear_Fusion_Neural_Operator_for_Partial_Differen",
+      "relation": "extension",
+      "reason": "Koopman 형식의 선형화가 비선형-선형 분리 신경 연산자의 구조화된 학습 강화"
+    },
+    {
+      "slug": "1231_Learning_to_Control_PDEs_with_Differentiable_Predictive_Cont",
+      "relation": "application",
+      "reason": "Lie 생성원 기반 선형 동역학이 PDE 제약 최적 제어에서 예측 가능한 제어 전략 개발에 활용"
+    }
+  ],
+  "1237_Linear-Nonlinear_Fusion_Neural_Operator_for_Partial_Differen": [
+    {
+      "slug": "1187_DPNO_A_Dual_Path_Architecture_For_Neural_Operator",
+      "relation": "alternative",
+      "reason": "선형-비선형 명시 분리 vs. 이중 경로 아키텍처의 신경 연산자 설계 철학 비교"
+    },
+    {
+      "slug": "1152_BubbleOKAN_A_Physics-Informed_Interpretable_Neural_Operator",
+      "relation": "extension",
+      "reason": "KAN 기반 고주파 근사가 선형-비선형 분리 신경 연산자의 비선형 성분 표현에 활용 가능"
+    },
+    {
+      "slug": "1228_Learning_Physical_Models_that_Can_Respect_Conservation_Laws",
+      "relation": "application",
+      "reason": "선형-비선형 분리 구조가 보존법칙 준수 신경 연산자의 물리 제약 임베딩에 활용 가능"
+    }
+  ],
+  "1278_Physics-Guided_Transformer_PGT_Physics-Aware_Attention_Mecha": [
+    {
+      "slug": "1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv",
+      "relation": "extension",
+      "reason": "Physics-Guided Transformer의 PDE 기반 주의가 시공간 신경 연산자의 물리 정합성 강화"
+    },
+    {
+      "slug": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+      "relation": "extension",
+      "reason": "PDE 기반 주의 메커니즘이 채널 주의 기반 매개변수 적응과 결합되어 더 강력한 물리 인식 학습 달성"
+    },
+    {
+      "slug": "1279_Physics-informed_deep_operator_network_for_traffic_state_est",
+      "relation": "extension",
+      "reason": "물리-유도 Transformer가 교통 상태 추정 문제의 보존법칙 준수를 더 직접적으로 강제 가능"
+    }
+  ],
+  "1279_Physics-informed_deep_operator_network_for_traffic_state_est": [
+    {
+      "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+      "relation": "extension",
+      "reason": "교통 상태 추정의 함수 공간 매핑이 시간-적분 신경 연산자로 장시간 정확도 향상 가능"
+    },
+    {
+      "slug": "1278_Physics-Guided_Transformer_PGT_Physics-Aware_Attention_Mecha",
+      "relation": "extension",
+      "reason": "Physics-Guided Transformer의 주의 메커니즘이 교통 흐름 보존 제약의 더 정교한 임베딩 가능"
+    },
+    {
+      "slug": "1339_Using_Deep_Operators_to_Create_Spatio-temporal_Surrogates_fo",
+      "relation": "application",
+      "reason": "연산자 학습 기반 교통 상태 추정이 시공간 서로게이트 모델의 실시간 적용 사례 제공"
+    }
+  ],
+  "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S": [
+    {
+      "slug": "1136_AMORE_Adaptive_Multi-Output_Operator_Network_for_Stiff_Chemi",
+      "relation": "extension",
+      "reason": "시간-적분 기반 신경 연산자가 뻣뻣한 화학 동역학의 장시간 정확도 유지에 직접 적용 가능"
+    },
+    {
+      "slug": "1169_Data-Free_PINNs_for_Compressible_Flows_Mitigating_Spectral_B",
+      "relation": "extension",
+      "reason": "시간 미분 연산자 학습이 초음속 유동의 시간 진화 정확성 향상에 활용 가능"
+    },
+    {
+      "slug": "1231_Learning_to_Control_PDEs_with_Differentiable_Predictive_Cont",
+      "relation": "application",
+      "reason": "시간-적분 신경 연산자가 PDE 제약 최적 제어의 장시간 예측 제어에 활용 가능"
+    }
+  ],
+  "1288_PIP2_Net_Physics-informed_Partition_Penalty_Deep_Operator_Ne": [
+    {
+      "slug": "1136_AMORE_Adaptive_Multi-Output_Operator_Network_for_Stiff_Chemi",
+      "relation": "extension",
+      "reason": "Partition-of-unity 정규화가 다중 출력 신경 연산자의 trunk network 안정화에 적용 가능"
+    },
+    {
+      "slug": "1289_PO-CKANPhysics_Informed_Deep_Operator_Kolmogorov_Arnold_Netw",
+      "relation": "extension",
+      "reason": "PoU 기반 정규화가 물리-정보 KAN 연산자의 안정성과 정확도 동시 개선에 활용 가능"
+    },
+    {
+      "slug": "1300_ReBaNO_Reduced_Basis_Neural_Operator_Mitigating_Generalizati",
+      "relation": "extension",
+      "reason": "Partition penalty 기법이 축소 기저 신경 연산자의 일반화 갭 완화에 통합 가능"
+    }
+  ],
+  "1289_PO-CKANPhysics_Informed_Deep_Operator_Kolmogorov_Arnold_Netw": [
+    {
+      "slug": "1152_BubbleOKAN_A_Physics-Informed_Interpretable_Neural_Operator",
+      "relation": "extension",
+      "reason": "PO-CKAN의 청크 단위 유리 활성화 KAN이 고주파 물리-정보 신경 연산자의 표현력 강화"
+    },
+    {
+      "slug": "1288_PIP2_Net_Physics-informed_Partition_Penalty_Deep_Operator_Ne",
+      "relation": "extension",
+      "reason": "PO-CKAN과 PIP²Net의 DeepONet 기반 접근이 상호 보완되어 안정성과 해석 가능성 동시 달성"
+    },
+    {
+      "slug": "1215_How_to_Avoid_Trivial_Solutions_in_Physics-Informed_Neural_Ne",
+      "relation": "counterpoint",
+      "reason": "PO-CKAN의 물리-정보 KAN이 자명해 회피 문제를 어떻게 해결하는지 분석 필요"
+    }
+  ],
+  "1295_PVD-ONet_A_Multi-scale_Neural_Operator_Method_for_Singularly": [
+    {
+      "slug": "1169_Data-Free_PINNs_for_Compressible_Flows_Mitigating_Spectral_B",
+      "relation": "extension",
+      "reason": "Prandtl-Van Dyke 매칭 원리가 초음속 유동의 경계층 단특이성 처리에 적용 가능"
+    },
+    {
+      "slug": "1300_ReBaNO_Reduced_Basis_Neural_Operator_Mitigating_Generalizati",
+      "relation": "extension",
+      "reason": "특이 섭동 문제의 다중 스케일 구조가 축소 기저 신경 연산자의 적응적 구성에 영감 제공"
+    },
+    {
+      "slug": "1212_Global_physics-informed_neural_networks_GPINNs_from_local_po",
+      "relation": "application",
+      "reason": "PVD-ONet의 경계층 처리 기법이 글로벌 PINN의 로컬 스케일 특성 학습에 활용 가능"
+    }
+  ],
+  "1300_ReBaNO_Reduced_Basis_Neural_Operator_Mitigating_Generalizati": [
+    {
+      "slug": "1152_BubbleOKAN_A_Physics-Informed_Interpretable_Neural_Operator",
+      "relation": "extension",
+      "reason": "축소 기저 방법의 탐욕 알고리즘이 물리-정보 KAN 기반 연산자의 적응적 네트워크 구성에 활용"
+    },
+    {
+      "slug": "1288_PIP2_Net_Physics-informed_Partition_Penalty_Deep_Operator_Ne",
+      "relation": "extension",
+      "reason": "축소 기저 신경 연산자의 일반화 갭 완화 기법이 PoU 정규화와 결합되어 안정성 강화"
+    },
+    {
+      "slug": "1210_Generalization_Bounds_for_Physics-Informed_Neural_Networks_f",
+      "relation": "application",
+      "reason": "축소 기저 방법의 이산화 불변성 보장이 물리-정보 신경망의 일반화 경계 개선에 활용 가능"
+    }
+  ],
+  "1324_Spiking_Neural_Operators_for_Scientific_Machine_Learning": [
+    {
+      "slug": "1208_From_LIF_to_QIF_Toward_Differentiable_Spiking_Neurons_for_Sc",
+      "relation": "extension",
+      "reason": "스파이킹 신경 연산자의 에너지 효율성이 미분 가능한 QIF 뉴런으로 더욱 향상 가능"
+    },
+    {
+      "slug": "1205_Fourier_Neural_Operators_for_Non-Markovian_ProcessesApproxim",
+      "relation": "extension",
+      "reason": "스파이킹 신경 네트워크의 시간 역학이 비-Markovian 프로세스 학습의 효율성 개선에 활용"
+    },
+    {
+      "slug": "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear",
+      "relation": "application",
+      "reason": "스파이킹 신경 연산자의 이벤트 기반 처리가 보편적 미분방정식의 적응적 시간 스테핑에 활용 가능"
+    }
+  ],
+  "1327_Surrogate_Modeling_for_Neutron_Transport_A_Neural_Operator_A": [
+    {
+      "slug": "1102_3D_Neural_Operator-Based_Flow_Surrogates_around_3D_geometrie",
+      "relation": "application",
+      "reason": "신경 연산자 기반 대체 모델을 3D 기하학적 흐름 문제에 적용하는 실제 사례로서 neutron transport와 유사한 과학 계산 가속화 문제를 다룬다."
+    },
+    {
+      "slug": "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust",
+      "relation": "alternative",
+      "reason": "산업용 3D 문제에서 여러 신경 연산자의 비교 분석을 수행하여 DeepONet과 FNO의 상대적 성능을 다양한 도메인에서 검증한다."
+    },
+    {
+      "slug": "1275_Performance_Assessment_on_Neural_Operator_Surrogate_Models_F",
+      "relation": "extension",
+      "reason": "신경 연산자 대체 모델의 성능 평가 프레임워크를 제시하여 neutron transport 적용에서 모델 검증 및 신뢰성 확보 방법을 제공한다."
+    },
+    {
+      "slug": "1112_A_Multi-Scale_ResNet-augmented_Fourier_Neural_Operator_Frame",
+      "relation": "alternative",
+      "reason": "다중 스케일 FNO 기반 프레임워크로 복잡한 물리 문제의 surrogate modeling을 수행하여 neutron transport의 멀티스케일 특성에 대응하는 방법을 제시한다."
+    },
+    {
+      "slug": "1202_FEDONet__Fourier-Embedded_DeepONet_for_Spectrally_Accurate_O",
+      "relation": "extension",
+      "reason": "Fourier-임베딩 DeepONet으로 스펙트럼 정확도를 향상시키는 기법은 중성자 수송 방정식의 고정확 계산에 직접 적용 가능하다."
+    }
+  ],
+  "1329_Symbolic--KAN_Kolmogorov-Arnold_Networks_with_Discrete_Symbo": [
+    {
+      "slug": "1289_PO-CKANPhysics_Informed_Deep_Operator_Kolmogorov_Arnold_Netw",
+      "relation": "extension",
+      "reason": "Physics-informed KAN을 기반으로 Symbolic-KAN이 해석 가능성을 강화하여 물리 법칙 준수와 기호적 표현을 동시에 달성한다."
+    },
+    {
+      "slug": "1152_BubbleOKAN_A_Physics-Informed_Interpretable_Neural_Operator",
+      "relation": "alternative",
+      "reason": "해석 가능한 물리 정보 기반 신경망으로 기호적 구조와 신경망을 통합하는 방식이 BubbleOKAN의 접근과 유사한 목표를 추구한다."
+    },
+    {
+      "slug": "1270_On_the_definition_and_importance_of_interpretability_in_scie",
+      "relation": "foundation",
+      "reason": "과학 기계학습에서 해석 가능성의 중요성을 강조하는 기본 원칙이 Symbolic-KAN의 핵심 동기부여가 된다."
+    },
+    {
+      "slug": "1330_Symbolic-Numeric_Integration_of_Univariate_Expressions_based",
+      "relation": "application",
+      "reason": "기호-수치 적분 방법이 Symbolic-KAN의 일변수 원시 함수 합성에 직접 적용되어 컴팩트한 기호 표현 생성을 지원한다."
+    },
+    {
+      "slug": "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear",
+      "relation": "alternative",
+      "reason": "범용 미분 방정식이 신경망의 기호적 표현 능력과 상호보완적으로 작동하여 해석 가능한 동역학 모델 학습의 다른 경로를 제시한다."
+    }
+  ],
+  "1334_Translation_Invariance_of_Neural_Operators_for_the_FitzHugh-": [
+    {
+      "slug": "1236_Lie_Generator_Networks_for_Nonlinear_Partial_Differential_Eq",
+      "relation": "alternative",
+      "reason": "Lie 대칭성 기반 신경 연산자가 FitzHugh-Nagumo 모델의 평행이동 불변성을 구조적으로 임베딩하여 대칭성 학습의 다른 접근을 제공한다."
+    },
+    {
+      "slug": "1214_GREENKAN_Structured_Spatiotemporal_Green-Function_Neural_Ope",
+      "relation": "extension",
+      "reason": "Green 함수 기반 신경 연산자가 공간 대칭성을 명시적으로 인코딩하여 FitzHugh-Nagumo의 평행이동 불변성 문제를 해결하는 방법을 제시한다."
+    },
+    {
+      "slug": "1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv",
+      "relation": "alternative",
+      "reason": "어텐션 기반 시공간 신경 연산자가 7가지 아키텍처 벤치마킹과 유사하게 시공간 역학의 대칭성을 캡처하는 성능을 평가한다."
+    },
+    {
+      "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+      "relation": "application",
+      "reason": "부분적 관측 비선형 동역학 모델링에서 신경 연산자의 평행이동 불변성이 실제 현상 재구성에 어떻게 영향을 미치는지 보여준다."
+    },
+    {
+      "slug": "1209_Generalization_Bounds_and_Statistical_Guarantees_for_Multi-T",
+      "relation": "foundation",
+      "reason": "다중 작업 신경망의 일반화 경계 이론이 다양한 신경 연산자 아키텍처의 성능 차이를 수학적으로 설명하는 기반이 된다."
+    }
+  ],
+  "1340_Using_Neural_Implicit_Flow_To_Represent_Latent_Dynamics_Of_C": [
+    {
+      "slug": "1188_Effective_Latent_Differential_Equation_Models_via_Attention",
+      "relation": "alternative",
+      "reason": "어텐션 기반 잠재 미분 방정식이 정준 시스템의 잠재 동역학을 표현하는 대안으로 Neural Implicit Flow와 유사한 차원 축소 목표를 추구한다."
+    },
+    {
+      "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+      "relation": "alternative",
+      "reason": "Universal ODE 접근법이 신경 임플리시트 플로우와 경합하여 정준 시스템의 잠재 동역학 표현 방식을 비교 검증한다."
+    },
+    {
+      "slug": "1171_Deep_Generative_Models_that_Solve_PDEs_Distributed_Computing",
+      "relation": "extension",
+      "reason": "PDE를 푸는 생성 모델 프레임워크가 Neural Implicit Flow의 mesh-agnostic 특성을 활용하여 Kuramoto-Sivashinsky 같은 정준 시스템 해석을 확장한다."
+    },
+    {
+      "slug": "1346_What_You_See_is_Not_What_You_Get_Neural_Partial_Differential",
+      "relation": "counterpoint",
+      "reason": "신경 편미분 연산자의 한계 분석이 Neural Implicit Flow의 유효성과 신뢰성을 평가하는 맥락에서 중요한 비판적 관점을 제공한다."
+    },
+    {
+      "slug": "1318_Semi-Explicit_Neural_DAEs_Learning_Long-Horizon_Dynamical_Sy",
+      "relation": "alternative",
+      "reason": "준-명시적 신경 DAE가 장기 동역학 학습에서 Neural Implicit Flow의 안정성과 정확도를 비교할 수 있는 대체 방법을 제시한다."
+    }
+  ],
+  "1343_Vector-Valued_Reproducing_Kernel_Banach_Spaces_for_Neural_Ne": [
+    {
+      "slug": "1209_Generalization_Bounds_and_Statistical_Guarantees_for_Multi-T",
+      "relation": "foundation",
+      "reason": "다중 작업 신경망의 일반화 경계가 벡터값 재현 커널 바나흐 공간 이론의 실증적 기반을 제공하여 DeepONet의 이론적 기초를 강화한다."
+    },
+    {
+      "slug": "1239_Low-rank_adaptive_physics-informed_HyperDeepONets_for_solvin",
+      "relation": "extension",
+      "reason": "저랭크 적응형 HyperDeepONet이 벡터값 RKBS 이론을 활용하여 신경 연산자의 함수 공간 특성을 효율적으로 표현한다."
+    },
+    {
+      "slug": "1125_A_variational_framework_for_residual-based_adaptivity_in_neu",
+      "relation": "foundation",
+      "reason": "변분 프레임워크가 신경망의 함수 공간 구조를 이용한 적응형 학습에 이론적 근거를 제공하여 벡터값 RKBS 관점의 최적화를 지원한다."
+    },
+    {
+      "slug": "1290_Polynomial_Chaos_Expansion_for_Operator_Learning",
+      "relation": "alternative",
+      "reason": "다항식 카오스 전개가 신경 연산자의 함수 공간 표현의 대안으로 재현 커널 바나흐 공간과 상호보완적인 수렴성 보장을 제공한다."
+    },
+    {
+      "slug": "1185_Distribution-Free_Uncertainty-Aware_Virtual_Sensing_via_Conf",
+      "relation": "application",
+      "reason": "분포 무관 불확실성 정량화가 벡터값 RKBS에서 신경 연산자의 함수 공간 특성을 활용하여 신뢰 구간 구성에 실제로 적용된다."
+    }
+  ],
+  "1107_A_Continuous-Variable_Quantum_Fourier_Layer_Applications_to": [
+    {
+      "slug": "1202_FEDONet__Fourier-Embedded_DeepONet_for_Spectrally_Accurate_O",
+      "relation": "alternative",
+      "reason": "양자 푸리에 층과 푸리에 임베딩을 적용한 DeepONet 모두 주파수 영역 표현을 통해 신경 연산자의 스펙트럼 정확도를 향상시킨다."
+    },
+    {
+      "slug": "1218_Hybrid_Fourier_Neural_Operator_for_Surrogate_Modeling_of_Las",
+      "relation": "extension",
+      "reason": "양자 회로와 고전 신경망을 결합하는 하이브리드 구조로 확장하여 복잡한 공학 문제에 적용하는 방향을 제시한다."
+    },
+    {
+      "slug": "1132_AI-Accelerated_Operator_Learning_Framework_for_Rarefied_Micr",
+      "relation": "application",
+      "reason": "양자 푸리에 연산 구조를 실제 산업 응용 (미소 흐름 모델링)에 활용하는 구체적 사례를 제공한다."
+    }
+  ],
+  "1108_A_Geometry-Aware_Operator_Learning_Framework_for_Interface_P": [
+    {
+      "slug": "1204_Finite_Element_Eigenfunction_Network_FEENet_A_Hybrid_Framewo",
+      "relation": "alternative",
+      "reason": "기하학적 복잡성을 다루기 위해 유한요소 기저를 활용한 FEENet과 연장-기반 신경 연산자 모두 비표준 영역 문제를 해결한다."
+    },
+    {
+      "slug": "1219_Hybrid_Iterative_Solvers_with_Geometry-Aware_Neural_Precondi",
+      "relation": "extension",
+      "reason": "기하학 인식형 신경 연산자를 전조건자로 활용하여 인터페이스 문제 해결을 반복 해석으로 더욱 가속화한다."
+    },
+    {
+      "slug": "1161_Convolutional_versus_graph-based_surrogate_models_for_inter-",
+      "relation": "application",
+      "reason": "복잡한 기하학적 영역에서의 신경 연산자 학습 기법을 산업 응용 문제에 적용하는 벤치마크를 제공한다."
+    }
+  ],
+  "1110_A_Hybrid_Conditional_Diffusion-DeepONet_Framework_for_High-F": [
+    {
+      "slug": "1182_Diffusion_models_with_physics-guided_inference_for_solving_p",
+      "relation": "alternative",
+      "reason": "조건부 확산 모델과 물리 제약 확산 모델 모두 PDE 문제 해결에 확산 기반 생성 모델을 활용한다."
+    },
+    {
+      "slug": "1110_A_Hybrid_Conditional_Diffusion-DeepONet_Framework_for_High-F",
+      "relation": "extension",
+      "reason": "DeepONet과 확산 모델의 결합이 응력장 형태와 크기를 분리 학습함으로써 기존 신경 연산자 대체 모델의 표현력을 향상시킨다."
+    },
+    {
+      "slug": "1150_Bridging_Physics_and_Data_in_Metal_Powder_Bed_Fusion_with_Sc",
+      "relation": "application",
+      "reason": "재료 과학 역문제에서 물리 정보와 신경 대체 모델을 결합하는 방법론을 보여준다."
+    }
+  ],
+  "1111_A_Mean-Field_Game_Model_For_Large-Scale_Attrition_in_Attacke": [
+    {
+      "slug": "1234_Leveraging_physics-informed_neural_networks_PINNs_for_scalab",
+      "relation": "extension",
+      "reason": "평균장 게임 프레임워크를 PINNs과 결합하여 대규모 동역학 문제의 확장 가능한 해결책을 제시한다."
+    },
+    {
+      "slug": "1180_Differentiable_Simulator_For_Dynamic__Stochastic_Optimal_Gas",
+      "relation": "application",
+      "reason": "평균장 이론을 미분가능 시뮬레이터로 구현하여 동적 최적 제어 문제에 적용하는 사례를 제공한다."
+    }
+  ],
+  "1112_A_Multi-Scale_ResNet-augmented_Fourier_Neural_Operator_Frame": [
+    {
+      "slug": "1202_FEDONet__Fourier-Embedded_DeepONet_for_Spectrally_Accurate_O",
+      "relation": "alternative",
+      "reason": "ResNet 증강 FNO와 푸리에 임베딩 DeepONet 모두 다중 스케일 특성을 효과적으로 학습하는 신경 연산자 구조를 제시한다."
+    },
+    {
+      "slug": "1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv",
+      "relation": "extension",
+      "reason": "시간-공간 신경 연산자에 주의 메커니즘을 추가하여 히스테리시스와 같은 경로 의존적 현상을 더 정확히 모델링한다."
+    },
+    {
+      "slug": "1140_Applications_of_Scientific_Machine_Learning_for_the_Analysis",
+      "relation": "application",
+      "reason": "물질 과학 역문제에서 신경 연산자 기반 대체 모델의 성능 검증과 활용을 보여준다."
+    }
+  ],
+  "1114_A_neural_operator_framework_for_solving_inverse_scattering_p": [
+    {
+      "slug": "1219_Hybrid_Iterative_Solvers_with_Geometry-Aware_Neural_Precondi",
+      "relation": "alternative",
+      "reason": "DeepONet과 선형 샘플링 방법의 하이브리드 접근과 기하학 인식형 신경 전조건자 모두 고전 수치 방법과 신경망을 결합한다."
+    },
+    {
+      "slug": "1184_Discontinuous_Galerkin_finite_element_operator_network_for_s",
+      "relation": "extension",
+      "reason": "불연속 갈러킨 방법과 신경 연산자를 결합하여 불연속 해를 갖는 역산란 문제 해결의 범위를 확장한다."
+    },
+    {
+      "slug": "1268_OkadaTorch_A_Differentiable_Programming_of_Okada_Model_to_Ca",
+      "relation": "application",
+      "reason": "역 문제 해결 신경 연산자 기법을 역산란 문제 외 지진학 응용으로 확대한다."
+    }
+  ],
+  "1115_A_physics-informed_deep_learning_approach_for_solving_strong": [
+    {
+      "slug": "1122_A_Unified_Multiscale_Auxiliary_PINN_Framework_for_Generalize",
+      "relation": "alternative",
+      "reason": "강한 퇴화성 포물선 PDE와 포논 볼츠만 방정식 모두 다중 스케일 물리 정보 신경망으로 해결되는 도전적인 PDE 문제다."
+    },
+    {
+      "slug": "1124_A_Unified_Weighted-Loss_Physics-Informed_Neural_Network_for",
+      "relation": "extension",
+      "reason": "퇴화 문제의 특이성을 처리하기 위해 가중치 손실 함수와 보조 변수를 결합한 고급 PINN 최적화 기법을 적용한다."
+    },
+    {
+      "slug": "1225_Lattice-Boltzmann-Driven_Physics-Informed_Neural_Networks_fo",
+      "relation": "application",
+      "reason": "격자 볼츠만 방법과 PINNs을 결합하여 유사한 물리 퇴화 문제를 해결하는 하이브리드 접근을 제시한다."
+    }
+  ],
+  "1122_A_Unified_Multiscale_Auxiliary_PINN_Framework_for_Generalize": [
+    {
+      "slug": "1179_Development_of_physics-informed_machine_learning_methods_for",
+      "relation": "extension",
+      "reason": "구조공학 문제로 확대 적용되는 다중 스케일 PINN 방법론이 열 수송 문제에서 입증한 기법들을 활용한다."
+    },
+    {
+      "slug": "1281_Physics-Informed_Operator_Learning_for_Hemodynamic_Modeling",
+      "relation": "application",
+      "reason": "혈역학 모델링과 같은 다중 스케일 생체 물리 문제에 물리 정보 신경 연산자를 적용하는 구체적 사례를 제공한다."
+    }
+  ],
+  "1123_A_Unified_Physics-Informed_Neural_Network_for_Modeling_Coupl": [
+    {
+      "slug": "1206_Fracture_Analysis_of_Functionally_Graded_Plates_under_Thermo",
+      "relation": "alternative",
+      "reason": "압전 재료의 전기-탄성동역학과 기능구배 재료의 열-기계 연성 문제 모두 다중 물리 PINN으로 해결되는 연성 문제다."
+    },
+    {
+      "slug": "1331_Tackling_multiphysics_problems_via_finite_element-guided_phy",
+      "relation": "extension",
+      "reason": "유한요소 기반 물리 정보 신경망을 이용하여 복잡한 연성 물리 문제의 정확도를 향상시키는 방법을 제시한다."
+    },
+    {
+      "slug": "1283_Physiologically_Informed_Deep_Learning_A_Multi-Scale_Framewo",
+      "relation": "application",
+      "reason": "생리학적으로 정보된 신경망이 혈관계와 같은 연성 다중 물리 시스템 모델링에 적용되는 사례를 보여준다."
+    }
+  ],
+  "1124_A_Unified_Weighted-Loss_Physics-Informed_Neural_Network_for": [
+    {
+      "slug": "1212_Global_physics-informed_neural_networks_GPINNs_from_local_po",
+      "relation": "extension",
+      "reason": "전역 물리 정보 신경망이 특이 섭동 문제의 경계층 특이성을 더욱 정확하게 포착하는 고급 기법을 제시한다."
+    },
+    {
+      "slug": "1215_How_to_Avoid_Trivial_Solutions_in_Physics-Informed_Neural_Ne",
+      "relation": "foundation",
+      "reason": "가중치 손실 함수 설계가 자명한 해의 붕괴 문제를 피하기 위한 근본적인 최적화 전략을 제공한다."
+    },
+    {
+      "slug": "1304_Revisiting_Conservativeness_in_Fluid_Dynamics_Failure_of_Non",
+      "relation": "application",
+      "reason": "가중치 손실 기법을 유체 역학의 수치적으로 어려운 경계층 문제에 적용하는 사례를 제시한다."
+    }
+  ],
+  "1127_Accelerating_PDE_Solvers_with_Equation-Recast_Neural_Operato": [
+    {
+      "slug": "1200_Fast_and_Generalizable_parameter-embedded_Neural_Operators_f",
+      "relation": "alternative",
+      "reason": "매개변수 신경 연산자의 외삽 능력을 다양한 방법으로 향상시키는 매개변수 임베딩 기법들을 비교한다."
+    },
+    {
+      "slug": "1245_Model_Balancing_Helps_Low-data_Training_and_Fine-tuning",
+      "relation": "extension",
+      "reason": "저층 적응형 신경망이 신경 연산자 전조건자의 효율성을 더욱 개선하여 PDE 해석을 가속화한다."
+    },
+    {
+      "slug": "1119_A_Robust_Scientific_Machine_Learning_for_Optimization_A_Nove",
+      "relation": "application",
+      "reason": "신경 연산자 전조건자를 이용한 PDE 솔버 최적화 기법을 산업 응용의 강건한 학습 방법론으로 활용한다."
+    }
+  ],
+  "1147_Bayesian_Physics_Informed_Neural_Networks_for_Reliable_Trans": [
+    {
+      "slug": "1176_DeepONet-accelerated_Bayesian_inversion_for_moving_boundary",
+      "relation": "extension",
+      "reason": "베이지안 PINN이 불확실성 정량화를 강화하여 DeepONet 기반 베이지안 역문제 해결의 신뢰성을 향상시킨다."
+    },
+    {
+      "slug": "1172_Deep_learning_driven_uncertainty_quantification_analysis_for",
+      "relation": "foundation",
+      "reason": "깊은 신경망 기반 불확실성 정량화의 기본 기법들이 베이지안 PINN 구조에 통합되는 방식을 보여준다."
+    },
+    {
+      "slug": "1294_Push_Concurrent_Probabilistic_Programming_for_Bayesian_Deep",
+      "relation": "application",
+      "reason": "확률적 프로그래밍 기반 베이지안 학습이 PINN의 불확실성 정량화를 구현하는 실제 방법을 제시한다."
+    }
+  ],
+  "1176_DeepONet-accelerated_Bayesian_inversion_for_moving_boundary": [
+    {
+      "slug": "1127_Accelerating_PDE_Solvers_with_Equation-Recast_Neural_Operato",
+      "relation": "alternative",
+      "reason": "신경 연산자 대리 모델 기반 베이지안 역산이 PDE 솔버를 가속화하는 또 다른 신경 연산자 활용 방식이다."
+    },
+    {
+      "slug": "1275_Performance_Assessment_on_Neural_Operator_Surrogate_Models_F",
+      "relation": "extension",
+      "reason": "신경 연산자 대리 모델의 불확실성 정량화가 베이지안 역문제에서 신뢰도 평가와 결합된다."
+    },
+    {
+      "slug": "1299_Real-time_control_of_multiphase_processes_with_learned_opera",
+      "relation": "application",
+      "reason": "학습된 신경 연산자를 이용한 실시간 다중 물리 공정 제어에서 베이지안 역문제 기법을 적용한다."
+    }
+  ],
+  "1179_Development_of_physics-informed_machine_learning_methods_for": [
+    {
+      "slug": "1210_Generalization_Bounds_for_Physics-Informed_Neural_Networks_f",
+      "relation": "alternative",
+      "reason": "PIML 성능 개선 기법과 PINN 일반화 오차 분석 모두 물리 정보 신경망의 정확도 한계를 체계적으로 해결한다."
+    },
+    {
+      "slug": "1212_Global_physics-informed_neural_networks_GPINNs_from_local_po",
+      "relation": "extension",
+      "reason": "구조공학 문제에 적용된 개선 기법들이 전역 물리 정보 신경망의 성능 향상에 더욱 정교하게 통합된다."
+    },
+    {
+      "slug": "1211_Geometry_Matters_Benchmarking_Scientific_ML_Approaches_for_F",
+      "relation": "application",
+      "reason": "기하학 인식형 PINN 기법이 산업 과학 기계학습 벤치마크에서 검증되고 개선된다."
+    }
+  ],
+  "1182_Diffusion_models_with_physics-guided_inference_for_solving_p": [
+    {
+      "slug": "1171_Deep_Generative_Models_that_Solve_PDEs_Distributed_Computing",
+      "relation": "alternative",
+      "reason": "물리 제약 확산 모델과 분산 계산 생성 모델 모두 PDE 해결을 위한 확산 기반 접근을 제시한다."
+    },
+    {
+      "slug": "1110_A_Hybrid_Conditional_Diffusion-DeepONet_Framework_for_High-F",
+      "relation": "counterpoint",
+      "reason": "물리 제약을 추론 단계에만 적용하는 방식이 DeepONet과의 사전 학습 조건부 결합 대비 학습 효율성의 트레이드오프를 제시한다."
+    },
+    {
+      "slug": "1141_Are_Deep_Learning_Based_Hybrid_PDE_Solvers_Reliable_Why_Trai",
+      "relation": "application",
+      "reason": "확산 기반 PDE 해석기의 신뢰성을 하이브리드 신경-수치 해석기로 검증하는 사례를 제공한다."
+    }
+  ],
+  "1184_Discontinuous_Galerkin_finite_element_operator_network_for_s": [
+    {
+      "slug": "1115_A_physics-informed_deep_learning_approach_for_solving_strong",
+      "relation": "alternative",
+      "reason": "불연속 갈러킨 신경 연산자와 퇴화 포물선 PDE용 PINN 모두 표준 수치 방법과 신경망을 결합하여 특이적 문제를 해결한다."
+    },
+    {
+      "slug": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+      "relation": "extension",
+      "reason": "신경 연산자의 채널 주의 기법이 불연속 해의 정확한 표현을 강화하여 DG-FEONet 성능을 개선한다."
+    },
+    {
+      "slug": "1225_Lattice-Boltzmann-Driven_Physics-Informed_Neural_Networks_fo",
+      "relation": "application",
+      "reason": "불연속 기하학을 갖는 다공질 매질 흐름 문제에 DG 기반 신경 연산자를 적용하는 사례를 제공한다."
+    }
+  ],
+  "1196_Equation_identification_for_fluid_flows_via_physics-informed": [
+    {
+      "slug": "1212_Global_physics-informed_neural_networks_GPINNs_from_local_po",
+      "relation": "alternative",
+      "reason": "유체 흐름 역문제에서 PINN을 통한 매개변수 추정 전략과 전역 PINN의 정확도 개선 방법이 상호보완적이다."
+    },
+    {
+      "slug": "1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network",
+      "relation": "extension",
+      "reason": "1차 및 2차 최적화 교대 전략이 PINNs 최적화 알고리즘 선택 문제의 구체적인 해결 사례를 제시한다."
+    },
+    {
+      "slug": "1157_Comparing_Physics-Informed_and_Neural_ODE_Approaches_for_Mod",
+      "relation": "application",
+      "reason": "물리 정보 신경망과 신경 ODE를 비교하여 유체 역문제 해결에 어느 접근이 더 효율적인지 평가한다."
+    }
+  ],
+  "1202_FEDONet__Fourier-Embedded_DeepONet_for_Spectrally_Accurate_O": [
+    {
+      "slug": "1107_A_Continuous-Variable_Quantum_Fourier_Layer_Applications_to",
+      "relation": "alternative",
+      "reason": "푸리에 임베딩 DeepONet과 양자 푸리에 층 모두 주파수 영역 표현을 신경 연산자에 통합하는 방식이다."
+    },
+    {
+      "slug": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+      "relation": "extension",
+      "reason": "푸리에 임베딩에 매개변수 기반 채널 주의를 추가하여 스펙트럼 정확도와 매개변수 의존성을 동시에 학습한다."
+    },
+    {
+      "slug": "1275_Performance_Assessment_on_Neural_Operator_Surrogate_Models_F",
+      "relation": "application",
+      "reason": "신경 연산자 대리 모델의 스펙트럼 정확도를 실제 산업 문제에서 성능 지표로 평가한다."
+    }
+  ],
+  "1203_Finding_geodesics_with_the_Deep_Ritz_method": [
+    {
+      "slug": "1212_Global_physics-informed_neural_networks_GPINNs_from_local_po",
+      "relation": "alternative",
+      "reason": "Deep Ritz 변분 방법과 전역 PINN 모두 신경망 기반 변분 구조 최적화를 통해 기하학적 최적화 문제를 푼다."
+    },
+    {
+      "slug": "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear",
+      "relation": "extension",
+      "reason": "보편 미분 방정식 프레임워크가 측지선 문제의 동역학을 물리 기반 제약으로 포함하여 표현한다."
+    },
+    {
+      "slug": "1287_PINNs_in_PDE_Constrained_Optimal_Control_Problems_Direct_vs",
+      "relation": "application",
+      "reason": "변분 PINN 기법을 PDE 제약 최적 제어 문제에 적용하여 에너지 최소 경로 계산의 확장을 제시한다."
+    }
+  ],
+  "1204_Finite_Element_Eigenfunction_Network_FEENet_A_Hybrid_Framewo": [
+    {
+      "slug": "1108_A_Geometry-Aware_Operator_Learning_Framework_for_Interface_P",
+      "relation": "alternative",
+      "reason": "유한요소 고유함수 기저 신경 연산자와 연장-기반 신경 연산자 모두 복잡한 기하학적 영역의 문제를 해결한다."
+    },
+    {
+      "slug": "1219_Hybrid_Iterative_Solvers_with_Geometry-Aware_Neural_Precondi",
+      "relation": "extension",
+      "reason": "FEENet의 기하학 인식형 고유함수 기저가 신경 전조건자로 확장되어 반복 해석의 수렴을 가속화한다."
+    },
+    {
+      "slug": "1142_ArGEnT_Arbitrary_Geometry-encoded_Transformer_for_Operator_L",
+      "relation": "application",
+      "reason": "임의의 기하학을 인코딩하는 변압기 기반 신경 연산자가 FEENet의 유한요소 기저 접근을 더욱 일반화한다."
+    }
+  ],
+  "1206_Fracture_Analysis_of_Functionally_Graded_Plates_under_Thermo": [
+    {
+      "slug": "1123_A_Unified_Physics-Informed_Neural_Network_for_Modeling_Coupl",
+      "relation": "alternative",
+      "reason": "기능구배 재료의 열-기계 연성 균열 해석과 압전 재료의 전기-탄성동역학 모두 연성 다중 물리 PINN으로 해결된다."
+    },
+    {
+      "slug": "1331_Tackling_multiphysics_problems_via_finite_element-guided_phy",
+      "relation": "extension",
+      "reason": "메시 기반 PINN에 균열 선단 특이성 함수를 통합하여 불연속 응력장의 표현력을 향상시킨다."
+    },
+    {
+      "slug": "1141_Are_Deep_Learning_Based_Hybrid_PDE_Solvers_Reliable_Why_Trai",
+      "relation": "application",
+      "reason": "하이브리드 신경-수치 해석기의 신뢰성을 재료 과학의 복잡한 연성 문제에서 검증한다."
+    }
+  ],
+  "1210_Generalization_Bounds_for_Physics-Informed_Neural_Networks_f": [
+    {
+      "slug": "1179_Development_of_physics-informed_machine_learning_methods_for",
+      "relation": "extension",
+      "reason": "PINN의 일반화 오차에 대한 엄밀한 이론적 분석이 물리 정보 신경망 성능 개선 기법의 학습 이론적 근거를 제공한다."
+    },
+    {
+      "slug": "1209_Generalization_Bounds_and_Statistical_Guarantees_for_Multi-T",
+      "relation": "foundation",
+      "reason": "다중 작업 학습의 일반화 오차 이론이 PINN의 비압축성 Navier-Stokes 문제 분석에 적용된다."
+    },
+    {
+      "slug": "1141_Are_Deep_Learning_Based_Hybrid_PDE_Solvers_Reliable_Why_Trai",
+      "relation": "application",
+      "reason": "PINN 기반 PDE 해석기의 이론적 신뢰성을 산업 응용에서의 실제 성능으로 검증한다."
+    }
+  ],
+  "1212_Global_physics-informed_neural_networks_GPINNs_from_local_po": [
+    {
+      "slug": "1124_A_Unified_Weighted-Loss_Physics-Informed_Neural_Network_for",
+      "relation": "alternative",
+      "reason": "전역 PINN과 가중치 손실 PINN 모두 기존 로컬 PINN의 정확도 부족 문제를 해결하는 고급 PINN 프레임워크다."
+    },
+    {
+      "slug": "1179_Development_of_physics-informed_machine_learning_methods_for",
+      "relation": "extension",
+      "reason": "전역 노드 연관성 개념이 개선 PIML 기법들의 기하학적 구조 인식을 더욱 정교하게 구현한다."
+    },
+    {
+      "slug": "1270_On_the_definition_and_importance_of_interpretability_in_scie",
+      "relation": "application",
+      "reason": "신경망의 해석 가능성 분석이 전역 PINN의 물리적 의미 있는 표현학습을 평가하는 틀을 제공한다."
+    }
+  ],
+  "1218_Hybrid_Fourier_Neural_Operator_for_Surrogate_Modeling_of_Las": [
+    {
+      "slug": "1107_A_Continuous-Variable_Quantum_Fourier_Layer_Applications_to",
+      "relation": "extension",
+      "reason": "양자 회로 믹서를 고전 신경망과 결합한 하이브리드 구조가 양자 푸리에 층의 산업 응용 확장을 보여준다."
+    },
+    {
+      "slug": "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust",
+      "relation": "application",
+      "reason": "3차원 산업 문제에 하이브리드 푸리에 신경 연산자를 적용하여 신경 연산자의 계산 효율성을 검증한다."
+    },
+    {
+      "slug": "1323_Speeding_up_and_reducing_memory_usage_for_scientific_machine",
+      "relation": "application",
+      "reason": "양자-고전 하이브리드 신경 연산자를 실제 3차원 레이저 처리 시뮬레이션에 적용하는 구체적 사례를 제공한다."
+    }
+  ],
+  "1219_Hybrid_Iterative_Solvers_with_Geometry-Aware_Neural_Precondi": [
+    {
+      "slug": "1108_A_Geometry-Aware_Operator_Learning_Framework_for_Interface_P",
+      "relation": "extension",
+      "reason": "기하학 인식형 신경 전조건자가 인터페이스 문제의 복잡한 영역 구조를 더욱 효율적으로 활용한다."
+    },
+    {
+      "slug": "1127_Accelerating_PDE_Solvers_with_Equation-Recast_Neural_Operato",
+      "relation": "alternative",
+      "reason": "신경 연산자 기반 전조건자와 신경 연산자 전조건자 모두 PDE 해석을 신경 대체 모델로 가속화한다."
+    },
+    {
+      "slug": "1307_Robust_stabilization_of_hyperbolic_PDE-ODE_systems_via_Neura",
+      "relation": "application",
+      "reason": "신경 연산자 전조건자를 쌍곡선 PDE-ODE 시스템의 안정화 제어에 적용하는 사례를 제시한다."
+    }
+  ],
+  "1220_Improving_the_performance_of_Stein_variational_inference_thr": [
+    {
+      "slug": "1277_Physics-constrained_polynomial_chaos_expansion_for_scientifi",
+      "relation": "extension",
+      "reason": "불확실성 정량화를 위한 두 가지 스파시티 기반 접근법으로, L0 희소화와 다항식 혼돈 전개가 상호보완적인 방법론을 제시한다."
+    },
+    {
+      "slug": "1290_Polynomial_Chaos_Expansion_for_Operator_Learning",
+      "relation": "alternative",
+      "reason": "고차원 불확실성 정량화 문제를 다항식 혼돈 전개로 해결하는 대안적 접근으로, 신경망 기반 방법과의 비교 가능성이 있다."
+    },
+    {
+      "slug": "1172_Deep_learning_driven_uncertainty_quantification_analysis_for",
+      "relation": "extension",
+      "reason": "심층 학습 기반 불확실성 정량화의 일반적 프레임워크에서 SVGD와 스파시티 기법을 통합하는 고급 방법론을 제시한다."
+    }
+  ],
+  "1224_Latent_Twins": [
+    {
+      "slug": "1174_Deep_Neural_ODE_Operator_Networks_for_PDEs",
+      "relation": "alternative",
+      "reason": "신경 미분 연산자로 ODE/PDE 문제를 푸는 잠재 쌍둥이 프레임워크가 심층 신경 ODE 연산자의 표현 학습 관점에서 상호보완적이다."
+    },
+    {
+      "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+      "relation": "extension",
+      "reason": "Universal ODE와 비교하여 잠재공간 기반의 통일된 표현 학습이 신경 동역학 모델링의 더 일반화된 접근법을 제공한다."
+    },
+    {
+      "slug": "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear",
+      "relation": "foundation",
+      "reason": "보편적 미분방정식의 개념을 잠재공간의 학습된 연산자로 구체화하여 과학 기계학습의 이론적 기초를 확장한다."
+    }
+  ],
+  "1234_Leveraging_physics-informed_neural_networks_PINNs_for_scalab": [
+    {
+      "slug": "1212_Global_physics-informed_neural_networks_GPINNs_from_local_po",
+      "relation": "extension",
+      "reason": "기존 PINNs의 정확도 한계를 노드 간 상호작용 학습으로 극복하는 Global PINNs가 지역 PINNs의 직접적인 개선 방법이다."
+    },
+    {
+      "slug": "1345_Visualizing_the_loss_landscapes_of_physics-informed_neural_n",
+      "relation": "application",
+      "reason": "Global PINNs의 손실함수 지형을 시각화하여 개선된 아키텍처의 최적화 특성을 더 깊이 이해할 수 있다."
+    },
+    {
+      "slug": "1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network",
+      "relation": "extension",
+      "reason": "고급 최적화 방법들이 개선된 PINNs 아키텍처의 훈련에 적용될 수 있어, 두 개선 방향의 시너지 효과를 기대할 수 있다."
+    }
+  ],
+  "1254_Multimodal_Neural_Operators_for_Real-Time_Biomechanical_Mode": [
+    {
+      "slug": "1255_Multimodal_Scientific_Learning_Beyond_Diffusions_and_Flows",
+      "relation": "extension",
+      "reason": "다중모드 신경 연산자에서 혼합 밀도 네트워크를 활용한 불확실성 정량화가 생체역학 모델링에 적용되어 신뢰성을 향상시킨다."
+    },
+    {
+      "slug": "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust",
+      "relation": "application",
+      "reason": "3D 산업 유동 문제의 신경 연산자 비교 분석이 복잡한 다중모드 생체역학 데이터에 대한 아키텍처 선택 가이드를 제공한다."
+    },
+    {
+      "slug": "1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv",
+      "relation": "alternative",
+      "reason": "시공간 신경 연산자의 주의 메커니즘이 다중모드 데이터 융합을 위한 대안적 아키텍처로 MRI와 기하학적 제약을 통합할 수 있다."
+    }
+  ],
+  "1255_Multimodal_Scientific_Learning_Beyond_Diffusions_and_Flows": [
+    {
+      "slug": "1290_Polynomial_Chaos_Expansion_for_Operator_Learning",
+      "relation": "extension",
+      "reason": "다항식 혼돈 전개가 연산자 학습에서 제공하는 불확실성 정량화가 혼합 밀도 네트워크의 대안적 접근법으로 비교 분석될 수 있다."
+    },
+    {
+      "slug": "1260_Neural_Measures_for_learning_distributions_of_Random_PDEs",
+      "relation": "extension",
+      "reason": "신경 측도와 혼합 밀도 네트워크 모두 무작위 PDE의 확률분포를 학습하는 방법으로, 다중모드 조건부 불확실성 정량화의 상호보완적 기법이다."
+    },
+    {
+      "slug": "1194_Ensemble_models_outperform_single_model_uncertainties_and_pr",
+      "relation": "application",
+      "reason": "앙상블 모델의 불확실성 예측 우수성이 SciML의 다중모드 조건부 분포 학습에서 혼합 밀도 네트워크의 성능을 뒷받침한다."
+    }
+  ],
+  "1260_Neural_Measures_for_learning_distributions_of_Random_PDEs": [
+    {
+      "slug": "1277_Physics-constrained_polynomial_chaos_expansion_for_scientifi",
+      "relation": "extension",
+      "reason": "물리 제약 다항식 혼돈 전개와 신경 측도 모두 무작위 PDE의 해 분포를 학습하는 확률 프레임워크로 상호 보완적이다."
+    },
+    {
+      "slug": "1290_Polynomial_Chaos_Expansion_for_Operator_Learning",
+      "relation": "alternative",
+      "reason": "다항식 혼돈 전개의 연산자 학습 프레임워크가 신경 측도와 비교하여 무작위 PDE 해의 불확실성을 정량화하는 대안이다."
+    },
+    {
+      "slug": "1172_Deep_learning_driven_uncertainty_quantification_analysis_for",
+      "relation": "extension",
+      "reason": "심층 학습 기반 불확실성 정량화 프레임워크에서 신경 측도가 물리 기반 확률 모델링으로 강건성을 향상시킨다."
+    }
+  ],
+  "1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network": [
+    {
+      "slug": "1234_Leveraging_physics-informed_neural_networks_PINNs_for_scalab",
+      "relation": "extension",
+      "reason": "Global PINNs의 훈련을 위해 고급 준뉴턴 최적화가 적용되어 개선된 아키텍처의 수렴 효율성을 극대화할 수 있다."
+    },
+    {
+      "slug": "1127_Accelerating_PDE_Solvers_with_Equation-Recast_Neural_Operato",
+      "relation": "alternative",
+      "reason": "방정식 재구성 신경 연산자의 훈련에서 최적화 알고리즘의 성능 비교가 PINNs와 같은 맥락에서 수행될 수 있다."
+    },
+    {
+      "slug": "1291_Position_Optimization_in_SciML_Should_Employ_the_Function_Sp",
+      "relation": "foundation",
+      "reason": "함수 공간 기반 최적화 관점이 PINNs의 최적화 문제의 이론적 기초를 제공하여 준뉴턴 방법의 적용 정당성을 설명한다."
+    }
+  ],
+  "1275_Performance_Assessment_on_Neural_Operator_Surrogate_Models_F": [
+    {
+      "slug": "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust",
+      "relation": "application",
+      "reason": "다공성 매질 유동의 신경 연산자 성능 평가가 FNO의 양자 하이브리드 구조 개선의 필요성을 실증적으로 보여준다."
+    },
+    {
+      "slug": "1202_FEDONet__Fourier-Embedded_DeepONet_for_Spectrally_Accurate_O",
+      "relation": "extension",
+      "reason": "Fourier 임베딩 DeepONet의 스펙트럼 정확도가 양자 회로 기반 하이브리드 구조의 매개변수 효율성과 함께 고려될 수 있다."
+    },
+    {
+      "slug": "1253_MPFBench_A_Large_Scale_Dataset_for_SciML_of_Multi-Phase-Flow",
+      "relation": "application",
+      "reason": "대규모 다상 유동 벤치마크 데이터셋이 FNO의 양자 하이브리드 구조의 성능 평가를 위한 표준 테스트셋을 제공한다."
+    }
+  ],
+  "1277_Physics-constrained_polynomial_chaos_expansion_for_scientifi": [
+    {
+      "slug": "1220_Improving_the_performance_of_Stein_variational_inference_thr",
+      "relation": "extension",
+      "reason": "물리 제약 다항식 혼돈 전개가 L0 희소화 기반 SVGD의 구조적 제약과 함께 대리 모델링의 강건성을 향상시킨다."
+    },
+    {
+      "slug": "1290_Polynomial_Chaos_Expansion_for_Operator_Learning",
+      "relation": "extension",
+      "reason": "다항식 혼돈 전개를 연산자 학습에 적용하는 방법이 물리 제약 PC2의 일반화로, 두 접근법의 연속성을 보여준다."
+    },
+    {
+      "slug": "1296_Quantification_of_Uncertainty_and_Its_Propagation_in_Seismic",
+      "relation": "application",
+      "reason": "지진원 역산에서 불확실성 정량화의 실제 적용이 물리 제약 다항식 혼돈 전개의 효과를 입증하는 사례 연구이다."
+    }
+  ],
+  "1285_PICS_A_Partition-of-unity_Information-geometric_Certified_So": [
+    {
+      "slug": "1331_Tackling_multiphysics_problems_via_finite_element-guided_phy",
+      "relation": "extension",
+      "reason": "PICS의 구조적 허용성 보장이 유한요소법 기반 다중물리 문제 해결에서 신경망 솔버의 신뢰성을 극대화한다."
+    },
+    {
+      "slug": "1122_A_Unified_Multiscale_Auxiliary_PINN_Framework_for_Generalize",
+      "relation": "alternative",
+      "reason": "보편적 다중스케일 보조 PINN이 결합 PDE 문제를 푸는 다른 접근법으로, PICS의 인증 기반 적응 전략과 비교할 수 있다."
+    },
+    {
+      "slug": "1141_Are_Deep_Learning_Based_Hybrid_PDE_Solvers_Reliable_Why_Trai",
+      "relation": "counterpoint",
+      "reason": "신경 PDE 솔버의 신뢰성 문제를 PICS의 사후 인증서 필드로 해결하여, 하이브리드 솔버의 안정성 검증 방법을 제시한다."
+    }
+  ],
+  "1290_Polynomial_Chaos_Expansion_for_Operator_Learning": [
+    {
+      "slug": "1277_Physics-constrained_polynomial_chaos_expansion_for_scientifi",
+      "relation": "foundation",
+      "reason": "물리 제약 다항식 혼돈 전개가 연산자 학습에서 불확실성 정량화의 이론적 기초를 제공한다."
+    },
+    {
+      "slug": "1260_Neural_Measures_for_learning_distributions_of_Random_PDEs",
+      "relation": "alternative",
+      "reason": "신경 측도와 다항식 혼돈 전개 모두 무작위 PDE의 해 연산자를 근사하며 동시에 불확실성을 정량화한다."
+    },
+    {
+      "slug": "1276_Performance_of_Neural_and_Polynomial_Operator_Surrogates",
+      "relation": "application",
+      "reason": "신경 및 다항식 연산자 대리 모델의 성능 비교에서 다항식 혼돈 전개의 불확실성 정량화 이점을 실증한다."
+    }
+  ],
+  "1296_Quantification_of_Uncertainty_and_Its_Propagation_in_Seismic": [
+    {
+      "slug": "1277_Physics-constrained_polynomial_chaos_expansion_for_scientifi",
+      "relation": "application",
+      "reason": "지진원 역산에서 물리 제약 다항식 혼돈 전개를 적용하여 속도 구조 모델 불확실성의 전파를 효율적으로 정량화한다."
+    },
+    {
+      "slug": "1176_DeepONet-accelerated_Bayesian_inversion_for_moving_boundary",
+      "relation": "alternative",
+      "reason": "DeepONet 기반 베이지안 역산과 다항식 혼돈 전개를 비교하여 역산 문제에서 불확실성 정량화의 방법론적 선택을 제시한다."
+    },
+    {
+      "slug": "1306_Robust_Parameter_and_State_Estimation_in_Multiscale_Neuronal",
+      "relation": "application",
+      "reason": "다중스케일 신경 시스템에서 강건한 매개변수 및 상태 추정이 지진원 역산의 불확실성 정량화 프레임워크와 유사하다."
+    }
+  ],
+  "1303_Resolution-Independent_Machine_Learning_Heat_Flux_Closure_fo": [
+    {
+      "slug": "1234_Leveraging_physics-informed_neural_networks_PINNs_for_scalab",
+      "relation": "application",
+      "reason": "Global PINNs가 ICF 플라즈마의 열 유속 폐포 학습에 적용되어, 해상도 독립적 머신러닝 모델의 정확도를 향상시킬 수 있다."
+    },
+    {
+      "slug": "1205_Fourier_Neural_Operators_for_Non-Markovian_ProcessesApproxim",
+      "relation": "extension",
+      "reason": "비마르코프 과정의 Fourier 신경 연산자가 ICF 플라즈마의 시간 의존적 열 유속 동역학을 더 정확히 포착할 수 있다."
+    },
+    {
+      "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+      "relation": "extension",
+      "reason": "물리정보 시간 적분 DeepONet이 ICF 플라즈마의 시간 진화하는 열 유속 패턴을 다양한 해상도에서 일관되게 학습할 수 있다."
+    }
+  ],
+  "1331_Tackling_multiphysics_problems_via_finite_element-guided_phy": [
+    {
+      "slug": "1285_PICS_A_Partition-of-unity_Information-geometric_Certified_So",
+      "relation": "extension",
+      "reason": "유한요소법 기반 물리정보 연산자 학습이 PICS의 구조적 허용성 보장과 결합되어 결합 PDE 해결의 신뢰성을 강화한다."
+    },
+    {
+      "slug": "1123_A_Unified_Physics-Informed_Neural_Network_for_Modeling_Coupl",
+      "relation": "alternative",
+      "reason": "통일 물리정보신경망과 유한요소법 기반 신경 연산자가 결합 PDE 다중물리 문제를 푸는 상이한 접근법이다."
+    },
+    {
+      "slug": "1161_Convolutional_versus_graph-based_surrogate_models_for_inter-",
+      "relation": "application",
+      "reason": "그래프 신경망 기반 대리 모델이 유한요소법으로 인코딩된 기하학 정보를 활용하여 인터페이스 문제 해결을 개선한다."
+    }
+  ],
+  "1333_Transcending_Sparse_Measurement_Limits_Operator-Learning-Dri": [
+    {
+      "slug": "1342_Utilising_a_learned_forward_operator_in_the_inverse_problem",
+      "relation": "extension",
+      "reason": "음향 포워드 연산자 학습 후 역문제 해결이 Helmholtz 방정식의 희소 측정 초해상화와 같은 맥락에서 역연산자 접근법을 상호 보완한다."
+    },
+    {
+      "slug": "1114_A_neural_operator_framework_for_solving_inverse_scattering_p",
+      "relation": "foundation",
+      "reason": "신경 연산자 기반 역산란 문제 해결이 Deep Operator Network를 이용한 데이터 초해상화의 이론적 기초를 제공한다."
+    },
+    {
+      "slug": "1176_DeepONet-accelerated_Bayesian_inversion_for_moving_boundary",
+      "relation": "alternative",
+      "reason": "DeepONet 가속 베이지안 역산이 Deep Operator Network의 다른 응용으로, 희소 측정 극복을 위한 대안적 접근법이다."
+    }
+  ],
+  "1342_Utilising_a_learned_forward_operator_in_the_inverse_problem": [
+    {
+      "slug": "1333_Transcending_Sparse_Measurement_Limits_Operator-Learning-Dri",
+      "relation": "extension",
+      "reason": "광음향 단층촬영의 역문제에서 학습된 포워드 연산자가 희소 측정 초해상화와 유사하게 신경 연산자의 역산 능력을 입증한다."
+    },
+    {
+      "slug": "1114_A_neural_operator_framework_for_solving_inverse_scattering_p",
+      "relation": "application",
+      "reason": "신경 연산자 기반 역산란 문제 해결 방법론이 광음향 단층촬영에 직접 적용되어 역문제 해결의 효율성을 높인다."
+    },
+    {
+      "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+      "relation": "extension",
+      "reason": "물리정보 시간 적분 DeepONet이 시간 의존적 파동 방정식의 포워드 연산자 학습에 적용되어 광음향 역문제 해결을 개선할 수 있다."
+    }
+  ],
+  "1345_Visualizing_the_loss_landscapes_of_physics-informed_neural_n": [
+    {
+      "slug": "1234_Leveraging_physics-informed_neural_networks_PINNs_for_scalab",
+      "relation": "application",
+      "reason": "Global PINNs의 손실함수 지형 분석이 개선된 아키텍처의 최적화 특성을 시각적으로 검증하여 설계 원리를 이해할 수 있다."
+    },
+    {
+      "slug": "1215_How_to_Avoid_Trivial_Solutions_in_Physics-Informed_Neural_Ne",
+      "relation": "counterpoint",
+      "reason": "자명한 해를 피하는 방법론이 손실함수 지형 시각화로 설명되어, PINN 훈련의 기하학적 위험 요인을 명확히 한다."
+    },
+    {
+      "slug": "1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network",
+      "relation": "application",
+      "reason": "손실함수 지형의 기하학적 특성이 고급 최적화 방법의 필요성을 설명하여, 준뉴턴 방법의 효과를 정당화한다."
+    }
+  ],
+  "1102_3D_Neural_Operator-Based_Flow_Surrogates_around_3D_geometrie": [
+    {
+      "slug": "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust",
+      "relation": "alternative",
+      "reason": "3D 산업 규모 공학 문제에서 신경 연산자 성능을 비교하는 벤치마킹 연구로, 서로게이트 모델 개발의 다양한 신경 연산자 선택지를 제시한다."
+    },
+    {
+      "slug": "1132_AI-Accelerated_Operator_Learning_Framework_for_Rarefied_Micr",
+      "relation": "extension",
+      "reason": "신경 연산자와 GPU 가속화를 결합하여 복잡한 물리 시뮬레이션을 고속화하는 프레임워크로, 3D 흐름 서로게이트의 성능 향상 방법을 제시한다."
+    },
+    {
+      "slug": "1166_Data-Efficient_Inference_of_Neural_Fluid_Fields_via_SciML_Fo",
+      "relation": "extension",
+      "reason": "SciML 기초 모델을 활용한 신경 유체 필드 추론으로 데이터 효율성을 개선하며, 3D 흐름 서로게이트의 일반화 성능 향상에 직접 적용 가능하다."
+    },
+    {
+      "slug": "1108_A_Geometry-Aware_Operator_Learning_Framework_for_Interface_P",
+      "relation": "alternative",
+      "reason": "기하학 인식 연산자 학습 프레임워크로 인터페이스 문제를 해결하며, 기하학적 정보 통합 방식이 SDF 기반 접근과 상호 보완적이다."
+    }
+  ],
+  "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache": [
+    {
+      "slug": "1128_Adaptive_tumor_growth_forecasting_via_neural__universal_ODEs",
+      "relation": "alternative",
+      "reason": "신경 ODE와 범용 미분방정식을 종양 성장 예측에 적용하여 제한된 데이터 환경에서의 성능을 비교 검증한다."
+    },
+    {
+      "slug": "1120_A_Scientific_Machine_Learning_Approach_for_Predicting_and_Fo",
+      "relation": "extension",
+      "reason": "전기자동차 배터리 열화 예측에 신경 ODE와 UDE를 통합하여 현실 응용 문제에서의 비교 분석 결과를 제시한다."
+    },
+    {
+      "slug": "1121_A_Study_of_Universal_ODE_Approaches_to_Predicting_Soil_Organ",
+      "relation": "extension",
+      "reason": "범용 미분방정식을 토양유기탄소 동역학 예측에 적용하여 물리 기반 모델과 신경망 결합의 SciML 프레임워크 성능을 평가한다."
+    },
+    {
+      "slug": "1157_Comparing_Physics-Informed_and_Neural_ODE_Approaches_for_Mod",
+      "relation": "alternative",
+      "reason": "PINN과 신경 ODE를 Morris-Lecar 신경 모델의 분기 체제에서 체계적으로 비교하여 물리 구조 내재 모델과 데이터 기반 모델의 트레이드오프를 분석한다."
+    }
+  ],
+  "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust": [
+    {
+      "slug": "1102_3D_Neural_Operator-Based_Flow_Surrogates_around_3D_geometrie",
+      "relation": "alternative",
+      "reason": "3D 산업 규모 문제에서 DeepONet, GNN, FNO, PointNet 기반 신경 연산자를 벤치마킹하며, 3D 흐름 서로게이트 선택 시 참고할 수 있는 종합 비교를 제공한다."
+    },
+    {
+      "slug": "1216_Hybrid_DeepONet_Architectures_for_Porous_Media_Flow_Simulati",
+      "relation": "extension",
+      "reason": "하이브리드 DeepONet을 다공성 매질 흐름에 적용하여, 산업 규모 문제에서 신경 연산자 개선 방법을 구체적으로 시연한다."
+    },
+    {
+      "slug": "1161_Convolutional_versus_graph-based_surrogate_models_for_inter-",
+      "relation": "alternative",
+      "reason": "CNN 기반 ARU-Net과 GNN 기반 GNO를 풍력발전 단지 후류 예측에 비교하여, 신경 연산자 벤치마킹에서 구체적인 응용 사례를 제시한다."
+    },
+    {
+      "slug": "1234_Leveraging_physics-informed_neural_networks_PINNs_for_scalab",
+      "relation": "extension",
+      "reason": "PINN 스케일링 문제를 다루며 신경 연산자 벤치마킹에서 발견된 성능 차이의 이론적 근거를 제공한다."
+    }
+  ],
+  "1118_A_Robust_Learning_Methodology_for_Uncertainty-aware_Scientif": [
+    {
+      "slug": "1119_A_Robust_Scientific_Machine_Learning_for_Optimization_A_Nove",
+      "relation": "extension",
+      "reason": "SciML 모델 식별의 불확실성 통합 방법론을 다목적 최적화의 견고성 검증으로 확장하여, 종합적인 건강한 SciML 프레임워크를 구성한다."
+    },
+    {
+      "slug": "1194_Ensemble_models_outperform_single_model_uncertainties_and_pr",
+      "relation": "extension",
+      "reason": "앙상블 모델의 불확실성 정량화를 통해 단일 모델의 불확실성 한계를 극복하며, 제안된 robust learning 방법론의 실제 적용을 시연한다."
+    },
+    {
+      "slug": "1172_Deep_learning_driven_uncertainty_quantification_analysis_for",
+      "relation": "extension",
+      "reason": "딥러닝 기반 불확실성 정량화 분석으로, SciML 모델 식별 단계의 모든 불확실성 요소 통합의 중요성을 강조한다."
+    },
+    {
+      "slug": "1341_Using_Uncertainty_Quantification_to_Characterize_and_Improve",
+      "relation": "extension",
+      "reason": "불확실성 정량화를 통한 SciML 모델 특성화 및 개선으로, robust learning 방법론의 효과성을 검증한다."
+    }
+  ],
+  "1119_A_Robust_Scientific_Machine_Learning_for_Optimization_A_Nove": [
+    {
+      "slug": "1118_A_Robust_Learning_Methodology_for_Uncertainty-aware_Scientif",
+      "relation": "extension",
+      "reason": "SciML 모델 식별의 불확실성 통합 방법론을 다목적 최적화의 견고성 테스트로 강화하여, 신뢰성 있는 최적화 결과를 보증한다."
+    },
+    {
+      "slug": "1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network",
+      "relation": "extension",
+      "reason": "PINN 최적화 프로세스를 개선하여 제안된 견고성 테스트 프레임워크의 이론적 기초를 강화한다."
+    },
+    {
+      "slug": "1291_Position_Optimization_in_SciML_Should_Employ_the_Function_Sp",
+      "relation": "alternative",
+      "reason": "SciML 최적화에서 함수 공간 기반 최적화의 중요성을 강조하며, 기존 파라미터 공간 최적화의 한계를 보완한다."
+    },
+    {
+      "slug": "1221_Introduction_to_optimization_methods_for_training_SciML_mode",
+      "relation": "extension",
+      "reason": "SciML 모델 훈련의 최적화 방법 종합 가이드로, 견고성 있는 최적화 수행을 위한 실무적 지침을 제공한다."
+    }
+  ],
+  "1120_A_Scientific_Machine_Learning_Approach_for_Predicting_and_Fo": [
+    {
+      "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+      "relation": "extension",
+      "reason": "신경 ODE와 UDE 비교 분석을 전기자동차 배터리 열화 예측이라는 현실 응용 문제에 적용하여 방법론의 실제 유용성을 검증한다."
+    },
+    {
+      "slug": "1128_Adaptive_tumor_growth_forecasting_via_neural__universal_ODEs",
+      "relation": "alternative",
+      "reason": "신경 ODE와 UDE를 배터리 열화 예측에 적용하여, 제한된 데이터 환경에서 종양 성장 예측과 유사한 도메인 적응 문제를 다룬다."
+    },
+    {
+      "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+      "relation": "alternative",
+      "reason": "부분 관측 비선형 동역학 모델링으로, 배터리 열화 같은 불완전한 상태 관측 문제를 해결하는 신경망 기반 접근을 제시한다."
+    },
+    {
+      "slug": "1180_Differentiable_Simulator_For_Dynamic__Stochastic_Optimal_Gas",
+      "relation": "application",
+      "reason": "미분 가능 시뮬레이터를 동적 최적화에 활용하여, 배터리 열화 모델의 예측 성능을 향상시킬 수 있는 방법을 제공한다."
+    }
+  ],
+  "1121_A_Study_of_Universal_ODE_Approaches_to_Predicting_Soil_Organ": [
+    {
+      "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+      "relation": "extension",
+      "reason": "범용 미분방정식을 토양유기탄소 동역학이라는 지구 과학 분야에 적용하여, UDE 방법론의 다양한 도메인 확대 가능성을 시연한다."
+    },
+    {
+      "slug": "1151_BSTModelKitjl_A_Julia_Package_for_Constructing_Solving_and_A",
+      "relation": "extension",
+      "reason": "생화학계 시스템 모델링을 위한 Julia 패키지로, 물리 기반 모델과 신경망 결합의 구축과 분석 워크플로우를 제공한다."
+    },
+    {
+      "slug": "1139_Applications_of_physics-informed_scientific_machine_learning",
+      "relation": "application",
+      "reason": "지하과학 분야에 물리 정보 SciML을 적용하는 방법론으로, 토양유기탄소 예측과 같은 지질 시스템 모니터링 문제를 다룬다."
+    },
+    {
+      "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+      "relation": "alternative",
+      "reason": "부분 관측 비선형 동역학 모델링으로, 토양 동역학 같은 복잡한 다중 스케일 시스템의 신경망 기반 표현을 제시한다."
+    }
+  ],
+  "1128_Adaptive_tumor_growth_forecasting_via_neural__universal_ODEs": [
+    {
+      "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+      "relation": "alternative",
+      "reason": "신경 ODE와 UDE를 종양 성장 예측에 적용하여 제한된 데이터 환경에서의 비교 분석을 수행하고, 기호적 복구 능력을 강조한다."
+    },
+    {
+      "slug": "1120_A_Scientific_Machine_Learning_Approach_for_Predicting_and_Fo",
+      "relation": "alternative",
+      "reason": "신경 ODE와 UDE를 배터리 열화 예측에 적용하여, 제한된 데이터로 학습된 역학의 해석 가능성을 다룬다."
+    },
+    {
+      "slug": "1181_Differential_elimination_for_dynamical_models_via_projection",
+      "relation": "extension",
+      "reason": "동역학 모델 식별을 위한 미분 제거 방법으로, 신경 ODE로부터 학습된 역학의 기호적 복구 프로세스를 보강한다."
+    },
+    {
+      "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+      "relation": "alternative",
+      "reason": "부분 관측 비선형 동역학 모델링으로, 종양 성장 같은 불완전한 관측 환경에서의 신경망 기반 적응적 예측을 제시한다."
+    }
+  ],
+  "1131_AgenticSciML_Collaborative_Multi-Agent_Systems_for_Emergent": [
+    {
+      "slug": "1143_ATHENA_Agentic_Team_for_Hierarchical_Evolutionary_Numerical",
+      "relation": "extension",
+      "reason": "다중 에이전트 협력을 통한 자동 SciML 발견으로, ATHENA의 HENA 루프 기반 에이전트 프레임워크 개념을 확장하여 구현한다."
+    },
+    {
+      "slug": "1144_ATLAS__Adaptive_Self-Evolutionary_Research_Agent_with_Task-D",
+      "relation": "extension",
+      "reason": "자가 진화하는 경량 에이전트로 SciML 솔루션을 자동 설계하며, 태스크 분산과 적응적 참조 정책 업데이트의 에이전트 최적화 메커니즘을 공유한다."
+    },
+    {
+      "slug": "1259_MyCrunchGPT_A_chatGPT_assisted_framework_for_scientific_mach",
+      "relation": "application",
+      "reason": "ChatGPT 지원 SciML 프레임워크로, 다중 에이전트 협력을 통한 자동 발견 시스템의 실제 구현 사례를 제시한다."
+    },
+    {
+      "slug": "1309_SciML_Agents_Write_the_Solver_Not_the_Solution",
+      "relation": "alternative",
+      "reason": "SciML 에이전트가 솔버 대신 문제 정의를 작성하도록 설계하며, 자동 발견 과정에서 에이전트의 역할과 책임을 재정의한다."
+    }
+  ],
+  "1132_AI-Accelerated_Operator_Learning_Framework_for_Rarefied_Micr": [
+    {
+      "slug": "1102_3D_Neural_Operator-Based_Flow_Surrogates_around_3D_geometrie",
+      "relation": "extension",
+      "reason": "신경 연산자와 GPU 가속화를 결합하여 희박 기체 흐름 시뮬레이션을 가속화하며, 3D 흐름 서로게이트의 실시간 성능 향상 방법을 시연한다."
+    },
+    {
+      "slug": "1230_Learning_Rarefied_Gas_Dynamics_with_Physics-Enforced_Neural",
+      "relation": "extension",
+      "reason": "PINN을 통해 희박 기체 동역학을 학습하여 물리적 정확성을 유지하며, 신경 연산자 기반 가속화와의 통합 가능성을 제시한다."
+    },
+    {
+      "slug": "1323_Speeding_up_and_reducing_memory_usage_for_scientific_machine",
+      "relation": "extension",
+      "reason": "SciML 모델의 속도 향상과 메모리 감소 기법으로, 신경 연산자 기반 흐름 서로게이트의 효율성을 극대화하는 방법을 제공한다."
+    },
+    {
+      "slug": "1250_Modern_Efficient_and_Differentiable_Transport_Equation_Model",
+      "relation": "application",
+      "reason": "미분 가능한 수송 방정식 모델로, GPU 가속화된 신경 연산자의 물리 일관성 검증에 활용할 수 있다."
+    }
+  ],
+  "1135_Amalgamation_of_Physics-Informed_Neural_Network_and_LBM_for": [
+    {
+      "slug": "1163_CoolPINNs_A_Physics-informed_Neural_Network_Modeling_of_Acti",
+      "relation": "extension",
+      "reason": "PINN과 격자 볼츠만 방법 결합으로 열 전달 문제를 모델링하며, 물리 기반 수치 방법과 신경망의 하이브리드 접근을 프랙탈 미세채널로 확장한다."
+    },
+    {
+      "slug": "1225_Lattice-Boltzmann-Driven_Physics-Informed_Neural_Networks_fo",
+      "relation": "extension",
+      "reason": "격자 볼츠만 방법을 PINN과 결합하여 비정상 흐름을 예측하며, 메시 없는 신경망 기반 PDE 해결의 데이터 효율성을 극대화한다."
+    },
+    {
+      "slug": "1135_Amalgamation_of_Physics-Informed_Neural_Network_and_LBM_for",
+      "relation": "alternative",
+      "reason": "PINN과 LBM 결합으로 복잡한 프랙탈 마이크로채널의 비정상 유동을 150-200배 적은 데이터로 예측한다."
+    },
+    {
+      "slug": "1182_Diffusion_models_with_physics-guided_inference_for_solving_p",
+      "relation": "extension",
+      "reason": "확산 모델 기반 물리 가이드 추론으로, PINN-LBM 하이브리드 모델의 예측 불확실성을 정량화하고 개선하는 방법을 제시한다."
+    }
+  ],
+  "1139_Applications_of_physics-informed_scientific_machine_learning": [
+    {
+      "slug": "1121_A_Study_of_Universal_ODE_Approaches_to_Predicting_Soil_Organ",
+      "relation": "application",
+      "reason": "지하과학 분야에 물리 정보 SciML을 적용하는 체계적 검토로, 토양유기탄소 예측과 같은 지질 시스템 모니터링 문제를 다룬다."
+    },
+    {
+      "slug": "1148_Benchmarking_Scientific_Machine_Learning_Models_for_Air_Qual",
+      "relation": "extension",
+      "reason": "물리 제약조건을 통합한 SciML 모델을 대기질 예측에 벤치마킹하며, 지하과학의 물리 정보 기반 접근을 환경 모니터링으로 확대한다."
+    },
+    {
+      "slug": "1296_Quantification_of_Uncertainty_and_Its_Propagation_in_Seismic",
+      "relation": "application",
+      "reason": "지진파 역문제에서의 불확실성 정량화로, 지하과학 분야의 물리 정보 SciML 응용에서 확률론적 접근의 중요성을 강조한다."
+    },
+    {
+      "slug": "1179_Development_of_physics-informed_machine_learning_methods_for",
+      "relation": "extension",
+      "reason": "물리 정보 머신러닝 방법론을 지구과학 역문제에 개발하여, 지하과학 분야의 모니터링과 위험평가 능력을 향상시킨다."
+    }
+  ],
+  "1141_Are_Deep_Learning_Based_Hybrid_PDE_Solvers_Reliable_Why_Trai": [
+    {
+      "slug": "1215_How_to_Avoid_Trivial_Solutions_in_Physics-Informed_Neural_Ne",
+      "relation": "extension",
+      "reason": "PINN 훈련 과정에서 자명한 해를 피하는 방법으로, 하이브리드 PDE 솔버의 신뢰성 문제를 근본적으로 해결하는 전략을 제시한다."
+    },
+    {
+      "slug": "1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network",
+      "relation": "extension",
+      "reason": "PINN 최적화 프로세스 개선으로, 훈련 패러다임과 업데이트 전략이 수렴 성능에 미치는 영향을 체계적으로 분석한다."
+    },
+    {
+      "slug": "1345_Visualizing_the_loss_landscapes_of_physics-informed_neural_n",
+      "relation": "extension",
+      "reason": "PINN 손실 지형 시각화로, 훈련 패러다임과 업데이트 전략이 최적화 과정에 미치는 영향을 기하학적으로 이해한다."
+    },
+    {
+      "slug": "1210_Generalization_Bounds_for_Physics-Informed_Neural_Networks_f",
+      "relation": "foundation",
+      "reason": "PINN의 일반화 경계 분석으로, 하이브리드 PDE 솔버의 신뢰성 문제에 대한 이론적 기초를 제공한다."
+    }
+  ],
+  "1143_ATHENA_Agentic_Team_for_Hierarchical_Evolutionary_Numerical": [
+    {
+      "slug": "1144_ATLAS__Adaptive_Self-Evolutionary_Research_Agent_with_Task-D",
+      "relation": "extension",
+      "reason": "ATHENA의 HENA 루프 기반 에이전트 프레임워크로, 자동화된 과학 발견을 위한 계층적 진화적 알고리즘을 구현한다."
+    },
+    {
+      "slug": "1131_AgenticSciML_Collaborative_Multi-Agent_Systems_for_Emergent",
+      "relation": "extension",
+      "reason": "다중 에이전트 협력을 통한 자동 SciML 발견으로, ATHENA의 에이전트 프레임워크 개념을 10개 이상의 전문화된 에이전트로 확장한다."
+    },
+    {
+      "slug": "1145_Automated_Translation_and_Accelerated_Solving_of_Differentia",
+      "relation": "extension",
+      "reason": "ODE/SDE 앙상블의 자동 번역과 GPU 가속화로, ATHENA의 자동 과학 발견 프레임워크에서 미분방정식 솔버의 효율성을 극대화한다."
+    },
+    {
+      "slug": "1309_SciML_Agents_Write_the_Solver_Not_the_Solution",
+      "relation": "alternative",
+      "reason": "SciML 에이전트의 역할 정의를 '솔버 작성'에서 '솔버 선택과 최적화'로 재설정하여, ATHENA의 에이전트 주도 발견과 보완한다."
+    }
+  ],
+  "1144_ATLAS__Adaptive_Self-Evolutionary_Research_Agent_with_Task-D": [
+    {
+      "slug": "1143_ATHENA_Agentic_Team_for_Hierarchical_Evolutionary_Numerical",
+      "relation": "extension",
+      "reason": "ATHENA의 HENA 루프를 경량 자가 진화 에이전트로 구현하며, 태스크 분산과 적응적 참조 정책 업데이트로 효율성을 향상시킨다."
+    },
+    {
+      "slug": "1131_AgenticSciML_Collaborative_Multi-Agent_Systems_for_Emergent",
+      "relation": "extension",
+      "reason": "다중 에이전트 협력 기반 자동 SciML 발견에서 개별 에이전트의 자가 진화 메커니즘을 강화하여, 확장성과 적응성을 개선한다."
+    },
+    {
+      "slug": "1309_SciML_Agents_Write_the_Solver_Not_the_Solution",
+      "relation": "alternative",
+      "reason": "SciML 에이전트가 솔버와 하이퍼파라미터를 선택하고 진화시키도록 설계하여, ATLAS의 태스크 분산 전략과 차별화된 자동 최적화 접근을 제시한다."
+    },
+    {
+      "slug": "1240_LUMOS_Democratizing_SciML_Workflows_with_L0-Regularized_Lear",
+      "relation": "application",
+      "reason": "L0 정규화 기반 학습으로 SciML 워크플로우를 민주화하며, ATLAS의 자가 진화 에이전트가 최적의 모델 복잡도를 자동 선택하는 데 활용 가능하다."
+    }
+  ],
+  "1145_Automated_Translation_and_Accelerated_Solving_of_Differentia": [
+    {
+      "slug": "1143_ATHENA_Agentic_Team_for_Hierarchical_Evolutionary_Numerical",
+      "relation": "extension",
+      "reason": "ODE/SDE 앙상블의 자동 번역과 GPU 가속화로, ATHENA의 자동 과학 발견 프레임워크에서 미분방정식 솔버의 계산 성능을 극대화한다."
+    },
+    {
+      "slug": "1151_BSTModelKitjl_A_Julia_Package_for_Constructing_Solving_and_A",
+      "relation": "extension",
+      "reason": "생화학 시스템 모델의 구축과 풀이를 위한 Julia 패키지로, ODE/SDE 자동 번역의 실제 과학 응용 영역을 확대한다."
+    },
+    {
+      "slug": "1323_Speeding_up_and_reducing_memory_usage_for_scientific_machine",
+      "relation": "extension",
+      "reason": "SciML 모델의 속도 향상과 메모리 감소 기법으로, GPU 가속화된 ODE/SDE 앙상블의 대규모 병렬 계산 효율성을 강화한다."
+    },
+    {
+      "slug": "1180_Differentiable_Simulator_For_Dynamic__Stochastic_Optimal_Gas",
+      "relation": "application",
+      "reason": "미분 가능 동역학 시뮬레이터를 자동 번역하여 GPU에서 고성능으로 실행하면, 자동 커널 생성 방법의 최적화 워크플로우 통합이 가능하다."
+    }
+  ],
+  "1148_Benchmarking_Scientific_Machine_Learning_Models_for_Air_Qual": [
+    {
+      "slug": "1139_Applications_of_physics-informed_scientific_machine_learning",
+      "relation": "extension",
+      "reason": "물리 제약조건을 통합한 SciML 모델을 대기질 예측에 벤치마킹하며, 지하과학의 물리 정보 기반 접근을 환경 모니터링으로 확대한다."
+    },
+    {
+      "slug": "1104_A_Comparative_Analysis_of_Machine_Learning_Models_for_Climat",
+      "relation": "alternative",
+      "reason": "기후 및 대기 데이터의 머신러닝 모델 비교 분석으로, PM2.5와 O3 AQI 예측에 물리 가이드 제약조건을 통합하는 방법론을 검증한다."
+    },
+    {
+      "slug": "1262_Neural_Network-Enhanced_Disease_Spread_Dynamics_Over_Time_an",
+      "relation": "application",
+      "reason": "신경망으로 질병 확산 동역학을 모델링하여, 시간 의존 대기 환경 변화를 예측하는 신경망 기반 접근의 확장성을 시연한다."
+    },
+    {
+      "slug": "1278_Physics-Guided_Transformer_PGT_Physics-Aware_Attention_Mecha",
+      "relation": "extension",
+      "reason": "물리 인식 주의 메커니즘으로 신경망을 개선하여, 대기질 예측 모델에서 물리 제약조건의 효과적인 통합을 강화한다."
+    }
+  ],
+  "1150_Bridging_Physics_and_Data_in_Metal_Powder_Bed_Fusion_with_Sc": [
+    {
+      "slug": "1102_3D_Neural_Operator-Based_Flow_Surrogates_around_3D_geometrie",
+      "relation": "extension",
+      "reason": "3D 산업 규모 공학 문제의 신경 연산자 서로게이트를 금속 분말층융합 공정의 다중물리 현상에 적용하여, SciML의 실제 제조 공정 최적화 능력을 시연한다."
+    },
+    {
+      "slug": "1253_MPFBench_A_Large_Scale_Dataset_for_SciML_of_Multi-Phase-Flow",
+      "relation": "application",
+      "reason": "다상 흐름의 대규모 데이터셋으로, 분말층융합 공정의 복잡한 물리를 신경망으로 모델링할 때 필요한 훈련 데이터를 제공한다."
+    },
+    {
+      "slug": "1216_Hybrid_DeepONet_Architectures_for_Porous_Media_Flow_Simulati",
+      "relation": "extension",
+      "reason": "다공성 매질 흐름의 하이브리드 DeepONet으로, 분말층융합 같은 다중물리 공정 서로게이트 개발에 신경 연산자 기술을 적용한다."
+    },
+    {
+      "slug": "1140_Applications_of_Scientific_Machine_Learning_for_the_Analysis",
+      "relation": "application",
+      "reason": "SciML을 금속 제조 공정에 적용하는 사례로, 물리 법칙과 데이터 기반 학습의 통합이 실제 산업 문제 해결에 효과적임을 입증한다."
+    }
+  ],
+  "1151_BSTModelKitjl_A_Julia_Package_for_Constructing_Solving_and_A": [
+    {
+      "slug": "1121_A_Study_of_Universal_ODE_Approaches_to_Predicting_Soil_Organ",
+      "relation": "extension",
+      "reason": "생화학계 시스템 모델의 구축과 풀이를 위한 Julia 패키지로, 물리 기반 모델과 신경망 결합의 실제 구현 워크플로우를 제공한다."
+    },
+    {
+      "slug": "1145_Automated_Translation_and_Accelerated_Solving_of_Differentia",
+      "relation": "extension",
+      "reason": "생화학 시스템의 ODE/SDE 자동 번역과 GPU 가속화로, BSTModelKit.jl의 효율적인 대규모 시뮬레이션과 분석 능력을 강화한다."
+    },
+    {
+      "slug": "1302_ReservoirComputingjl_An_Efficient_and_Modular_Library_for_Re",
+      "relation": "extension",
+      "reason": "Julia 기반 reservoir computing 라이브러리로, 동역학 모델의 구축과 분석을 위한 고효율 신경망 기반 대안을 제공한다."
+    },
+    {
+      "slug": "1181_Differential_elimination_for_dynamical_models_via_projection",
+      "relation": "application",
+      "reason": "생화학 시스템의 동역학 식별을 위해 BSTModelKit.jl로 구축된 모델의 기호적 표현을 미분 제거 방법으로 복구할 수 있다."
+    }
+  ],
+  "1157_Comparing_Physics-Informed_and_Neural_ODE_Approaches_for_Mod": [
+    {
+      "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+      "relation": "alternative",
+      "reason": "PINN과 신경 ODE를 Morris-Lecar 신경 모델의 분기 체제에서 체계적으로 비교하여, 방정식 학습의 다양한 신경망 기반 접근의 성능 트레이드오프를 분석한다."
+    },
+    {
+      "slug": "1128_Adaptive_tumor_growth_forecasting_via_neural__universal_ODEs",
+      "relation": "alternative",
+      "reason": "신경 ODE와 UDE의 비교를 종양 성장 예측으로 확장하며, 비선형 동역학 모델링에서 물리 구조 내재 모델의 필요성을 강조한다."
+    },
+    {
+      "slug": "1286_PINNs_for_Stochastic_Dynamics_Modeling_Brownian_Motion_via_V",
+      "relation": "extension",
+      "reason": "PINN을 확률 동역학 시스템에 적용하여, 신경 미분방정식의 물리 정보 강화 방법을 제시한다."
+    },
+    {
+      "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+      "relation": "alternative",
+      "reason": "부분 관측 비선형 동역학 모델링으로, Morris-Lecar 신경 모델처럼 불완전한 상태 정보만 있을 때 신경망 기반 접근의 효과성을 검증한다."
+    }
+  ],
+  "1161_Convolutional_versus_graph-based_surrogate_models_for_inter-": [
+    {
+      "slug": "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust",
+      "relation": "alternative",
+      "reason": "CNN 기반 ARU-Net과 GNN 기반 GNO를 풍력발전 단지 후류 예측에 비교하여, 신경 연산자 벤치마킹에서 구체적인 산업 응용 사례를 제시한다."
+    },
+    {
+      "slug": "1339_Using_Deep_Operators_to_Create_Spatio-temporal_Surrogates_fo",
+      "relation": "extension",
+      "reason": "심층 연산자를 시공간 서로게이트로 활용하여, 풍력발전 단지의 상호작용 동역학을 신경망으로 모델링한다."
+    },
+    {
+      "slug": "1162_Convolutional-neural-operator-based_transfer_learning_for_so",
+      "relation": "extension",
+      "reason": "CNN 연산자 기반 전이학습으로 다양한 공학 문제에 적용하며, 풍력발전 같은 복잡한 흐름 문제의 다중충실도 전이학습 효율성을 개선한다."
+    },
+    {
+      "slug": "1279_Physics-informed_deep_operator_network_for_traffic_state_est",
+      "relation": "application",
+      "reason": "물리 정보 심층 연산자를 교통 상태 예측에 적용하여, 풍력발전 후류 예측과 유사한 공간 동역학 추론 문제에 신경 연산자를 확대 적용한다."
+    }
+  ],
+  "1163_CoolPINNs_A_Physics-informed_Neural_Network_Modeling_of_Acti": [
+    {
+      "slug": "1135_Amalgamation_of_Physics-Informed_Neural_Network_and_LBM_for",
+      "relation": "extension",
+      "reason": "PINN을 복잡한 기하학 문제인 혈관 냉각 시스템의 열 전달에 적용하여, PINN-LBM 하이브리드의 메시 없는 PDE 해결 능력을 시연한다."
+    },
+    {
+      "slug": "1123_A_Unified_Physics-Informed_Neural_Network_for_Modeling_Coupl",
+      "relation": "extension",
+      "reason": "통합 PINN으로 서로 다른 물리 프로세스의 결합 문제를 모델링하여, 다중물리 열 전달 문제의 신경망 기반 해결 방법을 강화한다."
+    },
+    {
+      "slug": "1204_Finite_Element_Eigenfunction_Network_FEENet_A_Hybrid_Framewo",
+      "relation": "extension",
+      "reason": "유한요소 고유함수 신경망으로 복잡한 기하학의 PDE를 메시 없이 해결하며, 혈관 냉각 같은 비표준 기하학 문제의 신경망 기반 모델링을 개선한다."
+    },
+    {
+      "slug": "1331_Tackling_multiphysics_problems_via_finite_element-guided_phy",
+      "relation": "extension",
+      "reason": "유한요소 가이드 PINN으로 복잡한 다중물리 문제를 해결하여, 혈관 냉각 시스템 같은 기하학적 복잡성이 높은 문제의 해결력을 향상시킨다."
+    }
+  ],
+  "1166_Data-Efficient_Inference_of_Neural_Fluid_Fields_via_SciML_Fo": [
+    {
+      "slug": "1102_3D_Neural_Operator-Based_Flow_Surrogates_around_3D_geometrie",
+      "relation": "extension",
+      "reason": "SciML 기초 모델을 신경 유체 필드 추론에 활용하여 데이터 효율성을 25-50% 개선하며, 3D 흐름 서로게이트의 일반화 성능 향상에 직접 적용 가능하다."
+    },
+    {
+      "slug": "1226_Learning_Data-Efficient_and_Generalizable_Neural_Operators_v",
+      "relation": "extension",
+      "reason": "데이터 효율적인 신경 연산자 학습으로, SciML 기초 모델의 구축과 사전훈련을 통한 전이학습 효과를 강화한다."
+    },
+    {
+      "slug": "1162_Convolutional-neural-operator-based_transfer_learning_for_so",
+      "relation": "extension",
+      "reason": "전이학습을 기반으로 한 신경 연산자 학습으로, SciML 기초 모델의 다양한 문제로의 확대 적용을 가능하게 한다."
+    },
+    {
+      "slug": "1245_Model_Balancing_Helps_Low-data_Training_and_Fine-tuning",
+      "relation": "extension",
+      "reason": "다중 작업 학습으로 신경 연산자 훈련 효율성을 개선하여, SciML 기초 모델의 다목적 학습 능력을 강화한다."
+    }
+  ],
+  "1168_Data-Efficient_Time-Dependent_PDE_Surrogates_Graph_Neural_Si": [
+    {
+      "slug": "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust",
+      "relation": "extension",
+      "reason": "그래프 신경 시뮬레이터를 시간 의존 PDE 서로게이트로 개발하여, 신경 연산자 벤치마킹에서 데이터 효율성과 성능 우수성을 입증한다."
+    },
+    {
+      "slug": "1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv",
+      "relation": "extension",
+      "reason": "주의 기반 시공간 신경 연산자로, 시간 의존 PDE의 동적 특성을 더 효과적으로 포착하는 신경망 아키텍처를 개발한다."
+    },
+    {
+      "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+      "relation": "extension",
+      "reason": "물리 정보 시간 적분 DeepONet으로, 시간 의존 PDE 서로게이트의 장시간 예측 안정성과 정확도를 향상시킨다."
+    },
+    {
+      "slug": "1188_Effective_Latent_Differential_Equation_Models_via_Attention",
+      "relation": "extension",
+      "reason": "주의 메커니즘을 통한 잠재 미분방정식 모델로, 시간 의존 PDE의 핵심 동역학을 더 효율적으로 학습할 수 있는 신경 연산자 개선 방법을 제시한다."
+    }
+  ],
+  "1171_Deep_Generative_Models_that_Solve_PDEs_Distributed_Computing": [
+    {
+      "slug": "1141_Are_Deep_Learning_Based_Hybrid_PDE_Solvers_Reliable_Why_Trai",
+      "relation": "alternative",
+      "reason": "PDE를 푸는 생성형 신경망을 분산 컴퓨팅으로 확장하여, 하이브리드 PDE 솔버의 대규모 병렬 훈련 방법을 구현한다."
+    },
+    {
+      "slug": "1145_Automated_Translation_and_Accelerated_Solving_of_Differentia",
+      "relation": "extension",
+      "reason": "PDE 솔버의 분산 고계 최적화를 자동 ODE/SDE 번역과 GPU 가속화로 강화하여, 대규모 과학 시뮬레이션의 훈련 효율성을 극대화한다."
+    },
+    {
+      "slug": "1323_Speeding_up_and_reducing_memory_usage_for_scientific_machine",
+      "relation": "extension",
+      "reason": "SciML 모델의 속도 향상과 메모리 감소 기법으로, 1024×1024 해상도 확장의 계산 비용을 추가로 절감할 수 있다."
+    },
+    {
+      "slug": "1335_Two_Teachers_Better_Than_One_Hardware-Physics_Co-Guided_Dist",
+      "relation": "extension",
+      "reason": "하드웨어-물리 공동 설계 기반 지식 증류로, 대규모 생성형 신경망의 분산 훈련을 더욱 효율화하는 경량 모델 개발을 가능하게 한다."
+    }
+  ],
+  "1173_Deep_Learning_in_Geotechnical_Engineering_A_Critical_Assessm": [
+    {
+      "slug": "1141_Are_Deep_Learning_Based_Hybrid_PDE_Solvers_Reliable_Why_Trai",
+      "relation": "counterpoint",
+      "reason": "딥러닝 기반 하이브리드 PDE 솔버의 신뢰성을 검증하는 연구로, 지반공학 문제에서 나타난 SciML 방법의 한계를 설명하는 대조적 관점을 제공한다."
+    },
+    {
+      "slug": "1211_Geometry_Matters_Benchmarking_Scientific_ML_Approaches_for_F",
+      "relation": "alternative",
+      "reason": "복잡한 기하학적 형태의 유동 예측에서 다양한 SciML 모델을 벤치마킹하며, 기하학 표현이 성능에 미치는 영향을 분석하는 유사한 평가 접근법을 보여준다."
+    },
+    {
+      "slug": "1275_Performance_Assessment_on_Neural_Operator_Surrogate_Models_F",
+      "relation": "alternative",
+      "reason": "신경 연산자 대리 모델의 성능을 평가하는 프레임워크를 제시하여, SciML 방법의 일반화 능력과 외삽 문제를 정량적으로 분석한다."
+    }
+  ],
+  "1174_Deep_Neural_ODE_Operator_Networks_for_PDEs": [
+    {
+      "slug": "1246_Modeling_chaotic_Lorenz_ODE_System_using_Scientific_Machine",
+      "relation": "alternative",
+      "reason": "Neural ODE와 Universal Differential Equation을 이용한 동적 시스템 모델링으로, Neural ODE 기반 연산자 네트워크의 시간 동역학 포착 능력을 다른 관점에서 검증한다."
+    },
+    {
+      "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+      "relation": "alternative",
+      "reason": "NeuralODE와 Universal ODE 접근법을 비교 분석하는 연구로, NODE-ONet의 PDE 시간 동역학 학습 효율성을 평가하는 기초를 제공한다."
+    },
+    {
+      "slug": "1188_Effective_Latent_Differential_Equation_Models_via_Attention",
+      "relation": "extension",
+      "reason": "주의 메커니즘을 활용한 잠재 미분방정식 모델을 제시하여, Neural ODE 기반 연산자의 효율성을 더욱 개선하는 방향을 제안한다."
+    }
+  ],
+  "1180_Differentiable_Simulator_For_Dynamic__Stochastic_Optimal_Gas": [
+    {
+      "slug": "1287_PINNs_in_PDE_Constrained_Optimal_Control_Problems_Direct_vs",
+      "relation": "alternative",
+      "reason": "PDE 제약 최적화 문제에서 PINNs의 직접 및 간접 제어 접근법을 비교하며, 미분가능 프로그래밍을 통한 동적 최적화 문제 해결의 다양한 방식을 제시한다."
+    },
+    {
+      "slug": "1231_Learning_to_Control_PDEs_with_Differentiable_Predictive_Cont",
+      "relation": "alternative",
+      "reason": "미분가능 예측 제어를 이용한 PDE 제어 문제로, 가스-전력 통합 시스템의 동적 최적화와 유사한 제어-지향 SciML 응용을 다룬다."
+    },
+    {
+      "slug": "1250_Modern_Efficient_and_Differentiable_Transport_Equation_Model",
+      "relation": "extension",
+      "reason": "JAX 기반 미분가능 솔버 개발로, 인구 균형 방정식 같은 복잡한 수송 방정식을 효율적으로 미분가능하게 만들어 SciML 통합의 기초를 제공한다."
+    }
+  ],
+  "1181_Differential_elimination_for_dynamical_models_via_projection": [
+    {
+      "slug": "1306_Robust_Parameter_and_State_Estimation_in_Multiscale_Neuronal",
+      "relation": "extension",
+      "reason": "다중 스케일 신경망 모델에서 매개변수 및 상태 추정을 다루며, 미분 소거 방법의 구조적 식별성 개념을 신경망 기반 역문제 해결에 적용한다."
+    },
+    {
+      "slug": "1196_Equation_identification_for_fluid_flows_via_physics-informed",
+      "relation": "alternative",
+      "reason": "유체 유동 방정식의 식별을 위해 물리정보신경망을 사용하여, 동적 시스템의 미분 방정식 구조 파악에 다른 접근법을 제시한다."
+    },
+    {
+      "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+      "relation": "alternative",
+      "reason": "부분적으로 관찰된 비선형 동역학 시스템을 모델링하며, 미분 소거와 유사하게 제한된 정보에서 시스템 동역학을 복원하는 방법을 제안한다."
+    }
+  ],
+  "1194_Ensemble_models_outperform_single_model_uncertainties_and_pr": [
+    {
+      "slug": "1118_A_Robust_Learning_Methodology_for_Uncertainty-aware_Scientif",
+      "relation": "alternative",
+      "reason": "불확실성 정량화를 고려한 강건한 SciML 학습 방법론을 제시하여, DeepONet 기반 앙상블 모델의 UQ 성능을 다른 관점에서 평가한다."
+    },
+    {
+      "slug": "1172_Deep_learning_driven_uncertainty_quantification_analysis_for",
+      "relation": "alternative",
+      "reason": "딥러닝 기반 불확실성 정량화 분석을 통해, 신경 연산자의 신뢰성과 예측 신뢰도를 평가하는 체계적인 프레임워크를 제공한다."
+    },
+    {
+      "slug": "1341_Using_Uncertainty_Quantification_to_Characterize_and_Improve",
+      "relation": "extension",
+      "reason": "불확실성 정량화를 통해 SciML 모델의 특성과 개선 방향을 파악하는 방법으로, 초음속 유동 예측에서의 앙상블 기반 UQ 접근을 강화한다."
+    }
+  ],
+  "1211_Geometry_Matters_Benchmarking_Scientific_ML_Approaches_for_F": [
+    {
+      "slug": "1102_3D_Neural_Operator-Based_Flow_Surrogates_around_3D_geometrie",
+      "relation": "alternative",
+      "reason": "3D 기하학 주변의 유동 예측을 신경 연산자로 수행하며, 복잡한 기하학적 형태 처리에서 다양한 SciML 모델의 성능을 비교 평가한다."
+    },
+    {
+      "slug": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+      "relation": "extension",
+      "reason": "매개변수-유도 채널 주의 메커니즘을 갖춘 신경 PDE 솔버로, 기하학 정보 처리의 효율성을 개선하는 신경 연산자 아키텍처를 제안한다."
+    },
+    {
+      "slug": "1268_OkadaTorch_A_Differentiable_Programming_of_Okada_Model_to_Ca",
+      "relation": "alternative",
+      "reason": "Okada 모델의 미분가능 프로그래밍 구현으로, 기하학적 매개변수에 대한 효율적인 기울기 계산을 통해 역문제 해결의 기하학적 측면을 다룬다."
+    }
+  ],
+  "1216_Hybrid_DeepONet_Architectures_for_Porous_Media_Flow_Simulati": [
+    {
+      "slug": "1217_Hybrid_DeepONet_Surrogates_for_Multiphase_Flow_in_Porous_Med",
+      "relation": "alternative",
+      "reason": "동일한 다공성 매질의 다상유동 문제에서 DeepONet 기반 하이브리드 신경 연산자를 제안하며, 메모리 효율성과 시간 차원 처리에서 다른 구조적 개선을 시도한다."
+    },
+    {
+      "slug": "1136_AMORE_Adaptive_Multi-Output_Operator_Network_for_Stiff_Chemi",
+      "relation": "extension",
+      "reason": "적응적 다중 출력 연산자 네트워크로 경직한 화학 반응을 처리하며, 다상유동의 복잡한 물리 현상을 다루기 위한 신경 연산자 설계를 개선한다."
+    },
+    {
+      "slug": "1299_Real-time_control_of_multiphase_processes_with_learned_opera",
+      "relation": "application",
+      "reason": "학습된 연산자를 이용한 실시간 다상유동 프로세스 제어로, 하이브리드 신경 연산자 모델을 실제 산업 제어 응용에 적용하는 방법을 보여준다."
+    }
+  ],
+  "1217_Hybrid_DeepONet_Surrogates_for_Multiphase_Flow_in_Porous_Med": [
+    {
+      "slug": "1216_Hybrid_DeepONet_Architectures_for_Porous_Media_Flow_Simulati",
+      "relation": "alternative",
+      "reason": "동일한 다공성 매질 다상유동 문제에서 다른 구성의 하이브리드 DeepONet 대리 모델을 제안하며, FNO, MLP, KAN 통합의 변형된 접근 방식을 제시한다."
+    },
+    {
+      "slug": "1253_MPFBench_A_Large_Scale_Dataset_for_SciML_of_Multi-Phase-Flow",
+      "relation": "application",
+      "reason": "MPF-Bench 대규모 다상유동 데이터셋을 활용한 신경 연산자 학습으로, 하이브리드 DeepONet 모델의 대규모 데이터 기반 훈련을 실증한다."
+    },
+    {
+      "slug": "1187_DPNO_A_Dual_Path_Architecture_For_Neural_Operator",
+      "relation": "extension",
+      "reason": "이중 경로 신경 연산자 아키텍처를 제시하여, 다상유동의 복잡한 동역학을 더욱 효율적으로 포착하는 구조적 개선 방향을 제안한다."
+    }
+  ],
+  "1222_Is_Disaggregation_possible_for_HPC_Cognitive_Simulation": [
+    {
+      "slug": "1323_Speeding_up_and_reducing_memory_usage_for_scientific_machine",
+      "relation": "alternative",
+      "reason": "HPC 과학 시뮬레이션 가속화를 위한 메모리 최적화 기법으로, 대리 모델 기반 인지 시뮬레이션의 계산 효율성을 다른 관점에서 개선한다."
+    },
+    {
+      "slug": "1201_Federated_scientific_machine_learning_for_approximating_func",
+      "relation": "extension",
+      "reason": "연합 학습을 통한 분산 SciML 모델 학습으로, 분리된 AI 가속기 환경에서 효율적인 신경 연산자 훈련을 가능하게 하는 기술을 제공한다."
+    },
+    {
+      "slug": "1189_Efficiently_training_SciML_models_with_derivative-informed_t",
+      "relation": "alternative",
+      "reason": "도함수 정보를 활용한 효율적인 SciML 모델 훈련으로, HPC 시뮬레이션에서 대리 모델의 학습 효율을 향상시키는 기법을 제시한다."
+    }
+  ],
+  "1225_Lattice-Boltzmann-Driven_Physics-Informed_Neural_Networks_fo": [
+    {
+      "slug": "1135_Amalgamation_of_Physics-Informed_Neural_Network_and_LBM_for",
+      "relation": "alternative",
+      "reason": "Lattice-Boltzmann 방정식과 물리정보신경망을 결합한 K-PINN으로, 격자 Boltzmann 방법의 물리 제약을 신경망 손실함수에 통합하는 유사한 관점을 보여준다."
+    },
+    {
+      "slug": "1230_Learning_Rarefied_Gas_Dynamics_with_Physics-Enforced_Neural",
+      "relation": "extension",
+      "reason": "물리 제약 조건이 포함된 DeepONet을 사용한 희박 기체 역학 모델링으로, BGK 완화 같은 운동론적 물리 제약을 신경 연산자에 통합하는 기법을 확장한다."
+    },
+    {
+      "slug": "1115_A_physics-informed_deep_learning_approach_for_solving_strong",
+      "relation": "alternative",
+      "reason": "강한 비선형성을 갖는 문제 해결을 위한 물리정보 딥러닝 접근으로, 액적 동역학 같은 복잡한 유동 문제에서 물리 제약 통합의 다양한 방식을 제시한다."
+    }
+  ],
+  "1226_Learning_Data-Efficient_and_Generalizable_Neural_Operators_v": [
+    {
+      "slug": "1278_Physics-Guided_Transformer_PGT_Physics-Aware_Attention_Mecha",
+      "relation": "extension",
+      "reason": "물리 인식 주의 메커니즘을 갖춘 변환기로, 기본 물리 지식의 명시적 통합을 통해 신경 연산자의 일반화 능력을 더욱 강화한다."
+    },
+    {
+      "slug": "1228_Learning_Physical_Models_that_Can_Respect_Conservation_Laws",
+      "relation": "alternative",
+      "reason": "보존 법칙을 만족하는 물리 모델 학습으로, 기본 물리 지식의 다른 형태인 보존 제약을 신경 연산자 프레임워크에 통합하는 방법을 보여준다."
+    },
+    {
+      "slug": "1289_PO-CKANPhysics_Informed_Deep_Operator_Kolmogorov_Arnold_Netw",
+      "relation": "extension",
+      "reason": "물리 정보 분할 페널티 Deep Operator를 제시하여, 기본 물리 지식 기반 신경 연산자의 구조적 설계를 더욱 정교하게 개선한다."
+    }
+  ],
+  "1228_Learning_Physical_Models_that_Can_Respect_Conservation_Laws": [
+    {
+      "slug": "1226_Learning_Data-Efficient_and_Generalizable_Neural_Operators_v",
+      "relation": "alternative",
+      "reason": "기본 물리 지식 통합 신경 연산자 학습으로, 보존 법칙을 만족하는 물리 모델과 유사하게 물리적 제약을 강하게 적용하는 다른 접근을 제시한다."
+    },
+    {
+      "slug": "1304_Revisiting_Conservativeness_in_Fluid_Dynamics_Failure_of_Non",
+      "relation": "counterpoint",
+      "reason": "유체 역학에서 보존성 위반을 분석하여, 신경 연산자 기반 모델이 보존 법칙을 제대로 만족하지 못하는 문제를 비판적으로 지적한다."
+    },
+    {
+      "slug": "1331_Tackling_multiphysics_problems_via_finite_element-guided_phy",
+      "relation": "extension",
+      "reason": "유한 요소법과 물리정보신경망을 결합하여, 보존 법칙을 존중하는 멀티피직스 문제 해결을 위한 하이브리드 접근을 제안한다."
+    }
+  ],
+  "1229_Learning_Plasma_Dynamics_and_Robust_Rampdown_Trajectories_wi": [
+    {
+      "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+      "relation": "alternative",
+      "reason": "부분적으로 관찰된 비선형 동역학 시스템 모델링으로, 토카막 플라즈마의 신경망 상태공간 모델과 유사한 제어-지향 동역학 학습을 다룬다."
+    },
+    {
+      "slug": "1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System",
+      "relation": "extension",
+      "reason": "쌍곡형 PDE-ODE 시스템의 신경 연산자 기반 강건한 안정화로, 플라즈마 동역학 제어의 불안정성 회피 궤적 설계와 유사한 제어 문제를 확장한다."
+    },
+    {
+      "slug": "1286_PINNs_for_Stochastic_Dynamics_Modeling_Brownian_Motion_via_V",
+      "relation": "alternative",
+      "reason": "확률적 동역학을 위한 물리정보신경망으로, 브라운 운동 모델링을 통해 플라즈마 동역학의 확률적 불확실성 정량화를 다루는 방법을 보여준다."
+    }
+  ],
+  "1230_Learning_Rarefied_Gas_Dynamics_with_Physics-Enforced_Neural": [
+    {
+      "slug": "1225_Lattice-Boltzmann-Driven_Physics-Informed_Neural_Networks_fo",
+      "relation": "alternative",
+      "reason": "격자 Boltzmann 운동론적 물리 제약을 신경망에 통합하는 유사한 접근으로, 희박 기체 역학에서 BGK 완화 같은 운동론적 모델을 신경 연산자에 포함시킨다."
+    },
+    {
+      "slug": "1115_A_physics-informed_deep_learning_approach_for_solving_strong",
+      "relation": "extension",
+      "reason": "강한 비선형성 문제 해결을 위한 물리정보 딥러닝으로, 희박 기체 역학의 복잡한 물리 제약을 신경 연산자 기반 모델에 통합하는 기법을 확장한다."
+    },
+    {
+      "slug": "1132_AI-Accelerated_Operator_Learning_Framework_for_Rarefied_Micr",
+      "relation": "application",
+      "reason": "희박 미세유동 문제 해결을 위한 AI 가속 연산자 학습 프레임워크로, 희박 기체 역학의 신경 연산자 기반 대리 모델 개발을 실증한다."
+    }
+  ],
+  "1241_Machine_Learning_and_Deep_Learning_Approaches_in_Thermal_Rem": [
+    {
+      "slug": "1283_Physiologically_Informed_Deep_Learning_A_Multi-Scale_Framewo",
+      "relation": "alternative",
+      "reason": "생리학적 제약을 통합한 딥러닝 프레임워크로, PBPK 약물동역학 모델링에서 생리 기반 물리 제약을 신경망에 통합하는 유사한 멀티스케일 접근을 보여준다."
+    },
+    {
+      "slug": "1104_A_Comparative_Analysis_of_Machine_Learning_Models_for_Climat",
+      "relation": "application",
+      "reason": "기후 변화 예측을 위한 머신러닝 모델 비교로, 열원격탐사 데이터 기반 물리정보 딥러닝이 환경 예측 문제에 적용되는 사례를 제시한다."
+    },
+    {
+      "slug": "1109_A_hybrid_bio-inspired_model_for_predicting_urban_air_polluti",
+      "relation": "application",
+      "reason": "도시 대기오염 예측을 위한 생물 영감 하이브리드 모델로, 제약 기반 딥러닝이 복잡한 환경 동역학 예측에 활용되는 실제 사례를 보여준다."
+    }
+  ],
+  "1242_Machine_Learning_for_Naval_Architecture_Ocean_and_Marine_Eng": [
+    {
+      "slug": "1262_Neural_Network-Enhanced_Disease_Spread_Dynamics_Over_Time_an",
+      "relation": "application",
+      "reason": "신경망을 이용한 시간 변화 질병 전파 모델링으로, 해양 공학의 동적 시스템과 유사하게 시계열 예측에 SciML 방법을 적용하는 다양한 분야를 제시한다."
+    },
+    {
+      "slug": "1148_Benchmarking_Scientific_Machine_Learning_Models_for_Air_Qual",
+      "relation": "application",
+      "reason": "공기질 예측을 위한 SciML 모델 벤치마킹으로, 해양-선박 공학의 여러 실제 예측 문제와 유사하게 다양한 머신러닝 모델의 성능을 비교한다."
+    },
+    {
+      "slug": "1150_Bridging_Physics_and_Data_in_Metal_Powder_Bed_Fusion_with_Sc",
+      "relation": "application",
+      "reason": "금속 분말 적층 제조의 SciML 기반 물리-데이터 결합으로, 해양 공학과 유사하게 복잡한 물리 현상을 효율적으로 모델링하는 산업 응용을 보여준다."
+    }
+  ],
+  "1246_Modeling_chaotic_Lorenz_ODE_System_using_Scientific_Machine": [
+    {
+      "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+      "relation": "alternative",
+      "reason": "NeuralODE와 Universal ODE 접근법 비교로, Lorenz 시스템 같은 혼돈적 ODE 모델링에서 다양한 SciML 방법의 성능을 평가한다."
+    },
+    {
+      "slug": "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear",
+      "relation": "foundation",
+      "reason": "Universal Differential Equation 프레임워크로, 신경 연산자와 물리 기반 모델을 결합한 혼돈 시스템 모델링의 이론적 기초를 제공한다."
+    },
+    {
+      "slug": "1157_Comparing_Physics-Informed_and_Neural_ODE_Approaches_for_Mod",
+      "relation": "alternative",
+      "reason": "물리정보신경망과 신경 ODE 접근법 비교로, 비선형 동역학 시스템 모델링에서 두 방법의 장단점을 상대 평가한다."
+    }
+  ],
+  "1250_Modern_Efficient_and_Differentiable_Transport_Equation_Model": [
+    {
+      "slug": "1180_Differentiable_Simulator_For_Dynamic__Stochastic_Optimal_Gas",
+      "relation": "alternative",
+      "reason": "JAX 기반 미분가능 수송 방정식 솔버로, 가스-전력 시스템 최적화와 유사하게 복잡한 PDE 제약 문제의 미분가능 프로그래밍 구현을 보여준다."
+    },
+    {
+      "slug": "1221_Introduction_to_optimization_methods_for_training_SciML_mode",
+      "relation": "extension",
+      "reason": "SciML 모델 최적화 훈련 방법론으로, 인구 균형 방정식 같은 복잡한 방정식의 미분가능 솔버 구축 시 효율적인 최적화 기법을 제시한다."
+    },
+    {
+      "slug": "1189_Efficiently_training_SciML_models_with_derivative-informed_t",
+      "relation": "alternative",
+      "reason": "도함수 정보를 활용한 효율적인 SciML 훈련으로, 미분가능 수송 방정식 모델의 학습에 자동미분을 활용하는 상보적 접근을 제공한다."
+    }
+  ],
+  "1252_Morphology-_Noise-_and_Resolution-Robust_Ultrasound_Elastici": [
+    {
+      "slug": "1194_Ensemble_models_outperform_single_model_uncertainties_and_pr",
+      "relation": "alternative",
+      "reason": "Fourier Neural Operator를 초음파 탄성 영상에 적용하여, 신경 연산자의 의료 영상 응용에서 노이즈와 해상도 강건성을 평가한다."
+    },
+    {
+      "slug": "1200_Fast_and_Generalizable_parameter-embedded_Neural_Operators_f",
+      "relation": "extension",
+      "reason": "매개변수 임베딩 신경 연산자로, 초음파 영상에서 다양한 병리적 조건 변화에 신경 연산자를 적응시키는 기법을 개선한다."
+    },
+    {
+      "slug": "1254_Multimodal_Neural_Operators_for_Real-Time_Biomechanical_Mode",
+      "relation": "application",
+      "reason": "다중양식 신경 연산자를 이용한 실시간 생역학 모델링으로, FNO 기반 초음파 탄성 영상이 의료 진단 응용에 활용되는 실제 사례를 보여준다."
+    }
+  ],
+  "1253_MPFBench_A_Large_Scale_Dataset_for_SciML_of_Multi-Phase-Flow": [
+    {
+      "slug": "1217_Hybrid_DeepONet_Surrogates_for_Multiphase_Flow_in_Porous_Med",
+      "relation": "application",
+      "reason": "MPF-Bench 대규모 다상유동 데이터셋으로, 다공성 매질의 다상유동 신경 연산자 모델 훈련을 위한 대규모 고품질 데이터를 제공한다."
+    },
+    {
+      "slug": "1216_Hybrid_DeepONet_Architectures_for_Porous_Media_Flow_Simulati",
+      "relation": "application",
+      "reason": "다상유동 시뮬레이션 데이터셋을 활용한 신경 연산자 학습으로, 하이브리드 DeepONet 대리 모델의 대규모 데이터 기반 훈련을 가능하게 한다."
+    },
+    {
+      "slug": "1339_Using_Deep_Operators_to_Create_Spatio-temporal_Surrogates_fo",
+      "relation": "extension",
+      "reason": "시공간 대리 모델을 위한 Deep Operator 활용으로, 다상유동 데이터셋을 기초로 복잡한 시공간 동역학 학습을 개선하는 신경 연산자 기법을 제시한다."
+    }
+  ],
+  "1259_MyCrunchGPT_A_chatGPT_assisted_framework_for_scientific_mach": [
+    {
+      "slug": "1309_SciML_Agents_Write_the_Solver_Not_the_Solution",
+      "relation": "alternative",
+      "reason": "SciML 에이전트가 솔버를 직접 작성하는 자동화 워크플로우로, ChatGPT 기반 프레임워크의 전체 자동화 접근을 다른 관점에서 구현한다."
+    },
+    {
+      "slug": "1131_AgenticSciML_Collaborative_Multi-Agent_Systems_for_Emergent",
+      "relation": "extension",
+      "reason": "협력형 다중 에이전트 시스템을 통한 창발적 SciML 탐색으로, ChatGPT 기반 자동화를 다중 AI 에이전트 협력으로 확장하는 방향을 제안한다."
+    },
+    {
+      "slug": "1145_Automated_Translation_and_Accelerated_Solving_of_Differentia",
+      "relation": "extension",
+      "reason": "미분방정식 자동 번역 및 해결 가속화로, SciML 문제 설정의 자동화를 더욱 체계적으로 구현하는 기법을 제시한다."
+    }
+  ],
+  "1262_Neural_Network-Enhanced_Disease_Spread_Dynamics_Over_Time_an": [
+    {
+      "slug": "1242_Machine_Learning_for_Naval_Architecture_Ocean_and_Marine_Eng",
+      "relation": "alternative",
+      "reason": "신경망 기반 시간 변화 질병 전파 동역학 모델로, 해양 공학의 다양한 시계열 예측과 유사하게 복잡한 동적 시스템을 신경망으로 모델링한다."
+    },
+    {
+      "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+      "relation": "extension",
+      "reason": "부분 관찰 비선형 동역학 모델링으로, 질병 전파의 시간 변화 매개변수 추정을 더욱 강화하는 상태 추정 기법을 제시한다."
+    },
+    {
+      "slug": "1272_Optimising_pandemic_response_through_vaccination_strategies",
+      "relation": "application",
+      "reason": "백신 접종 전략 최적화를 통한 팬데믹 대응으로, 신경망 기반 질병 동역학 모델을 실제 공중보건 정책 수립에 적용하는 방법을 보여준다."
+    }
+  ],
+  "1263_Neural_Operators_for_Power_Systems_A_Physics-Informed_Framew": [
+    {
+      "slug": "1279_Physics-informed_deep_operator_network_for_traffic_state_est",
+      "relation": "alternative",
+      "reason": "신경 연산자를 교통 상태 추정에 적용하여, Deep Operator Networks와 PI-DeepONets의 전력계통 예측 성능이 다른 동적 시스템 예측에도 적용됨을 보여준다."
+    },
+    {
+      "slug": "1281_Physics-Informed_Operator_Learning_for_Hemodynamic_Modeling",
+      "relation": "application",
+      "reason": "신경 연산자를 혈역학 모델링에 적용하여, 전력계통과 유사하게 복잡한 동적 시스템의 신경 연산자 기반 실시간 예측을 의료 응용에 확장한다."
+    },
+    {
+      "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+      "relation": "extension",
+      "reason": "물리정보 시간 적분 DeepONet으로 시간 차원 처리를 개선하여, 전력계통 동특성의 신경 연산자 예측 정확도를 더욱 향상시킨다."
+    }
+  ],
+  "1268_OkadaTorch_A_Differentiable_Programming_of_Okada_Model_to_Ca": [
+    {
+      "slug": "1211_Geometry_Matters_Benchmarking_Scientific_ML_Approaches_for_F",
+      "relation": "alternative",
+      "reason": "Okada 모델의 미분가능 프로그래밍으로 기하학적 매개변수의 효율적인 기울기 계산을 가능하게 하여, 기하학 처리의 중요성을 지진학 역문제에 입증한다."
+    },
+    {
+      "slug": "1180_Differentiable_Simulator_For_Dynamic__Stochastic_Optimal_Gas",
+      "relation": "extension",
+      "reason": "미분가능 프로그래밍의 지진학 응용으로, 가스-전력 시스템 최적화와 유사하게 자동미분을 활용한 복잡한 물리 시스템의 역문제 해결을 확장한다."
+    },
+    {
+      "slug": "1176_DeepONet-accelerated_Bayesian_inversion_for_moving_boundary",
+      "relation": "alternative",
+      "reason": "DeepONet 기반 베이지안 역문제 해결로, 미분가능 프로그래밍과 신경 연산자를 결합하여 불확실성 정량화를 포함한 역문제 해결을 제시한다."
+    }
+  ],
+  "1270_On_the_definition_and_importance_of_interpretability_in_scie": [
+    {
+      "slug": "1173_Deep_Learning_in_Geotechnical_Engineering_A_Critical_Assessm",
+      "relation": "counterpoint",
+      "reason": "SciML의 해석가능성을 명확히 정의하면서, 지반공학 문제에서 나타난 SciML 성능 한계가 해석가능성 부족과 구별되는 별도의 문제임을 지적한다."
+    },
+    {
+      "slug": "1215_How_to_Avoid_Trivial_Solutions_in_Physics-Informed_Neural_Ne",
+      "relation": "alternative",
+      "reason": "물리정보신경망에서 자명한 해를 피하는 방법으로, SciML 모델의 학습 품질 개선이 궁극적으로 해석가능한 물리 모델 도출을 가능하게 하는 기초를 제공한다."
+    },
+    {
+      "slug": "1240_LUMOS_Democratizing_SciML_Workflows_with_L0-Regularized_Lear",
+      "relation": "extension",
+      "reason": "L0 정규화 기반 희소 표현학습으로, SciML 모델의 진정한 해석가능성(기계적 이해)을 달성하기 위한 구조적 제약 기반 접근을 제시한다."
+    }
+  ],
+  "1272_Optimising_pandemic_response_through_vaccination_strategies": [
+    {
+      "slug": "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear",
+      "relation": "application",
+      "reason": "범유동미분방정식(UDE)을 이용한 동역학 모델링과 유사하게, 경제-역학 모델에 신경망을 통합하여 실제 시스템의 복잡한 동작을 포착하는 데이터 기반 접근법을 공유한다."
+    },
+    {
+      "slug": "1120_A_Scientific_Machine_Learning_Approach_for_Predicting_and_Fo",
+      "relation": "application",
+      "reason": "공중보건 시스템의 최적 제어 및 예측 문제에 과학머신러닝을 적용하는 사례로, 동적 시스템의 제어 목표 달성을 위한 신경망 기반 의사결정 도구로서의 역할이 유사하다."
+    },
+    {
+      "slug": "1231_Learning_to_Control_PDEs_with_Differentiable_Predictive_Cont",
+      "relation": "application",
+      "reason": "PDE 제약 최적제어 문제에서 신경 연산자를 활용하여 정책 최적화를 수행하는 기법이 백신 접종 전략의 최적화와 같은 맥락의 제어 문제 해결에 적용된다."
+    }
+  ],
+  "1276_Performance_of_Neural_and_Polynomial_Operator_Surrogates": [
+    {
+      "slug": "1339_Using_Deep_Operators_to_Create_Spatio-temporal_Surrogates_fo",
+      "relation": "alternative",
+      "reason": "신경 연산자 서로게이트 모델로 3D 유동 문제의 시공간 응답을 예측하는 목표가 유사하지만, FExD를 사용한 구조 동역학 시스템 대신 3D 기하학 인코딩 기법의 효과를 체계적으로 비교한다."
+    },
+    {
+      "slug": "1112_A_Multi-Scale_ResNet-augmented_Fourier_Neural_Operator_Frame",
+      "relation": "extension",
+      "reason": "신경 연산자의 성능을 향상시키기 위해 다중스케일 보조 구조를 도입하는 프레임워크로, 기하학 인코딩과 도함수 제약 조건의 효과를 일반화하는 방법론을 제공한다."
+    },
+    {
+      "slug": "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust",
+      "relation": "alternative",
+      "reason": "3D 산업 응용에서 신경 연산자의 성능을 종합적으로 비교하는 연구로, 서로 다른 신경 연산자 아키텍처의 장단점을 체계적으로 평가한다."
+    },
+    {
+      "slug": "1102_3D_Neural_Operator-Based_Flow_Surrogates_around_3D_geometrie",
+      "relation": "application",
+      "reason": "3D 기하학 주변의 유동 문제에 신경 연산자 서로게이트를 적용하는 구체적인 사례로, 기하학 인코딩 전략의 실제 효용성을 입증한다."
+    }
+  ],
+  "1283_Physiologically_Informed_Deep_Learning_A_Multi-Scale_Framewo": [
+    {
+      "slug": "1306_Robust_Parameter_and_State_Estimation_in_Multiscale_Neuronal",
+      "relation": "alternative",
+      "reason": "다중스케일 생물물리학 시스템에서 파라미터와 상태를 동시에 추정하는 문제를 PINN으로 해결하는 방식이, 생리학 모델링의 매개변수 식별 문제와 동일한 도메인의 다른 접근법을 제시한다."
+    },
+    {
+      "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+      "relation": "extension",
+      "reason": "시간 통합 신경 연산자(PI-DeepONet)로 혈역학 모델링의 계산 효율성을 향상시키는 기법이, 약물동역학 PBPK 모델의 계산 비용 문제 해결에 적용 가능하다."
+    },
+    {
+      "slug": "1122_A_Unified_Multiscale_Auxiliary_PINN_Framework_for_Generalize",
+      "relation": "application",
+      "reason": "다중스케일 PINN 프레임워크를 일반화된 설정에서 다양한 물리 시스템에 적용하는 방법론으로, PBPK 모델링의 종간 외삽 문제 해결에 유용할 수 있다."
+    },
+    {
+      "slug": "1294_Push_Concurrent_Probabilistic_Programming_for_Bayesian_Deep",
+      "relation": "extension",
+      "reason": "베이지안 심층학습 확률 프로그래밍 라이브러리가 불확실성 정량화를 포함한 약물동역학 모델의 파라미터 추정 문제에 적용될 수 있는 통계적 기반을 제공한다."
+    }
+  ],
+  "1286_PINNs_for_Stochastic_Dynamics_Modeling_Brownian_Motion_via_V": [
+    {
+      "slug": "1304_Revisiting_Conservativeness_in_Fluid_Dynamics_Failure_of_Non",
+      "relation": "counterpoint",
+      "reason": "물리 보존 법칙을 PINN에 명시적으로 포함하는 접근법이, 확률 보존 법칙을 다중 손실함수로 구현하는 본 논문의 방식과 다른 제약 조건 통합 전략을 제시한다."
+    },
+    {
+      "slug": "1228_Learning_Physical_Models_that_Can_Respect_Conservation_Laws",
+      "relation": "extension",
+      "reason": "물리 제약 조건을 PINN에 통합하여 보존 법칙을 만족하는 신경망 모델을 학습하는 일반적 프레임워크로, 확률 보존을 위한 구체적 손실함수 설계를 포함한다."
+    },
+    {
+      "slug": "1182_Diffusion_models_with_physics-guided_inference_for_solving_p",
+      "relation": "alternative",
+      "reason": "확산 모델을 물리 제약 조건으로 유도하여 PDE 문제를 해결하는 방식이, Verlet 적분을 통한 고충실도 데이터 생성과 함께 확률과정 모델링의 다른 생성 모델 접근법을 제시한다."
+    },
+    {
+      "slug": "1126_A_Vorticity-Enhanced_Physics-Informed_Neural_Network_with_Lo",
+      "relation": "extension",
+      "reason": "와류 강화 PINN이 유동 문제의 물리 제약을 개선하는 기법으로, 확률과정의 물리적 일관성 강화에 적용 가능한 손실함수 설계 원리를 제공한다."
+    }
+  ],
+  "1291_Position_Optimization_in_SciML_Should_Employ_the_Function_Sp": [
+    {
+      "slug": "1309_SciML_Agents_Write_the_Solver_Not_the_Solution",
+      "relation": "foundation",
+      "reason": "SciML 최적화의 함수공간 기하학 관점이 자연언어 ODE 설명으로부터 수치해석 솔버 코드를 생성하는 SciML Agent의 이론적 기초를 제공한다."
+    },
+    {
+      "slug": "1221_Introduction_to_optimization_methods_for_training_SciML_mode",
+      "relation": "extension",
+      "reason": "SciML 모델 학습을 위한 최적화 방법론의 실제 구현 가이드로, 함수공간 기하학 원리를 실무 최적화 알고리즘에 어떻게 적용할 수 있는지를 상세히 설명한다."
+    },
+    {
+      "slug": "1273_Optimizing_the_Optimizer_for_Physics-Informed_Neural_Network",
+      "relation": "alternative",
+      "reason": "PINN 최적화에서 다른 옵티마이저 선택 전략을 검토하는 연구로, 함수공간 기하학 관점의 먼저 최적화 후 이산화 패러다임과 대비되는 기존 최적화 접근법의 한계를 드러낸다."
+    },
+    {
+      "slug": "1258_Muon_with_Spectral_Guidance_Efficient_Optimization_for_Scien",
+      "relation": "extension",
+      "reason": "날씨 에뮬레이션과 같은 연속 신경망 스케일링 법칙에서 함수공간 기하학의 원리를 실제 적용하여, 무한차원 최적화 관점의 실질적 효과를 검증한다."
+    }
+  ],
+  "1294_Push_Concurrent_Probabilistic_Programming_for_Bayesian_Deep": [
+    {
+      "slug": "1306_Robust_Parameter_and_State_Estimation_in_Multiscale_Neuronal",
+      "relation": "extension",
+      "reason": "베이지안 심층학습의 확률 프로그래밍 접근법이 신경계 시스템의 파라미터 불확실성 정량화에 직접 적용되어, PINN 기반 상태 추정의 신뢰성을 높일 수 있다."
+    },
+    {
+      "slug": "1341_Using_Uncertainty_Quantification_to_Characterize_and_Improve",
+      "relation": "application",
+      "reason": "불확실성 정량화 기법을 신경 연산자 기반 서로게이트 모델의 신뢰성 평가에 적용하여, 과학머신러닝의 실제 응용에서 예측의 신뢰도를 정량화한다."
+    },
+    {
+      "slug": "1172_Deep_learning_driven_uncertainty_quantification_analysis_for",
+      "relation": "extension",
+      "reason": "심층학습의 불확실성을 이론적으로 분석하는 연구로, Push 라이브러리의 입자 추상화 기반 베이지안 추론에 깊이 있는 통계적 기초를 제공한다."
+    },
+    {
+      "slug": "1185_Distribution-Free_Uncertainty-Aware_Virtual_Sensing_via_Conf",
+      "relation": "alternative",
+      "reason": "분포 자유(distribution-free) 불확실성 정량화 방식이 확률 프로그래밍 기반 베이지안 접근과 다른 관점의 신뢰도 평가를 제시하여, Push와 상호보완적인 불확실성 정량화 옵션을 제공한다."
+    }
+  ],
+  "1299_Real-time_control_of_multiphase_processes_with_learned_opera": [
+    {
+      "slug": "1231_Learning_to_Control_PDEs_with_Differentiable_Predictive_Cont",
+      "relation": "application",
+      "reason": "신경 연산자 기반 학습 서로게이트를 실시간 제어 문제에 적용하는 구체적 사례로, 신경 연산자의 계산 효율성을 제어 시스템에서 활용하는 실제 성공 사례를 보여준다."
+    },
+    {
+      "slug": "1217_Hybrid_DeepONet_Surrogates_for_Multiphase_Flow_in_Porous_Med",
+      "relation": "alternative",
+      "reason": "다상 유동 문제에서 DeepONet 기반 하이브리드 서로게이트 모델을 제시하는 연구로, FNO를 사용한 실시간 MPC와 다른 신경 연산자 아키텍처의 제어 성능을 비교한다."
+    },
+    {
+      "slug": "1287_PINNs_in_PDE_Constrained_Optimal_Control_Problems_Direct_vs",
+      "relation": "application",
+      "reason": "PDE 제약 최적제어에서 신경 연산자를 이용한 모델 예측 제어의 구현 전략으로, 다상 흐름 제어와 같은 복잡한 PDE 시스템의 실시간 제어 가능성을 실증한다."
+    },
+    {
+      "slug": "1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System",
+      "relation": "extension",
+      "reason": "신경 연산자 기반 시공간 제어 시스템의 일반적 프레임워크로, FNO의 실시간 제어 성능을 다양한 PDE 시스템으로 확장 가능하게 한다."
+    }
+  ],
+  "1302_ReservoirComputingjl_An_Efficient_and_Modular_Library_for_Re": [
+    {
+      "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+      "relation": "application",
+      "reason": "저수지 컴퓨팅의 모듈식 Julia 라이브러리 구현으로, 상미분방정식 풀이에서 신경 ODE와 범유동 ODE의 성능 비교 연구에 적용 가능한 계산 도구를 제공한다."
+    },
+    {
+      "slug": "1128_Adaptive_tumor_growth_forecasting_via_neural__universal_ODEs",
+      "relation": "application",
+      "reason": "저수지 컴퓨팅이 종양 성장 예측 문제에서 신경 ODE 방식과 경쟁력 있는 대안으로, ReservoirComputing.jl을 통해 실제 생물의학 응용에 구현될 수 있음을 보여준다."
+    },
+    {
+      "slug": "1157_Comparing_Physics-Informed_and_Neural_ODE_Approaches_for_Mod",
+      "relation": "alternative",
+      "reason": "PINN과 신경 ODE의 성능을 비교하는 연구에서 저수지 컴퓨팅이 또 다른 경쟁 대상이 될 수 있으며, ReservoirComputing.jl은 이러한 비교 연구를 위한 효율적인 구현 플랫폼을 제공한다."
+    },
+    {
+      "slug": "1121_A_Study_of_Universal_ODE_Approaches_to_Predicting_Soil_Organ",
+      "relation": "application",
+      "reason": "토양 유기물 역학 예측에서 범유동 ODE 접근법과 비교할 때, 저수지 컴퓨팅은 계산 효율성과 모듈성에서 우월한 대안이 될 수 있다."
+    }
+  ],
+  "1304_Revisiting_Conservativeness_in_Fluid_Dynamics_Failure_of_Non": [
+    {
+      "slug": "1228_Learning_Physical_Models_that_Can_Respect_Conservation_Laws",
+      "relation": "counterpoint",
+      "reason": "물리 보존 법칙을 PINN에 통합하는 일반적 방법론이, 비보존형 PDE에서의 특정 문제(비물리적 충격파 속도)와 이를 해결하는 PI-PINN의 경로적분 이론 기반 전략을 대비시킨다."
+    },
+    {
+      "slug": "1141_Are_Deep_Learning_Based_Hybrid_PDE_Solvers_Reliable_Why_Trai",
+      "relation": "counterpoint",
+      "reason": "하이브리드 PDE 솔버의 신뢰성 문제를 비판적으로 검토하는 연구로, PINN이 실제 물리를 학습하지 못하는 구조적 한계를 분석하며, PI-PINN의 물리 기반 수정이 필요함을 강조한다."
+    },
+    {
+      "slug": "1115_A_physics-informed_deep_learning_approach_for_solving_strong",
+      "relation": "extension",
+      "reason": "강한 비선형성을 가진 PDE 문제에서 물리정보신경망의 효과를 다루는 연구로, 비보존형 공식화의 한계를 극복하기 위한 물리 기반 PINN 설계 원리를 일반화한다."
+    },
+    {
+      "slug": "1331_Tackling_multiphysics_problems_via_finite_element-guided_phy",
+      "relation": "extension",
+      "reason": "유한요소법과 PINN을 결합한 다중물리 문제 해결 프레임워크로, 비보존형 PDE의 정확한 수치해석을 위해 구조 보존 스킴과 신경망을 통합하는 방법론을 제시한다."
+    }
+  ],
+  "1306_Robust_Parameter_and_State_Estimation_in_Multiscale_Neuronal": [
+    {
+      "slug": "1283_Physiologically_Informed_Deep_Learning_A_Multi-Scale_Framewo",
+      "relation": "alternative",
+      "reason": "다중스케일 생물물리학 시스템에서 PINN을 사용한 파라미터와 상태 동시 추정이, 약물동역학 모델의 종간 외삽과 파라미터 식별 문제에 적용 가능한 신경망 기반 접근법을 제시한다."
+    },
+    {
+      "slug": "1176_DeepONet-accelerated_Bayesian_inversion_for_moving_boundary",
+      "relation": "extension",
+      "reason": "DeepONet 기반 베이지안 역산(Bayesian inversion)이 이동 경계 역문제에 적용되는 사례로, PINN을 통한 상태 추정의 불확실성 정량화 프레임워크를 확장한다."
+    },
+    {
+      "slug": "1147_Bayesian_Physics_Informed_Neural_Networks_for_Reliable_Trans",
+      "relation": "application",
+      "reason": "베이지안 PINN을 신뢰성 있는 전송 시스템 모델링에 적용하는 사례로, 신경 시스템의 파라미터 불확실성 정량화와 유사한 확률적 접근의 중요성을 강조한다."
+    },
+    {
+      "slug": "1294_Push_Concurrent_Probabilistic_Programming_for_Bayesian_Deep",
+      "relation": "extension",
+      "reason": "확률 프로그래밍 라이브러리(Push)를 사용한 베이지안 신경망이 신경계 시스템의 노이즈가 있는 부분 관측 데이터로부터의 파라미터 추정을 보다 견고하게 만들 수 있다."
+    }
+  ],
+  "1309_SciML_Agents_Write_the_Solver_Not_the_Solution": [
+    {
+      "slug": "1291_Position_Optimization_in_SciML_Should_Employ_the_Function_Sp",
+      "relation": "foundation",
+      "reason": "SciML 최적화의 함수공간 기하학 원리가 자연언어 설명으로부터 최적의 수치해석 솔버를 생성하는 SciML Agent의 이론적 기초를 제공한다."
+    },
+    {
+      "slug": "1145_Automated_Translation_and_Accelerated_Solving_of_Differentia",
+      "relation": "alternative",
+      "reason": "자동 미분방정식 변환과 빠른 해결을 위한 다른 에이전트 기반 접근법으로, LLM을 활용한 솔버 코드 생성과 동적 시스템 검색 기법의 차이점을 비교한다."
+    },
+    {
+      "slug": "1131_AgenticSciML_Collaborative_Multi-Agent_Systems_for_Emergent",
+      "relation": "extension",
+      "reason": "다중 에이전트 협업 시스템을 SciML 문제에 적용하는 프레임워크로, SciML Agent의 단일 에이전트 기반 솔버 생성을 여러 에이전트의 협력으로 확장 가능하게 한다."
+    },
+    {
+      "slug": "1143_ATHENA_Agentic_Team_for_Hierarchical_Evolutionary_Numerical",
+      "relation": "alternative",
+      "reason": "계층적 진화 수치 에이전트(ATHENA)가 미분방정식 문제를 자동으로 해결하는 다른 에이전트 기반 접근법으로, LLM 기반 솔버 코드 생성과 달리 진화 알고리즘을 활용한다."
+    }
+  ],
+  "1323_Speeding_up_and_reducing_memory_usage_for_scientific_machine": [
+    {
+      "slug": "1189_Efficiently_training_SciML_models_with_derivative-informed_t",
+      "relation": "extension",
+      "reason": "SciML 모델 학습에서 혼합 정밀도(mixed precision)를 통한 계산 효율성 개선이, 도함수 정보를 활용한 효율적 훈련 방법과 결합되어 전반적인 SciML 워크플로우의 성능을 극대화할 수 있다."
+    },
+    {
+      "slug": "1221_Introduction_to_optimization_methods_for_training_SciML_mode",
+      "relation": "application",
+      "reason": "SciML 모델 최적화의 실제 구현에서 혼합 정밀도 기법이 메모리와 계산 시간을 크게 절감하는 실질적 방법으로, 대규모 SciML 문제의 훈련 가능성을 높인다."
+    },
+    {
+      "slug": "1245_Model_Balancing_Helps_Low-data_Training_and_Fine-tuning",
+      "relation": "application",
+      "reason": "저데이터 환경에서의 미세조정(fine-tuning) 문제를 해결하는 모델 균형 기법이 혼합 정밀도와 결합되어, 더욱 효율적인 SciML 모델 학습을 가능하게 한다."
+    },
+    {
+      "slug": "1201_Federated_scientific_machine_learning_for_approximating_func",
+      "relation": "application",
+      "reason": "연합 과학머신러닝(Federated SciML)에서 여러 디바이스에 걸친 분산 학습이 혼합 정밀도 기법으로 통신 오버헤드를 감소시켜 효율성을 높일 수 있다."
+    }
+  ],
+  "1326_SuperBench_A_Super-Resolution_Benchmark_Dataset_for_Scientif": [
+    {
+      "slug": "1336_Uni-Flow_a_unified_autoregressive-diffusion_model_for_comple",
+      "relation": "application",
+      "reason": "초해상도 벤치마크 데이터셋이 자기회귀-확산 통합 모델(Uni-Flow)의 성능 평가에 직접 활용되어, 복잡한 다중스케일 유동의 고해상도 복원 능력을 검증한다."
+    },
+    {
+      "slug": "1102_3D_Neural_Operator-Based_Flow_Surrogates_around_3D_geometrie",
+      "relation": "application",
+      "reason": "3D 기하학 주변 유동 예측의 신경 연산자 성능을 체계적으로 평가하기 위해 SuperBench의 초해상도 벤치마크가 활용될 수 있어, 신경 연산자 서로게이트 모델의 검증 플랫폼이 된다."
+    },
+    {
+      "slug": "1166_Data-Efficient_Inference_of_Neural_Fluid_Fields_via_SciML_Fo",
+      "relation": "application",
+      "reason": "제한된 데이터 환경에서 신경 유동 필드를 효율적으로 추론하는 연구에서 SuperBench의 고해상도 데이터셋이 모델 일반화 능력을 평가하기 위한 표준 벤치마크를 제공한다."
+    },
+    {
+      "slug": "1250_Modern_Efficient_and_Differentiable_Transport_Equation_Model",
+      "relation": "application",
+      "reason": "현대적이고 효율적인 수송 방정식 모델의 성능을 평가할 때, 다양한 물리 시스템의 고해상도 초해상도 데이터셋(SuperBench)이 모델의 일반화 능력 검증에 필수적이다."
+    }
+  ],
+  "1330_Symbolic-Numeric_Integration_of_Univariate_Expressions_based": [
+    {
+      "slug": "1261_Neural_Network_Solutions_for_First-Order_Differential_Equati",
+      "relation": "extension",
+      "reason": "1계 상미분방정식의 물리정보신경망 해법에서 심볼릭-수치 혼합 방식의 적분 기법이 추가되면, 신경망이 포착한 동역학의 해석적 형태를 더 명확히 도출할 수 있다."
+    },
+    {
+      "slug": "1330_Symbolic-Numeric_Integration_of_Univariate_Expressions_based",
+      "relation": "foundation",
+      "reason": "심볼릭 회귀(SINDy) 기반의 희소 적분 방법이 신경망 해법과 결합되어, 과학머신러닝에서 해석 가능한 수학 형태의 방정식을 발견하는 기초를 제공한다."
+    },
+    {
+      "slug": "1181_Differential_elimination_for_dynamical_models_via_projection",
+      "relation": "extension",
+      "reason": "동역학 모델의 미분 소거(differential elimination) 기법이 심볼릭-수치 적분과 결합되어, 복잡한 ODE 시스템의 더욱 간단한 형태로의 축약을 가능하게 한다."
+    },
+    {
+      "slug": "1196_Equation_identification_for_fluid_flows_via_physics-informed",
+      "relation": "application",
+      "reason": "유동 방정식 식별에서 물리정보신경망으로 PDE의 형태를 학습한 후, 심볼릭-수치 기법을 통해 발견된 방정식의 정확한 수학적 표현을 도출할 수 있다."
+    }
+  ],
+  "1336_Uni-Flow_a_unified_autoregressive-diffusion_model_for_comple": [
+    {
+      "slug": "1326_SuperBench_A_Super-Resolution_Benchmark_Dataset_for_Scientif",
+      "relation": "extension",
+      "reason": "자기회귀-확산 통합 모델이 SuperBench의 초해상도 벤치마크 데이터에서 검증되어, 다중스케일 유동의 고해상도 복원 성능을 체계적으로 평가할 수 있다."
+    },
+    {
+      "slug": "1188_Effective_Latent_Differential_Equation_Models_via_Attention",
+      "relation": "alternative",
+      "reason": "주의 메커니즘 기반 잠재 미분방정식 모델이 시간 역학을 모델링하는 다른 접근법으로, Uni-Flow의 자기회귀 부분과 보완적인 신경망 기반 시간 진화 모델을 제시한다."
+    },
+    {
+      "slug": "1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv",
+      "relation": "extension",
+      "reason": "주의 기반 시공간 신경 연산자가 Uni-Flow의 공간 정제 부분을 강화하여, 복잡한 다중스케일 구조를 더욱 정확하게 포착할 수 있게 한다."
+    },
+    {
+      "slug": "1205_Fourier_Neural_Operators_for_Non-Markovian_ProcessesApproxim",
+      "relation": "application",
+      "reason": "비마르코프 프로세스를 위한 푸리에 신경 연산자가 Uni-Flow의 저해상도 잠재 역학 학습에 적용되어, 장기 시간 의존성을 더 잘 포착할 수 있다."
+    }
+  ],
+  "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear": [
+    {
+      "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+      "relation": "alternative",
+      "reason": "범유동미분방정식(UDE)을 사용한 배터리 동역학 학습이 신경 ODE와 PINN의 성능을 비교하는 연구의 구체적 응용 사례로, 스마트그리드 시스템에서의 실제 효과를 검증한다."
+    },
+    {
+      "slug": "1121_A_Study_of_Universal_ODE_Approaches_to_Predicting_Soil_Organ",
+      "relation": "application",
+      "reason": "토양 유기물 역학 예측에서 범유동 ODE 접근법이 스마트그리드의 배터리 동역학 예측과 유사한 문제에 적용되어, 물리 방정식과 신경망 잔차 항의 결합이 다양한 환경 동역학 문제에 유효함을 보여준다."
+    },
+    {
+      "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+      "relation": "application",
+      "reason": "부분 관측 비선형 동역학 시스템의 모델링과 제어에서 범유동 ODE가 숨겨진 상태변수를 신경망으로 자동으로 학습하는 방식으로, 배터리 동역학의 불완전한 관측 문제 해결에 적용된다."
+    },
+    {
+      "slug": "1318_Semi-Explicit_Neural_DAEs_Learning_Long-Horizon_Dynamical_Sy",
+      "relation": "extension",
+      "reason": "준명시적 신경 미분-대수 방정식(semi-explicit neural DAE)이 범유동 ODE의 물리 제약을 더욱 강화하여, 대수 제약을 포함하는 복잡한 배터리 동역학을 모델링할 수 있게 한다."
+    }
+  ],
+  "1339_Using_Deep_Operators_to_Create_Spatio-temporal_Surrogates_fo": [
+    {
+      "slug": "1276_Performance_of_Neural_and_Polynomial_Operator_Surrogates",
+      "relation": "alternative",
+      "reason": "전체 필드 확장 DeepONet(FExD)이 3D 구조 동역학 문제의 시공간 서로게이트를 만드는 방식으로, 3D 유동 예측의 신경 연산자 서로게이트 모델과 비슷한 기하학 인코딩 도전을 다룬다."
+    },
+    {
+      "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+      "relation": "application",
+      "reason": "시간 통합 신경 연산자가 구조 동역학의 시공간 응답 예측을 더욱 효율적으로 수행하여, FExD의 계산 성능을 개선할 수 있는 대안적 신경 연산자 설계를 제시한다."
+    },
+    {
+      "slug": "1287_PINNs_in_PDE_Constrained_Optimal_Control_Problems_Direct_vs",
+      "relation": "application",
+      "reason": "PDE 제약 최적제어에서 신경 연산자 기반 서로게이트를 활용하는 방법론으로, 구조 동역학 시스템의 시공간 응답 서로게이트가 진동 제어 또는 설계 최적화 문제에 직접 응용된다."
+    },
+    {
+      "slug": "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear",
+      "relation": "extension",
+      "reason": "범유동미분방정식을 통해 동역학 시스템의 신경망 기반 모델링이 배터리 동역학에서 구조 동역학으로 확장되어, 더 광범위한 엔지니어링 시스템의 시공간 응답을 정확히 예측할 수 있다."
+    }
+  ],
+  "1346_What_You_See_is_Not_What_You_Get_Neural_Partial_Differential": [
+    {
+      "slug": "1141_Are_Deep_Learning_Based_Hybrid_PDE_Solvers_Reliable_Why_Trai",
+      "relation": "counterpoint",
+      "reason": "하이브리드 PDE 솔버의 신뢰성을 비판적으로 분석하는 연구들과 함께, NeuralPDE가 truncation error를 학습하는 문제를 수학적으로 증명하여 신경 PDE 솔버의 근본적 한계를 드러낸다."
+    },
+    {
+      "slug": "1304_Revisiting_Conservativeness_in_Fluid_Dynamics_Failure_of_Non",
+      "relation": "counterpoint",
+      "reason": "비보존형 PDE의 비물리적 충격파 속도 문제와 유사하게, NeuralPDE 역시 수치 근사의 오류를 학습하는 문제를 가지므로, 물리 기반 PINN 설계의 필요성을 강조한다."
+    },
+    {
+      "slug": "1228_Learning_Physical_Models_that_Can_Respect_Conservation_Laws",
+      "relation": "counterpoint",
+      "reason": "물리 보존 법칙을 PINN에 통합하는 방법론이 NeuralPDE의 한계를 극복하기 위한 핵심 전략으로, 수치 오류 대신 실제 물리 방정식을 학습하도록 신경망을 강제한다."
+    },
+    {
+      "slug": "1346_What_You_See_is_Not_What_You_Get_Neural_Partial_Differential",
+      "relation": "foundation",
+      "reason": "NeuralPDE가 truncation error artifact를 학습한다는 발견이 이후 PINN 설계 개선의 동기가 되어, 더욱 물리적으로 정확한 신경 PDE 솔버 개발을 추진하는 기반이 된다."
+    }
+  ],
+  "1347_Zeroth-Order_SciML_Non-intrusive_Integration_of_Scientific_S": [
+    {
+      "slug": "1309_SciML_Agents_Write_the_Solver_Not_the_Solution",
+      "relation": "extension",
+      "reason": "영차 최적화(ZOO) 기반 그래디언트 프리 훈련이 자동 미분 없이도 블랙박스 시뮬레이터를 신경망과 통합 가능하게 하여, SciML Agent의 솔버 코드 생성 프로세스에서 미분 불가능한 과학 소프트웨어 활용을 지원한다."
+    },
+    {
+      "slug": "1119_A_Robust_Scientific_Machine_Learning_for_Optimization_A_Nove",
+      "relation": "application",
+      "reason": "과학머신러닝 최적화 문제에서 미분 불가능한 물리 시뮬레이터를 직접 학습 루프에 포함시키는 실용적 방법으로, 복잡한 엔지니어링 시스템의 최적화에 그래디언트 기반 방법의 한계를 극복한다."
+    },
+    {
+      "slug": "1347_Zeroth-Order_SciML_Non-intrusive_Integration_of_Scientific_S",
+      "relation": "foundation",
+      "reason": "영차 최적화의 그래디언트 프리 학습 원리가 비미분 가능한 지식원을 SciML 프레임워크에 통합하는 일반적 기초를 제공한다."
+    },
+    {
+      "slug": "1180_Differentiable_Simulator_For_Dynamic__Stochastic_Optimal_Gas",
+      "relation": "application",
+      "reason": "동적 및 확률적 최적 게임 이론 문제에서 블랙박스 시뮬레이터를 포함한 복잡한 의사결정을 모델링할 때, 영차 최적화 기반 그래디언트 프리 방식이 필수적인 도구가 된다."
+    }
+  ],
+  "1167_Data-efficient_operator_learning_for_solving_high_Mach_numbe": [
+    {
+      "slug": "1226_Learning_Data-Efficient_and_Generalizable_Neural_Operators_v",
+      "relation": "extension",
+      "reason": "신경 기반 함수(NBF)를 통한 데이터 효율적 연산자 학습이 고마하 유동과 같은 복잡한 문제에서 더 나은 일반화 능력을 제공하는 설계 원리로, DeepONet과 같은 다른 신경 연산자의 성능 개선에 활용될 수 있다."
+    },
+    {
+      "slug": "1200_Fast_and_Generalizable_parameter-embedded_Neural_Operators_f",
+      "relation": "alternative",
+      "reason": "매개변수 임베딩 신경 연산자가 고마하 유동과 같이 매개변수가 많은 문제에서 빠르고 일반화 가능한 대안으로, NBF 방식과 다른 매개변수 포함 전략을 제시한다."
+    },
+    {
+      "slug": "1168_Data-Efficient_Time-Dependent_PDE_Surrogates_Graph_Neural_Si",
+      "relation": "application",
+      "reason": "시간 의존 PDE 문제를 그래프 신경 서로게이트로 효율적으로 학습하는 방법이 고마하 유동 문제에도 적용될 수 있어, 제한된 데이터 환경에서 복잡한 유동 문제의 해결을 가능하게 한다."
+    },
+    {
+      "slug": "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust",
+      "relation": "application",
+      "reason": "3D 산업 응용에서 신경 연산자들의 종합적 성능 비교에서, 데이터 효율적인 NBF 방식의 우월성이 고마하 유동 같은 도전적 문제에서도 입증될 수 있다."
+    }
+  ],
+  "1261_Neural_Network_Solutions_for_First-Order_Differential_Equati": [
+    {
+      "slug": "1330_Symbolic-Numeric_Integration_of_Univariate_Expressions_based",
+      "relation": "extension",
+      "reason": "1계 상미분방정식의 PINN 해법에 심볼릭-수치 혼합 적분 기법을 추가하면, 신경망이 학습한 동역학 해의 명시적 수학 형태를 도출할 수 있다."
+    },
+    {
+      "slug": "1286_PINNs_for_Stochastic_Dynamics_Modeling_Brownian_Motion_via_V",
+      "relation": "application",
+      "reason": "확률 과정(브라운 운동) 모델링의 1계 확률 미분방정식을 PINN으로 풀이하는 구체적 응용이, 물리 제약 조건(확률 보존) 통합의 중요성을 강조한다."
+    },
+    {
+      "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+      "relation": "alternative",
+      "reason": "1계 ODE를 푸는 PINN 방식이 신경 ODE와 범유동 ODE의 성능 비교 기준점이 되어, 각 방법론의 장단점을 평가하기 위한 표준 문제를 제공한다."
+    },
+    {
+      "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+      "relation": "application",
+      "reason": "시간 통합 신경 연산자가 1계 ODE 시스템을 포함한 더 복잡한 상미분방정식 문제의 효율적 해법으로, PINN의 계산 비용을 개선할 수 있는 대안이 된다."
+    }
+  ],
+  "1292_Possibility_Theory_Quantification_in_Human_Capital_Managemen": [
+    {
+      "slug": "1272_Optimising_pandemic_response_through_vaccination_strategies",
+      "relation": "application",
+      "reason": "편미분방정식을 활용한 과학머신러닝의 인적자본관리 적용이 팬데믹 대응 의사결정 문제와 유사하게 불확실한 환경에서의 복잡한 시스템 동역학을 모델링하는 데이터 기반 접근법을 제시한다."
+    },
+    {
+      "slug": "1120_A_Scientific_Machine_Learning_Approach_for_Predicting_and_Fo",
+      "relation": "alternative",
+      "reason": "PDE 기반 비정상 환경 모델링이 신경 ODE와 범유동 ODE 접근법과 다른 관점에서 동적 시스템의 공변량 구조 변화를 포착하는 수학적 프레임워크를 제공한다."
+    },
+    {
+      "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+      "relation": "application",
+      "reason": "시간 변동 공변량을 포함한 비선형 동역학 시스템 모델링에서 PDE 기반 접근법이 인적자본관리의 복잡한 시간 의존적 구조를 효과적으로 표현한다."
+    },
+    {
+      "slug": "1338_Universal_Differential_Equations_for_Scientific_Machine_Lear",
+      "relation": "alternative",
+      "reason": "범유동미분방정식으로 배터리 동역학을 모델링하는 것과 유사하게, PDE 기반 SciML이 인사 활동의 동역학을 모델링하여 두 영역에서 물리 방정식과 신경망 잔차 항의 결합 효과를 입증한다."
+    }
+  ]
+}

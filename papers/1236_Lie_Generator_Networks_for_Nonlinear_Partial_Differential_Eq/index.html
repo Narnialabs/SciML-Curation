@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Lie Generator Networks for Nonlinear Partial Differential Equations</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/font-kopub/1.0/kopubdotum.css">
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]}};</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'KoPub Dotum', 'KoPubDotumMedium', -apple-system, 'Noto Sans KR', sans-serif; max-width: 820px; margin: 0 auto; padding: 2rem 1.5rem; line-height: 1.7; color: #333; background: #f0f2f5; }
+h1 { font-size: 1.4rem; color: #1a1a2e; border-bottom: 3px solid #D63423; padding-bottom: 0.5rem; margin-bottom: 1rem; }
+h2 { font-size: 1.1rem; color: #D63423; margin: 0 0 0.6rem; padding: 0; border: none; }
+h3 { font-size: 1rem; color: #333; margin: 0.8rem 0 0.4rem; }
+p { margin: 0.4rem 0; font-size: 0.93rem; }
+blockquote { border-left: 4px solid #D63423; margin: 0.8rem 0; padding: 0.6rem 1rem; background: #f0f4f8; border-radius: 0 8px 8px 0; font-size: 0.88rem; color: #555; }
+ul, ol { margin: 0.4rem 0 0.4rem 1.5rem; }
+li { margin: 0.2rem 0; font-size: 0.93rem; }
+.section-box { background: white; border-radius: 12px; padding: 1.2rem 1.5rem; margin-bottom: 1rem; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+table { border-collapse: collapse; margin: 0.5rem 0; font-size: 0.85rem; width: 100%; }
+th, td { border: 1px solid #e0e0e0; padding: 6px 12px; text-align: left; }
+th { background: #D63423; color: white; font-weight: 600; font-size: 0.82rem; }
+tr:nth-child(even) { background: #f8f9fa; }
+td:last-child { text-align: center; font-weight: 600; color: #D63423; }
+.eval-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0; }
+.eval-badge { background: #FEF0EF; color: #A62018; padding: 0.2rem 0.7rem; border-radius: 14px; font-size: 0.8rem; font-weight: 600; }
+.essence-box { border: 2px solid #8B1A1A; border-radius: 10px; padding: 1rem 1.2rem; margin: 0.8rem 0; background: #FDF8F8; }
+.essence-box h2 { color: #8B1A1A; margin: 0 0 0.5rem; border: none; padding: 0; }
+code { background: #e8edf3; padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.85rem; }
+img { max-width: min(100%, 700px); border: 1px solid #e8e8e8; border-radius: 8px; margin: 0.8rem auto; display: block; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 0.5rem 0; }
+strong { color: #1a1a2e; }
+a { color: #A62018; }
+.back { margin-top: 1.5rem; padding: 0.8rem 0; border-top: 2px solid #e0e0e0; }
+.back a { font-weight: 600; text-decoration: none; }
+.back a:hover { text-decoration: underline; }
+.connections-box { background: white; border-radius: 12px; padding: 1.2rem 1.5rem; margin: 1.2rem 0; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+.connections-box h2 { color: #D63423; margin: 0 0 0.8rem; border: none; padding: 0; font-size: 1.05rem; }
+.conn-item { border-left: 3px solid #ddd; padding: 0.6rem 0 0.6rem 1rem; margin-bottom: 0.6rem; }
+.conn-item.alternative { border-left-color: #3B82F6; }
+.conn-item.extension { border-left-color: #10B981; }
+.conn-item.foundation { border-left-color: #8B5CF6; }
+.conn-item.counterpoint { border-left-color: #F59E0B; }
+.conn-item.application { border-left-color: #EF4444; }
+.conn-type { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #888; margin-bottom: 0.15rem; }
+.conn-item.alternative .conn-type { color: #3B82F6; }
+.conn-item.extension .conn-type { color: #10B981; }
+.conn-item.foundation .conn-type { color: #8B5CF6; }
+.conn-item.counterpoint .conn-type { color: #F59E0B; }
+.conn-item.application .conn-type { color: #EF4444; }
+.conn-title { font-size: 0.9rem; font-weight: 600; }
+.conn-title a { color: #1a1a2e; text-decoration: none; }
+.conn-title a:hover { color: #D63423; text-decoration: underline; }
+.conn-reason { font-size: 0.85rem; color: #555; margin-top: 0.15rem; }
+.review-fig { text-align: center; margin: 1.5rem 0; padding: 1rem; background: #f8f9fa; border-radius: 12px; }
+.review-fig img { max-width: min(100%, 700px); border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: zoom-in; }
+.lightbox { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 9999; cursor: zoom-out; align-items: center; justify-content: center; }
+.lightbox.active { display: flex; }
+.lightbox img { max-width: 95%; max-height: 95%; object-fit: contain; border-radius: 8px; }
+.fig-caption { font-size: 0.85rem; color: #888; margin-top: 0.5rem; font-style: italic; }
+</style>
+</head>
+<body>
+<h1>Lie Generator Networks for Nonlinear Partial Differential Equations</h1>
+<blockquote><p><strong>저자</strong>: Shafayeth Jamil, Rehan Kapadia | <strong>날짜</strong>: 2026-03-31 | <strong>URL</strong>: <a href="https://arxiv.org/pdf/2603.29264" target="_blank">https://arxiv.org/pdf/2603.29264</a></p></blockquote>
+<hr>
+<div class="essence-box"><h2>Essence</h2>
+<div class="review-fig"><img src="figures/fig1.webp" alt="Figure 1">
+<p class="fig-caption"><em>Figure 1: LGN-KM architecture. Input nonlinear data is lifted to r channels via a spectral encoder,</em></p></div>
+<p>비선형 편미분방정식의 동역학을 Koopman 형식으로 선형 잠재공간으로 끌어올리고, 구조화된 Lie 생성원(generator) L_k = S - D_k를 학습하여 안정성을 보장하면서 해석 가능한 스펙트럼 접근을 제공한다.</p></div>
+<div class="section-box"><h2>Motivation</h2>
+<ul>
+<li><strong>Known</strong>: 신경 연산자(neural operators)는 편미분방정식의 해 연산자를 데이터에서 학습하여 고속 예측을 가능하게 하며, Koopman 형식은 비선형 동역학을 선형화된 진화로 변환할 수 있다.</li>
+<li><strong>Gap</strong>: 기존 신경 연산자는 해석 가능한 생성원을 복구하지 못하고, 기존 Koopman 방법은 이산시간 연산자만 학습하여 직접적인 스펙트럼 접근을 불가능하게 한다.</li>
+<li><strong>Why</strong>: 선형 시스템은 고유값 분석으로 완전히 특성화되지만 비선형 시스템은 그렇지 못한 점을 극복하면, 비선형 동역학에서도 안정성, 분산관계, 모드 결합 등을 직접 분석할 수 있다.</li>
+<li><strong>Approach</strong>: Koopman 리프팅을 통해 비선형 동역학을 선형 잠재공간으로 변환하고, 구조화된 분해 L_k = S - D_k (S: 반대칭, D_k: 양정부호 대각)를 통해 보존적 모드 결합과 산일(dissipation)을 분리하며 행렬 지수를 이용해 임의의 시간에서 연속시간 평가를 수행한다.</li>
+</ul></div>
+<div class="section-box"><h2>Achievement</h2>
+<div class="review-fig"><img src="figures/fig2.webp" alt="Figure 2">
+<p class="fig-caption"><em>Figure 2: Eigenspectra of the learned Koopman generator. (a,b) All 4,608 eigenvalues of the Koopman</em></p></div>
+<ul>
+<li><strong>구조화된 안정성 보장</strong>: 반대칭 행렬 S와 양정부호 대각 D_k의 분해를 통해 아키텍처 수준에서 모든 고유값의 실수부가 음수임을 보장하여 장시간 안정적인 롤아웃을 실현</li>
+<li><strong>스펙트럼 물리 복구</strong>: 2D Navier-Stokes 난류에서 학습된 생성원이 알려진 점성 산일 스케일링과 완전한 다중 가지 분산관계를 궤적 데이터만으로 복구</li>
+<li><strong>연속시간 평가의 O(1) 복잡도</strong>: 행렬 지수 연산을 통해 시간 horizon에 관계없이 상수시간에 임의의 시간에서 평가 가능</li>
+<li><strong>게이지 자유도 발견</strong>: 서로 다른 유동 영역에서 독립적으로 학습된 모델들이 게이지 불변 스펙트럼 구조를 복구하여 Koopman 리프팅의 게이지 자유도 노출</li>
+<li><strong>모델 전이 능력</strong>: 보편적인 결합 구조가 점성도 변화에 걸쳐 전이 가능하여 데이터 효율성 향상</li>
+</ul></div>
+<div class="section-box"><h2>How</h2>
+<div class="review-fig"><img src="figures/fig1.webp" alt="Figure 1">
+<p class="fig-caption"><em>Figure 1: LGN-KM architecture. Input nonlinear data is lifted to r channels via a spectral encoder,</em></p></div>
+<ul>
+<li>비선형 Koopman 리프트: 스펙트럼 합성곱(spectral convolution) 층으로 입력 시간 시나리오를 r개의 잠재 채널로 변환</li>
+<li>구조화된 생성원: 각 Fourier 모드 k에서 r×r 행렬 L_k = S - D_k 정의 (S는 모든 모드에서 공유, D_k는 모드별 가변)</li>
+<li>생성원 파라미터화: S는 대칭 행렬 P로부터 (P - P^T)/2로 반대칭성 강제, D_k는 softplus(d) + softplus(α)|k|²/k_max² 형태로 Laplacian 구조 인코딩</li>
+<li>행렬 지수 전파: C_t[k] = exp(L_k · t) · C_0[k]로 Padé 근사를 통한 효율적 계산</li>
+<li>인코더-디코더: Fourier 공간에서 저주파 모드만 생성원으로 전파하고 고주파는 유지, 역 FFT 후 점별 네트워크로 출력</li>
+</ul></div>
+<div class="section-box"><h2>Originality</h2>
+<ul>
+<li>비선형 PDE에 구조화된 Lie 생성원 학습을 처음으로 적용하여 보존적 결합과 산일 구조를 분리</li>
+<li>게이지 불변성 개념을 Koopman 리프팅에 도입하여 서로 다른 학습 좌표계에서도 물리 구조의 일관성 증명</li>
+<li>연속시간 Koopman 생성원의 행렬 지수 표현으로 임의 시간 평가와 O(1) 복잡도 달성</li>
+<li>물리 감시 없이 순수 궤적 예측 손실만으로 정량적 물리(점성 스케일링, 분산관계) 자동 복구</li>
+</ul></div>
+<div class="section-box"><h2>Limitation &amp; Further Study</h2>
+<ul>
+<li><strong>일단계 정확도 트레이드오프</strong>: 안정적이고 해석 가능한 모델 클래스 제약으로 인해 기준 방법(FNO) 대비 예측 오차 증가 가능성</li>
+<li><strong>유한 차원 불변 부분공간 가정</strong>: Koopman 리프팅이 유효하려면 유한 차원의 동역학이 존재해야 하며, 고차원 복잡계에 적용 시 r 선택이 중요한 하이퍼파라미터</li>
+<li><strong>Fourier 공간 제약</strong>: 주기 경계조건이 필요하며 비정렬 격자나 비주기 영역에 적용 제한</li>
+<li><strong>후속 연구 방향</strong>: (1) 고차원 PDE(3D turbulence, shallow water equations 등)에의 확장, (2) 더 큰 r에서 S의 수용 가능한 계산 비용 개선, (3) 점성도/Reynolds 수 외 물리 파라미터 변화에 대한 일반화 메커니즘 규명</li>
+</ul></div>
+<div class="section-box"><h2>Evaluation</h2>
+<div class="eval-badges"><span class="eval-badge">Novelty: 4/5</span> <span class="eval-badge">Technical Soundness: 4/5</span> <span class="eval-badge">Significance: 4/5</span> <span class="eval-badge">Clarity: 4/5</span> <span class="eval-badge">Overall: 4/5</span></div>
+<p><strong>총평</strong>: 비선형 PDE의 동역학을 해석 가능한 선형 생성원으로 복구하는 혁신적인 접근으로, 구조화된 분해를 통해 안정성과 물리 해석성을 동시에 보장하며 Navier-Stokes 난류에서 정량적 물리 구조를 자동 학습함을 입증한다.</p></div>
+<div class="back"><a href="../../ai4s/index.html">&larr; 목록으로 돌아가기</a></div>
+<div id="lightbox" class="lightbox"><img id="lightbox-img" alt=""></div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  document.addEventListener('click', function(e) {
+    const img = e.target.closest('.review-fig img');
+    if (img) { lbImg.src = img.src; lb.classList.add('active'); }
+  });
+  lb.addEventListener('click', function() { lb.classList.remove('active'); lbImg.src = ''; });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && lb.classList.contains('active')) { lb.classList.remove('active'); lbImg.src = ''; }
+  });
+});
+</script>
+<footer style="text-align:center;padding:2rem 0 1rem;color:#999;font-size:0.85rem;border-top:1px solid #eee;margin-top:3rem;">
+Developed by Jehyun Lee, KIST AIX Strategy Department | jehyun.lee@gmail.com
+</footer>
+</body>
+</html>

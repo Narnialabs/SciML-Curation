@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Automated Translation and Accelerated Solving of Differential Equations on Multiple GPU Platforms</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/font-kopub/1.0/kopubdotum.css">
+<script>window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']]}};</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" async></script>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'KoPub Dotum', 'KoPubDotumMedium', -apple-system, 'Noto Sans KR', sans-serif; max-width: 820px; margin: 0 auto; padding: 2rem 1.5rem; line-height: 1.7; color: #333; background: #f0f2f5; }
+h1 { font-size: 1.4rem; color: #1a1a2e; border-bottom: 3px solid #D63423; padding-bottom: 0.5rem; margin-bottom: 1rem; }
+h2 { font-size: 1.1rem; color: #D63423; margin: 0 0 0.6rem; padding: 0; border: none; }
+h3 { font-size: 1rem; color: #333; margin: 0.8rem 0 0.4rem; }
+p { margin: 0.4rem 0; font-size: 0.93rem; }
+blockquote { border-left: 4px solid #D63423; margin: 0.8rem 0; padding: 0.6rem 1rem; background: #f0f4f8; border-radius: 0 8px 8px 0; font-size: 0.88rem; color: #555; }
+ul, ol { margin: 0.4rem 0 0.4rem 1.5rem; }
+li { margin: 0.2rem 0; font-size: 0.93rem; }
+.section-box { background: white; border-radius: 12px; padding: 1.2rem 1.5rem; margin-bottom: 1rem; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+table { border-collapse: collapse; margin: 0.5rem 0; font-size: 0.85rem; width: 100%; }
+th, td { border: 1px solid #e0e0e0; padding: 6px 12px; text-align: left; }
+th { background: #D63423; color: white; font-weight: 600; font-size: 0.82rem; }
+tr:nth-child(even) { background: #f8f9fa; }
+td:last-child { text-align: center; font-weight: 600; color: #D63423; }
+.eval-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0; }
+.eval-badge { background: #FEF0EF; color: #A62018; padding: 0.2rem 0.7rem; border-radius: 14px; font-size: 0.8rem; font-weight: 600; }
+.essence-box { border: 2px solid #8B1A1A; border-radius: 10px; padding: 1rem 1.2rem; margin: 0.8rem 0; background: #FDF8F8; }
+.essence-box h2 { color: #8B1A1A; margin: 0 0 0.5rem; border: none; padding: 0; }
+code { background: #e8edf3; padding: 0.15rem 0.4rem; border-radius: 4px; font-size: 0.85rem; }
+img { max-width: min(100%, 700px); border: 1px solid #e8e8e8; border-radius: 8px; margin: 0.8rem auto; display: block; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+hr { border: none; border-top: 1px solid #e0e0e0; margin: 0.5rem 0; }
+strong { color: #1a1a2e; }
+a { color: #A62018; }
+.back { margin-top: 1.5rem; padding: 0.8rem 0; border-top: 2px solid #e0e0e0; }
+.back a { font-weight: 600; text-decoration: none; }
+.back a:hover { text-decoration: underline; }
+.connections-box { background: white; border-radius: 12px; padding: 1.2rem 1.5rem; margin: 1.2rem 0; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
+.connections-box h2 { color: #D63423; margin: 0 0 0.8rem; border: none; padding: 0; font-size: 1.05rem; }
+.conn-item { border-left: 3px solid #ddd; padding: 0.6rem 0 0.6rem 1rem; margin-bottom: 0.6rem; }
+.conn-item.alternative { border-left-color: #3B82F6; }
+.conn-item.extension { border-left-color: #10B981; }
+.conn-item.foundation { border-left-color: #8B5CF6; }
+.conn-item.counterpoint { border-left-color: #F59E0B; }
+.conn-item.application { border-left-color: #EF4444; }
+.conn-type { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #888; margin-bottom: 0.15rem; }
+.conn-item.alternative .conn-type { color: #3B82F6; }
+.conn-item.extension .conn-type { color: #10B981; }
+.conn-item.foundation .conn-type { color: #8B5CF6; }
+.conn-item.counterpoint .conn-type { color: #F59E0B; }
+.conn-item.application .conn-type { color: #EF4444; }
+.conn-title { font-size: 0.9rem; font-weight: 600; }
+.conn-title a { color: #1a1a2e; text-decoration: none; }
+.conn-title a:hover { color: #D63423; text-decoration: underline; }
+.conn-reason { font-size: 0.85rem; color: #555; margin-top: 0.15rem; }
+.review-fig { text-align: center; margin: 1.5rem 0; padding: 1rem; background: #f8f9fa; border-radius: 12px; }
+.review-fig img { max-width: min(100%, 700px); border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: zoom-in; }
+.lightbox { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 9999; cursor: zoom-out; align-items: center; justify-content: center; }
+.lightbox.active { display: flex; }
+.lightbox img { max-width: 95%; max-height: 95%; object-fit: contain; border-radius: 8px; }
+.fig-caption { font-size: 0.85rem; color: #888; margin-top: 0.5rem; font-style: italic; }
+</style>
+</head>
+<body>
+<h1>Automated Translation and Accelerated Solving of Differential Equations on Multiple GPU Platforms</h1>
+<blockquote><p><strong>저자</strong>: Utkarsh Utkarsh, Valentin Churavy, Yingbo Ma, Tim Besard, Prakitr Srisuma, Tim Gymnich, Adam R. Gerlach, Alan Edelman, George Barbastathis, Richard D. Braatz, Christopher Rackauckas | <strong>날짜</strong>: 2023-04-13 | <strong>URL</strong>: <a href="https://arxiv.org/pdf/2304.06835v3" target="_blank">https://arxiv.org/pdf/2304.06835v3</a></p></blockquote>
+<hr>
+<div class="essence-box"><h2>Essence</h2>
+<div class="review-fig"><img src="figures/fig1.webp" alt="Figure 1">
+<p class="fig-caption"><em>Figure 1: Overview of the automated translating and solving of differential equations for GPUs for massively data-parall</em></p></div>
+<p>GPU 플랫폼에서 상미분방정식(ODE) 및 확률미분방정식(SDE) 앙상블을 고성능으로 병렬 계산하는 자동 커널 생성 방법을 제시하며, Julia의 DifferentialEquations.jl과 통합하여 사용자 코드 수정 없이 GPU 가속을 가능하게 함.</p></div>
+<div class="section-box"><h2>Motivation</h2>
+<ul>
+<li><strong>Known</strong>: 일반적인 ODE 솔버 소프트웨어는 고수준 언어의 함수 기반 인터페이스를 제공하지만, GPU 가속을 위해 기존에는 CUDA C++ 커널 작성이 필요했고, JAX/PyTorch의 vmap 방식은 성능이 크게 떨어짐.</li>
+<li><strong>Gap</strong>: 고수준 언어 인터페이스를 유지하면서도 GPU에서 높은 성능을 달성할 수 있는 vendor-agnostic(벤더 독립적) 방식이 부재했음. 또한 stiff ODE 솔버의 GPU 병렬화 성능이 제한적이었음.</li>
+<li><strong>Why</strong>: 매개변수 역산(inverse problems), 불확실성 정량화(uncertainty quantification), 민감도 분석 등에서 동일 방정식의 다양한 조건의 앙상블 계산이 필수적이며, GPU 활용으로 과학자/엔지니어의 접근성과 계산 속도를 크게 향상시킬 수 있음.</li>
+<li><strong>Approach</strong>: 사용자의 고수준 모델 코드를 자동으로 GPU 최적화 커널로 변환하는 두 가지 전략(EnsembleGPUArray와 EnsembleGPUKernel)을 제시하며, Rosenbrock 메서드 등 GPU에 적합한 알고리즘 선택을 통해 성능을 극대화함.</li>
+</ul></div>
+<div class="section-box"><h2>Achievement</h2>
+<div class="review-fig"><img src="figures/fig4.webp" alt="Figure 4">
+<p class="fig-caption"><em>Figure 4: A comparison of time for an ODE solve for CPU vs. GPU. The EnsembleGPUKernel performs the best with up to</em></p></div>
+<ul>
+<li><strong>성능 우위성</strong>: 손으로 최적화한 CUDA-C++ 커널(MPGOS)보다 평균적으로 우수하며, JAX/PyTorch의 vmap 방식보다 20~100배 빠른 성능 달성</li>
+<li><strong>Vendor-agnostic 구현</strong>: NVIDIA, AMD, Intel(oneAPI), Apple Metal 등 모든 주요 GPU 플랫폼에서 일관된 성능과 이식성(performance portability) 확보</li>
+<li><strong>완전한 기능 지원</strong>: 이벤트 처리(event handling), 자동 미분(automatic differentiation), 텍스처 메모리를 통한 데이터셋 통합 등 고급 기능 지원</li>
+<li><strong>확장성</strong>: MPI와의 조합으로 분산 멀티-GPU 워크플로우 구성 가능</li>
+<li><strong>개발 편의성</strong>: 사용자 코드 수정 없이 기존 DifferentialEquations.jl 코드에 적용 가능한 오픈소스 라이브러리(DiffEqGPU.jl) 배포</li>
+</ul></div>
+<div class="section-box"><h2>How</h2>
+<div class="review-fig"><img src="figures/fig2.webp" alt="Figure 2">
+<p class="fig-caption"><em>Figure 2: The EnsembleGPUArray flowchart.</em></p></div>
+<ul>
+<li><strong>자동 코드 변환</strong>: Julia의 고수준 ODE 정의를 GPU 최적화 커널로 자동 컴파일</li>
+<li><strong>이중 패러다임 구현</strong>: EnsembleGPUArray(배열 기반, 확장성 중심)와 EnsembleGPUKernel(커널 생성, 성능 중심) 두 가지 접근법 제공</li>
+<li><strong>Rosenbrock 메서드 우선</strong>: Stiff ODE의 경우 Newton 방법의 복잡한 분기문 제거로 GPU 활용률 향상</li>
+<li><strong>정적 컴파일 + 자동 미분</strong>: GPU 위에서 정적 컴파일과 자동 미분(adjoint) 활용으로 stiff 솔버 성능 증대</li>
+<li><strong>적응형 시간 스텝</strong>: PI 제어(PI-control)를 통한 동적 시간 스텝 조정 구현</li>
+<li><strong>멀티-GPU 분산</strong>: MPI와 통합하여 대규모 앙상블 계산을 여러 GPU에 분산</li>
+</ul></div>
+<div class="section-box"><h2>Originality</h2>
+<ul>
+<li><strong>처음의 완전한 Vendor-agnostic 솔루션</strong>: 단일 코드베이스로 NVIDIA/AMD/Intel/Apple GPU 모두 지원하는 첫 구현</li>
+<li><strong>자동 커널 생성의 성능 우위 입증</strong>: JAX/PyTorch의 일반화된 배열 방식보다 특화된 커널 생성의 우월성을 실증적으로 증명</li>
+<li><strong>GPU에 최적화된 알고리즘 선택</strong>: Stiff ODE에 Rosenbrock 메서드가 LSODA 등의 전통적 방식보다 수배~수십 배 우수함을 입증</li>
+<li><strong>고수준 인터페이스 유지와 성능의 양립</strong>: 사용자 편의성을 포기하지 않으면서도 손작성 최적화 커널 수준의 성능 달성</li>
+</ul></div>
+<div class="section-box"><h2>Limitation &amp; Further Study</h2>
+<ul>
+<li><strong>작은 규모 ODE 제약</strong>: 차원이 매우 큰 ODE는 커널 생성 방식의 장점이 감소할 가능성</li>
+<li><strong>복잡한 모델의 자동 변환 한계</strong>: 매우 복잡한 사용자 정의 함수나 동적 특성이 있는 모델의 자동 컴파일 완성도 미정</li>
+<li><strong>메모리 제약</strong>: 대규모 앙상블의 경우 GPU 메모리 부족 문제는 여전히 존재</li>
+<li><strong>후속 연구</strong>: 더 높은 수준의 임시 메모리 최적화, 적응형 정확도 선택, 하이브리드 CPU-GPU 스케줄링 등의 개선 가능</li>
+</ul></div>
+<div class="section-box"><h2>Evaluation</h2>
+<div class="eval-badges"><span class="eval-badge">Novelty: 4/5</span> <span class="eval-badge">Technical Soundness: 4/5</span> <span class="eval-badge">Significance: 4/5</span> <span class="eval-badge">Clarity: 4/5</span> <span class="eval-badge">Overall: 4/5</span></div>
+<p><strong>총평</strong>: 고수준 인터페이스와 GPU 성능을 동시에 달성한 혁신적 솔루션으로, vendor-agnostic 설계와 실증적 성능 우위를 통해 과학 컴퓨팅 분야에 중대한 기여를 함. 오픈소스 배포로 실질적 영향력 확대 가능.</p></div>
+<div class="back"><a href="../../ai4s/index.html">&larr; 목록으로 돌아가기</a></div>
+<div id="lightbox" class="lightbox"><img id="lightbox-img" alt=""></div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightbox-img');
+  document.addEventListener('click', function(e) {
+    const img = e.target.closest('.review-fig img');
+    if (img) { lbImg.src = img.src; lb.classList.add('active'); }
+  });
+  lb.addEventListener('click', function() { lb.classList.remove('active'); lbImg.src = ''; });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && lb.classList.contains('active')) { lb.classList.remove('active'); lbImg.src = ''; }
+  });
+});
+</script>
+<footer style="text-align:center;padding:2rem 0 1rem;color:#999;font-size:0.85rem;border-top:1px solid #eee;margin-top:3rem;">
+Developed by Jehyun Lee, KIST AIX Strategy Department | jehyun.lee@gmail.com
+</footer>
+</body>
+</html>

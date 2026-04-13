@@ -1,0 +1,866 @@
+[
+  {
+    "category": "Applied Classification and Material Science",
+    "description": "AI for Science category: Applied Classification and Material Science",
+    "count": 14,
+    "avg_score": 3.93,
+    "sub_themes": [],
+    "papers": [
+      {
+        "slug": "1104_A_Comparative_Analysis_of_Machine_Learning_Models_for_Climat",
+        "dir": "1104_A_Comparative_Analysis_of_Machine_Learning_Models_for_Climat",
+        "title": "A Comparative Analysis of Machine Learning Models for Climate Change Prediction and Climate Risk Assessment",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1109_A_hybrid_bio-inspired_model_for_predicting_urban_air_polluti",
+        "dir": "1109_A_hybrid_bio-inspired_model_for_predicting_urban_air_polluti",
+        "title": "A hybrid bio-inspired model for predicting urban air pollution using deep learning",
+        "score": 4.0,
+        "date": "2026.04"
+      },
+      {
+        "slug": "1125_A_variational_framework_for_residual-based_adaptivity_in_neu",
+        "dir": "1125_A_variational_framework_for_residual-based_adaptivity_in_neu",
+        "title": "A variational framework for residual-based adaptivity in neural PDE solvers and operator learning",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1133_AI-driven_adaptive_vibration_control_in_smart_plate_systems",
+        "dir": "1133_AI-driven_adaptive_vibration_control_in_smart_plate_systems",
+        "title": "AI-driven adaptive vibration control in smart plate systems: a sustainable approach for next-generation sports engineering",
+        "score": 4.0,
+        "date": "2026.04"
+      },
+      {
+        "slug": "1134_Algorithms_and_Scientific_Software_for_Quasi-Monte_Carlo_Fas",
+        "dir": "1134_Algorithms_and_Scientific_Software_for_Quasi-Monte_Carlo_Fas",
+        "title": "Algorithms and Scientific Software for Quasi-Monte Carlo, Fast Gaussian Process Regression, and Scientific Machine Learning",
+        "score": 4.0,
+        "date": "2025.11"
+      },
+      {
+        "slug": "1140_Applications_of_Scientific_Machine_Learning_for_the_Analysis",
+        "dir": "1140_Applications_of_Scientific_Machine_Learning_for_the_Analysis",
+        "title": "Applications of Scientific Machine Learning for the Analysis of Functionally Graded Porous Beams",
+        "score": 4.0,
+        "date": "2024.08"
+      },
+      {
+        "slug": "1156_Combining_physics-based_and_data-driven_models_advancing_the",
+        "dir": "1156_Combining_physics-based_and_data-driven_models_advancing_the",
+        "title": "Combining physics-based and data-driven models: advancing the frontiers of research with Scientific Machine Learning",
+        "score": 4.0,
+        "date": "2025.01"
+      },
+      {
+        "slug": "1164_Correction_Neurorobotics_for_automotive_manufacturing_indust",
+        "dir": "1164_Correction_Neurorobotics_for_automotive_manufacturing_indust",
+        "title": "Correction: Neurorobotics for automotive manufacturing industry in era of embodied intelligence: a mini review",
+        "score": 4.0,
+        "date": "2026.04"
+      },
+      {
+        "slug": "1178_Designing_Preconditioners_for_SGD_Local_Conditioning_Noise_F",
+        "dir": "1178_Designing_Preconditioners_for_SGD_Local_Conditioning_Noise_F",
+        "title": "Designing Preconditioners for SGD: Local Conditioning, Noise Floors, and Basin Stability",
+        "score": 4.0,
+        "date": "2025.11"
+      },
+      {
+        "slug": "1213_Goal_oriented_error_estimation_for_adaptive_sampling_of_PINN",
+        "dir": "1213_Goal_oriented_error_estimation_for_adaptive_sampling_of_PINN",
+        "title": "Goal oriented error estimation for adaptive sampling of PINNS",
+        "score": 4.0,
+        "date": "2026.04"
+      },
+      {
+        "slug": "1221_Introduction_to_optimization_methods_for_training_SciML_mode",
+        "dir": "1221_Introduction_to_optimization_methods_for_training_SciML_mode",
+        "title": "Introduction to optimization methods for training SciML models",
+        "score": 4.0,
+        "date": "2026.01"
+      },
+      {
+        "slug": "1264_NeuralUQ_A_comprehensive_library_for_uncertainty_quantificat",
+        "dir": "1264_NeuralUQ_A_comprehensive_library_for_uncertainty_quantificat",
+        "title": "NeuralUQ: A comprehensive library for uncertainty quantification in neural differential equations and operators",
+        "score": 4.0,
+        "date": "2022.08"
+      },
+      {
+        "slug": "1319_Signal_Enhancement_for_Magnetic_Navigation_Challenge_Problem",
+        "dir": "1319_Signal_Enhancement_for_Magnetic_Navigation_Challenge_Problem",
+        "title": "Signal Enhancement for Magnetic Navigation Challenge Problem",
+        "score": 4.0,
+        "date": "2020.07"
+      },
+      {
+        "slug": "1189_Efficiently_training_SciML_models_with_derivative-informed_t",
+        "dir": "1189_Efficiently_training_SciML_models_with_derivative-informed_t",
+        "title": "Efficiently training SciML models with derivative-informed training data using order truncated imaginary numbers",
+        "score": 3.0,
+        "date": "2026.02"
+      }
+    ],
+    "description_ko": "# SciML 응용 분류 및 재료과학 카테고리 개요\n\n본 카테고리는 과학 머신러닝(Scientific Machine Learning, SciML)의 실제 응용 분야를 다루며, 기후 예측부터 재료 특성 분석에 이르는 다양한 실무적 문제 해결에 초점을 맞추고 있다[1104][1140]. 물리 기반 모델과 데이터 기반 접근법의 통합, 신경망 기반 적응형 제어 시스템, 그리고 대규모 산업 응용을 위한 알고리즘 개발이 핵심 주제이다[1156][1133][1134]. 특히 물리 정보 신경망(Physics-Informed Neural Networks, PINN)의 학습 효율화, 불확실성 정량화(Uncertainty Quantification), 그리고 적응적 샘플링 전략이 중요한 연구 영역으로 부각되고 있다[1221][1264][1213]. 도시 대기 오염 예측, 자동차 제조 로봇 공학, 자기 항법 신호 처리 등 실제 산업 문제에 SciML 기법을 적용하는 연구들이 포함되어 있다[1109][1164][1319]. 본 카테고리는 계산 효율성, 수치 안정성, 그리고 모델 신뢰도 향상을 위한 사전 조건화(Preconditioning), 미분 정보 활용, 오차 추정 기법 등의 고급 방법론도 다루고 있다[1178][1189][1125]."
+  },
+  {
+    "category": "Control Systems and Differential Operators",
+    "description": "AI for Science category: Control Systems and Differential Operators",
+    "count": 12,
+    "avg_score": 4.0,
+    "sub_themes": [],
+    "papers": [
+      {
+        "slug": "1186_Distributional_Offline_Continuous-Time_Reinforcement_Learnin",
+        "dir": "1186_Distributional_Offline_Continuous-Time_Reinforcement_Learnin",
+        "title": "Distributional Offline Continuous-Time Reinforcement Learning with Neural Physics-Informed PDEs (SciPhy RL for DOCTR-L)",
+        "score": 4.0,
+        "date": "2021.04"
+      },
+      {
+        "slug": "1231_Learning_to_Control_PDEs_with_Differentiable_Predictive_Cont",
+        "dir": "1231_Learning_to_Control_PDEs_with_Differentiable_Predictive_Cont",
+        "title": "Learning to Control PDEs with Differentiable Predictive Control and Time-Integrated Neural Operators",
+        "score": 4.0,
+        "date": "2025.11"
+      },
+      {
+        "slug": "1233_Leveraging_Hamilton-Jacobi_PDEs_with_time-dependent_Hamilton",
+        "dir": "1233_Leveraging_Hamilton-Jacobi_PDEs_with_time-dependent_Hamilton",
+        "title": "Leveraging Hamilton-Jacobi PDEs with time-dependent Hamiltonians for continual scientific machine learning",
+        "score": 4.0,
+        "date": "2023.11"
+      },
+      {
+        "slug": "1235_Leveraging_viscous_Hamilton-Jacobi_PDEs_for_uncertainty_quan",
+        "dir": "1235_Leveraging_viscous_Hamilton-Jacobi_PDEs_for_uncertainty_quan",
+        "title": "Leveraging viscous Hamilton-Jacobi PDEs for uncertainty quantification in scientific machine learning",
+        "score": 4.0,
+        "date": "2024.04"
+      },
+      {
+        "slug": "1238_Lotka-Sharpe_Neural_Operators_for_Control_of_Population_PDEs",
+        "dir": "1238_Lotka-Sharpe_Neural_Operators_for_Control_of_Population_PDEs",
+        "title": "Lotka-Sharpe Neural Operators for Control of Population PDEs",
+        "score": 4.0,
+        "date": "2026.04"
+      },
+      {
+        "slug": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+        "dir": "1247_Modeling_Partially_Observed_Nonlinear_Dynamical_Systems_and",
+        "title": "Modeling Partially Observed Nonlinear Dynamical Systems and Efficient Data Assimilation via Discrete-Time Conditional Gaussian Koopman Network",
+        "score": 4.0,
+        "date": "2025.07"
+      },
+      {
+        "slug": "1287_PINNs_in_PDE_Constrained_Optimal_Control_Problems_Direct_vs",
+        "dir": "1287_PINNs_in_PDE_Constrained_Optimal_Control_Problems_Direct_vs",
+        "title": "PINNs in PDE Constrained Optimal Control Problems: Direct vs Indirect Methods",
+        "score": 4.0,
+        "date": "2026.04"
+      },
+      {
+        "slug": "1293_Predictor-Based_Output-Feedback_Control_of_Linear_Systems_wi",
+        "dir": "1293_Predictor-Based_Output-Feedback_Control_of_Linear_Systems_wi",
+        "title": "Predictor-Based Output-Feedback Control of Linear Systems with Time-Varying Input and Measurement Delays via Neural-Approximated Prediction Horizons",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System",
+        "dir": "1305_RHYME-XT_A_Neural_Operator_for_Spatiotemporal_Control_System",
+        "title": "RHYME-XT: A Neural Operator for Spatiotemporal Control Systems",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1307_Robust_stabilization_of_hyperbolic_PDE-ODE_systems_via_Neura",
+        "dir": "1307_Robust_stabilization_of_hyperbolic_PDE-ODE_systems_via_Neura",
+        "title": "Robust stabilization of hyperbolic PDE-ODE systems via Neural Operator-approximated gain kernels",
+        "score": 4.0,
+        "date": "2025.08"
+      },
+      {
+        "slug": "1308_Sampling-Horizon_Neural_Operator_Predictors_for_Nonlinear_Co",
+        "dir": "1308_Sampling-Horizon_Neural_Operator_Predictors_for_Nonlinear_Co",
+        "title": "Sampling-Horizon Neural Operator Predictors for Nonlinear Control under Delayed Inputs",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1337_Unifying_and_extending_Diffusion_Models_through_PDEs_for_sol",
+        "dir": "1337_Unifying_and_extending_Diffusion_Models_through_PDEs_for_sol",
+        "title": "Unifying and extending Diffusion Models through PDEs for solving Inverse Problems",
+        "score": 4.0,
+        "date": "2025.04"
+      }
+    ],
+    "description_ko": "# SciML 카테고리 \"Control Systems and Differential Operators\" 개요\n\n이 카테고리는 편미분방정식(PDE)과 동역학계(Dynamical Systems)를 제어하기 위한 신경망 기반 방법론들을 다룬다. 강화학습(Reinforcement Learning)부터 최적제어(Optimal Control)까지 다양한 제어 이론 접근법이 신경 연산자(Neural Operators)와 물리 정보 신경망(Physics-Informed Neural Networks, PINNs)으로 구현되고 있다. [1231], [1287], [1305]에서는 PDE 제약 최적화 문제에 대한 미분가능한 예측 제어와 신경 연산자 기반 공간-시간 제어 전략을 제시한다. [1233], [1235]는 Hamilton-Jacobi PDE를 활용한 시간 의존 Hamiltonian 시스템과 불확실성 정량화(Uncertainty Quantification) 문제를 다루며, [1238]은 인구 동역학 PDE 제어를 위한 Lotka-Sharpe 신경 연산자를 소개한다. [1293], [1307], [1308]은 선형 시스템의 출력 궤환 제어(Output-Feedback Control), 쌍곡선 PDE-ODE 혼합 시스템의 강건 안정화(Robust Stabilization), 비선형 제어 문제를 위한 샘플링 기반 예측자를 제시하고, [1186], [1247], [1337]은 각각 분포적 오프라인 강화학습, 부분 관찰 비선형 동역학 모델링, 확산 모델과 PDE의 통합 프레임워크를 제안한다."
+  },
+  {
+    "category": "Neural Network Optimization and Training",
+    "description": "AI for Science category: Neural Network Optimization and Training",
+    "count": 25,
+    "avg_score": 4.0,
+    "sub_themes": [],
+    "papers": [
+      {
+        "slug": "1126_A_Vorticity-Enhanced_Physics-Informed_Neural_Network_with_Lo",
+        "dir": "1126_A_Vorticity-Enhanced_Physics-Informed_Neural_Network_with_Lo",
+        "title": "A Vorticity-Enhanced Physics-Informed Neural Network with Logarithmic Reynolds Embedding",
+        "score": 4.0,
+        "date": "2026.04"
+      },
+      {
+        "slug": "1130_Adversarial_Vulnerabilities_in_Neural_Operator_Digital_Twins",
+        "dir": "1130_Adversarial_Vulnerabilities_in_Neural_Operator_Digital_Twins",
+        "title": "Adversarial Vulnerabilities in Neural Operator Digital Twins: Gradient-Free Attacks on Nuclear Thermal-Hydraulic Surrogates",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1142_ArGEnT_Arbitrary_Geometry-encoded_Transformer_for_Operator_L",
+        "dir": "1142_ArGEnT_Arbitrary_Geometry-encoded_Transformer_for_Operator_L",
+        "title": "ArGEnT: Arbitrary Geometry-encoded Transformer for Operator Learning",
+        "score": 4.0,
+        "date": "2026.02"
+      },
+      {
+        "slug": "1162_Convolutional-neural-operator-based_transfer_learning_for_so",
+        "dir": "1162_Convolutional-neural-operator-based_transfer_learning_for_so",
+        "title": "Convolutional-neural-operator-based transfer learning for solving PDEs",
+        "score": 4.0,
+        "date": "2025.12"
+      },
+      {
+        "slug": "1172_Deep_learning_driven_uncertainty_quantification_analysis_for",
+        "dir": "1172_Deep_learning_driven_uncertainty_quantification_analysis_for",
+        "title": "Deep learning driven uncertainty quantification analysis for combustion modeling of turbulent non-premixed jet flames",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1175_Deep_set_based_operator_learning_with_uncertainty_quantifica",
+        "dir": "1175_Deep_set_based_operator_learning_with_uncertainty_quantifica",
+        "title": "Deep set based operator learning with uncertainty quantification",
+        "score": 4.0,
+        "date": "2025.09"
+      },
+      {
+        "slug": "1185_Distribution-Free_Uncertainty-Aware_Virtual_Sensing_via_Conf",
+        "dir": "1185_Distribution-Free_Uncertainty-Aware_Virtual_Sensing_via_Conf",
+        "title": "Distribution-Free Uncertainty-Aware Virtual Sensing via Conformalized Neural Operators",
+        "score": 4.0,
+        "date": "2025.07"
+      },
+      {
+        "slug": "1190_Eigenspectrum_Analysis_of_Neural_Networks_without_Aspect_Rat",
+        "dir": "1190_Eigenspectrum_Analysis_of_Neural_Networks_without_Aspect_Rat",
+        "title": "Eigenspectrum Analysis of Neural Networks without Aspect Ratio Bias",
+        "score": 4.0,
+        "date": "2025.06"
+      },
+      {
+        "slug": "1209_Generalization_Bounds_and_Statistical_Guarantees_for_Multi-T",
+        "dir": "1209_Generalization_Bounds_and_Statistical_Guarantees_for_Multi-T",
+        "title": "Generalization Bounds and Statistical Guarantees for Multi-Task and Multiple Operator Learning with MNO Networks",
+        "score": 4.0,
+        "date": "2026.04"
+      },
+      {
+        "slug": "1215_How_to_Avoid_Trivial_Solutions_in_Physics-Informed_Neural_Ne",
+        "dir": "1215_How_to_Avoid_Trivial_Solutions_in_Physics-Informed_Neural_Ne",
+        "title": "How to Avoid Trivial Solutions in Physics-Informed Neural Networks",
+        "score": 4.0,
+        "date": "2021.12"
+      },
+      {
+        "slug": "1239_Low-rank_adaptive_physics-informed_HyperDeepONets_for_solvin",
+        "dir": "1239_Low-rank_adaptive_physics-informed_HyperDeepONets_for_solvin",
+        "title": "Low-rank adaptive physics-informed HyperDeepONets for solving differential equations",
+        "score": 4.0,
+        "date": "2025.07"
+      },
+      {
+        "slug": "1240_LUMOS_Democratizing_SciML_Workflows_with_L0-Regularized_Lear",
+        "dir": "1240_LUMOS_Democratizing_SciML_Workflows_with_L0-Regularized_Lear",
+        "title": "LUMOS: Democratizing SciML Workflows with L0-Regularized Learning for Unified Feature and Parameter Adaptation",
+        "score": 4.0,
+        "date": "2026.02"
+      },
+      {
+        "slug": "1245_Model_Balancing_Helps_Low-data_Training_and_Fine-tuning",
+        "dir": "1245_Model_Balancing_Helps_Low-data_Training_and_Fine-tuning",
+        "title": "Model Balancing Helps Low-data Training and Fine-tuning",
+        "score": 4.0,
+        "date": "2024.10"
+      },
+      {
+        "slug": "1258_Muon_with_Spectral_Guidance_Efficient_Optimization_for_Scien",
+        "dir": "1258_Muon_with_Spectral_Guidance_Efficient_Optimization_for_Scien",
+        "title": "Muon with Spectral Guidance: Efficient Optimization for Scientific Machine Learning",
+        "score": 4.0,
+        "date": "2026.02"
+      },
+      {
+        "slug": "1269_On_Neural_Scaling_Laws_for_Weather_Emulation_through_Continu",
+        "dir": "1269_On_Neural_Scaling_Laws_for_Weather_Emulation_through_Continu",
+        "title": "On Neural Scaling Laws for Weather Emulation through Continual Training",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1271_On_Training_Derivative-Constrained_Neural_Networks",
+        "dir": "1271_On_Training_Derivative-Constrained_Neural_Networks",
+        "title": "On Training Derivative-Constrained Neural Networks",
+        "score": 4.0,
+        "date": "2023.10"
+      },
+      {
+        "slug": "1281_Physics-Informed_Operator_Learning_for_Hemodynamic_Modeling",
+        "dir": "1281_Physics-Informed_Operator_Learning_for_Hemodynamic_Modeling",
+        "title": "Physics-Informed Operator Learning for Hemodynamic Modeling",
+        "score": 4.0,
+        "date": "2025.09"
+      },
+      {
+        "slug": "1297_RAMS_Residual-based_adversarial-gradient_moving_sample_metho",
+        "dir": "1297_RAMS_Residual-based_adversarial-gradient_moving_sample_metho",
+        "title": "RAMS: Residual‐Based Adversarial‐Gradient Moving Sample Method for Scientific Machine Learning in Solving Partial Differential Equations",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1318_Semi-Explicit_Neural_DAEs_Learning_Long-Horizon_Dynamical_Sy",
+        "dir": "1318_Semi-Explicit_Neural_DAEs_Learning_Long-Horizon_Dynamical_Sy",
+        "title": "Semi-Explicit Neural DAEs: Learning Long-Horizon Dynamical Systems with Algebraic Constraints",
+        "score": 4.0,
+        "date": "2025.05"
+      },
+      {
+        "slug": "1320_Simple_yet_Effective_Low-Rank_Spatial_Attention_for_Neural_O",
+        "dir": "1320_Simple_yet_Effective_Low-Rank_Spatial_Attention_for_Neural_O",
+        "title": "Simple yet Effective: Low-Rank Spatial Attention for Neural Operators",
+        "score": 4.0,
+        "date": "2026.04"
+      }
+    ],
+    "description_ko": "# SciML 카테고리 \"Neural Network Optimization and Training\" 개요\n\n본 카테고리는 과학기계학습(Scientific Machine Learning, SciML) 분야에서 신경망의 최적화와 훈련에 관한 25편의 논문을 다루고 있습니다. 주요 연구 주제는 물리 정보 신경망(Physics-Informed Neural Networks, PINNs)의 성능 향상 [1126][1215][1239], 신경 연산자(Neural Operators)의 효율적 학습 [1142][1162][1175], 그리고 불확실성 정량화(Uncertainty Quantification) 기법의 개발 [1172][1175][1185]입니다. 또한 저데이터 환경에서의 전이학습(Transfer Learning)과 모델 균형화(Model Balancing) [1245], 그리고 최적화 알고리즘의 개선 [1258][1297]에 관한 연구들이 포함되어 있습니다. 신경망의 일반화 능력(Generalization) 분석 [1190][1209][1269], 제약조건 기반 훈련 방법 [1271][1318], 그리고 실용적인 워크플로우 개발 [1240][1320] 관련 논문들도 다루고 있습니다. 특히 의료 응용 [1281]과 적대적 공격에 대한 취약성 분석 [1130]을 포함하여, SciML 모델의 견고성과 신뢰성 향상을 위한 종합적인 연구 포트폴리오를 구성하고 있습니다."
+  },
+  {
+    "category": "Operator Learning and Neural Surrogates",
+    "description": "AI for Science category: Operator Learning and Neural Surrogates",
+    "count": 30,
+    "avg_score": 4.0,
+    "sub_themes": [],
+    "papers": [
+      {
+        "slug": "1136_AMORE_Adaptive_Multi-Output_Operator_Network_for_Stiff_Chemi",
+        "dir": "1136_AMORE_Adaptive_Multi-Output_Operator_Network_for_Stiff_Chemi",
+        "title": "AMORE: Adaptive Multi-Output Operator Network for Stiff Chemical Kinetics",
+        "score": 4.0,
+        "date": "2025.10"
+      },
+      {
+        "slug": "1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv",
+        "dir": "1137_An_Attention-based_Spatio-Temporal_Neural_Operator_for_Evolv",
+        "title": "An Attention-based Spatio-Temporal Neural Operator for Evolving Physics",
+        "score": 4.0,
+        "date": "2025.06"
+      },
+      {
+        "slug": "1152_BubbleOKAN_A_Physics-Informed_Interpretable_Neural_Operator",
+        "dir": "1152_BubbleOKAN_A_Physics-Informed_Interpretable_Neural_Operator",
+        "title": "BubbleOKAN: A Physics-Informed Interpretable Neural Operator for High-Frequency Bubble Dynamics",
+        "score": 4.0,
+        "date": "2025.08"
+      },
+      {
+        "slug": "1153_BumpNet_A_Sparse_MLP_Framework_for_Learning_PDE_Solutions",
+        "dir": "1153_BumpNet_A_Sparse_MLP_Framework_for_Learning_PDE_Solutions",
+        "title": "BumpNet: A Sparse MLP Framework for Learning PDE Solutions",
+        "score": 4.0,
+        "date": "2025.12"
+      },
+      {
+        "slug": "1169_Data-Free_PINNs_for_Compressible_Flows_Mitigating_Spectral_B",
+        "dir": "1169_Data-Free_PINNs_for_Compressible_Flows_Mitigating_Spectral_B",
+        "title": "Data-Free PINNs for Compressible Flows: Mitigating Spectral Bias and Gradient Pathologies via Mach-Guided Scaling and Hybrid Convolutions",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1177_Deflation-PINNs_Learning_Multiple_Solutions_for_PDEs_and_Lan",
+        "dir": "1177_Deflation-PINNs_Learning_Multiple_Solutions_for_PDEs_and_Lan",
+        "title": "Deflation-PINNs: Learning Multiple Solutions for PDEs and Landau-de Gennes",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1187_DPNO_A_Dual_Path_Architecture_For_Neural_Operator",
+        "dir": "1187_DPNO_A_Dual_Path_Architecture_For_Neural_Operator",
+        "title": "DPNO: A Dual Path Architecture For Neural Operator",
+        "score": 4.0,
+        "date": "2025.07"
+      },
+      {
+        "slug": "1188_Effective_Latent_Differential_Equation_Models_via_Attention",
+        "dir": "1188_Effective_Latent_Differential_Equation_Models_via_Attention",
+        "title": "Effective Latent Differential Equation Models via Attention and Multiple Shooting",
+        "score": 4.0,
+        "date": "2023.07"
+      },
+      {
+        "slug": "1193_Enhancing_material_behavior_discovery_using_embedding-orient",
+        "dir": "1193_Enhancing_material_behavior_discovery_using_embedding-orient",
+        "title": "Enhancing material behavior discovery using embedding-oriented Physically-Guided Neural Networks with Internal Variables",
+        "score": 4.0,
+        "date": "2025.08"
+      },
+      {
+        "slug": "1200_Fast_and_Generalizable_parameter-embedded_Neural_Operators_f",
+        "dir": "1200_Fast_and_Generalizable_parameter-embedded_Neural_Operators_f",
+        "title": "Fast and Generalizable parameter-embedded Neural Operators for Lithium-Ion Battery Simulation",
+        "score": 4.0,
+        "date": "2025.08"
+      },
+      {
+        "slug": "1201_Federated_scientific_machine_learning_for_approximating_func",
+        "dir": "1201_Federated_scientific_machine_learning_for_approximating_func",
+        "title": "Federated scientific machine learning for approximating functions and solving differential equations with data heterogeneity",
+        "score": 4.0,
+        "date": "2024.10"
+      },
+      {
+        "slug": "1205_Fourier_Neural_Operators_for_Non-Markovian_ProcessesApproxim",
+        "dir": "1205_Fourier_Neural_Operators_for_Non-Markovian_ProcessesApproxim",
+        "title": "Fourier Neural Operators for Non-Markovian Processes:Approximation Theorems and Experiments",
+        "score": 4.0,
+        "date": "2025.07"
+      },
+      {
+        "slug": "1208_From_LIF_to_QIF_Toward_Differentiable_Spiking_Neurons_for_Sc",
+        "dir": "1208_From_LIF_to_QIF_Toward_Differentiable_Spiking_Neurons_for_Sc",
+        "title": "From LIF to QIF: Toward Differentiable Spiking Neurons for Scientific Machine Learning",
+        "score": 4.0,
+        "date": "2025.11"
+      },
+      {
+        "slug": "1214_GREENKAN_Structured_Spatiotemporal_Green-Function_Neural_Ope",
+        "dir": "1214_GREENKAN_Structured_Spatiotemporal_Green-Function_Neural_Ope",
+        "title": "GREENKAN: Structured Spatiotemporal Green-Function Neural Operators with Interpretable Kernel Decomposition.",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+        "dir": "1227_Learning_Neural_PDE_Solvers_with_Parameter-Guided_Channel_At",
+        "title": "Learning Neural PDE Solvers with Parameter-Guided Channel Attention",
+        "score": 4.0,
+        "date": "2023.04"
+      },
+      {
+        "slug": "1236_Lie_Generator_Networks_for_Nonlinear_Partial_Differential_Eq",
+        "dir": "1236_Lie_Generator_Networks_for_Nonlinear_Partial_Differential_Eq",
+        "title": "Lie Generator Networks for Nonlinear Partial Differential Equations",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1237_Linear-Nonlinear_Fusion_Neural_Operator_for_Partial_Differen",
+        "dir": "1237_Linear-Nonlinear_Fusion_Neural_Operator_for_Partial_Differen",
+        "title": "Linear-Nonlinear Fusion Neural Operator for Partial Differential Equations",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1278_Physics-Guided_Transformer_PGT_Physics-Aware_Attention_Mecha",
+        "dir": "1278_Physics-Guided_Transformer_PGT_Physics-Aware_Attention_Mecha",
+        "title": "Physics-Guided Transformer (PGT): Physics-Aware Attention Mechanism for PINNs",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1279_Physics-informed_deep_operator_network_for_traffic_state_est",
+        "dir": "1279_Physics-informed_deep_operator_network_for_traffic_state_est",
+        "title": "Physics-informed deep operator network for traffic state estimation",
+        "score": 4.0,
+        "date": "2025.08"
+      },
+      {
+        "slug": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+        "dir": "1282_Physics-Informed_Time-Integrated_DeepONet_Temporal_Tangent_S",
+        "title": "Physics-Informed Time-Integrated DeepONet: Temporal Tangent Space Operator Learning for High-Accuracy Inference",
+        "score": 4.0,
+        "date": "2025.08"
+      }
+    ],
+    "description_ko": "# Operator Learning and Neural Surrogates 카테고리 개요\n\nOperator Learning and Neural Surrogates는 편미분방정식(PDE)과 복잡한 동역학계를 학습하고 근사하기 위한 신경망 기반 연산자 학습 방법론을 다루는 분야입니다. 이 카테고리의 주요 논문들은 Fourier Neural Operators(FNO)와 DeepONet 같은 기본 아키텍처를 확장하여 물리 정보 신경망(Physics-Informed Neural Networks, PINN)과의 융합, 멀티 스케일 및 멀티 출력 문제 해결, 그리고 매개변수 임베딩(parameter embedding) 기법을 제시합니다[1136][1137][1187][1200]. 물리 제약을 통합한 연산자 학습은 Attention 메커니즘[1188][1227], Green 함수 기반 구조[1214], Transformer 아키텍처[1278] 등의 혁신적 설계를 통해 해석 가능성과 일반화 성능을 향상시킵니다. 또한 비마르코프 과정(non-Markovian processes)[1205], 스파이킹 뉴런(spiking neurons)[1208], Lie 대칭성[1236] 등 고급 물리 구조를 활용한 연구들은 신경망의 표현 능력을 근본적으로 확장시킵니다. 데이터 효율성을 개선하기 위한 데이터 프리 학습[1169], 연합 학습(federated learning)[1201], 희소 아키텍처[1153] 같은 방법론들도 포함되어 있으며, 응용 분야로는 교통 흐름 추정[1279], 재료 특성 발견[1193], 압축성 유동(compressible flows) 분석[1169] 등이 다루어집니다."
+  },
+  {
+    "category": "Physics-Informed Inverse Problems",
+    "description": "AI for Science category: Physics-Informed Inverse Problems",
+    "count": 42,
+    "avg_score": 4.0,
+    "sub_themes": [
+      {
+        "name": "Physics-Informed Neural Networks",
+        "description": "Physics-Informed Neural Networks (13 papers in Physics-Informed Inverse Problems)",
+        "count": 13,
+        "description_ko": "Physics-Informed Neural Networks (PINN)는 물리 법칙을 신경망의 손실 함수(loss function)에 직접 통합하여 편미분방정식(PDE) 풀이 및 역문제(inverse problem) 해결에 활용하는 딥러닝 기법입니다. [1115], [1122]에서 보듯이 강한 형태의 PDE와 다중스케일(multiscale) 문제를 해결하기 위해 가중치 손실(weighted-loss) 프레임워크와 보조 신경망(auxiliary PINN) 구조를 제안하고 있습니다. [1182], [1196]에서는 확산 모델(diffusion model)과 유체 동역학(fluid dynamics) 방정식 식별에 PINN을 적용하며, [1203]에서는 Deep Ritz 방법을 통해 측지선(geodesic) 문제를 다루고 있습니다. 이러한 접근법들은 시뮬레이션 데이터의 부족, 노이즈 견고성(noise robustness), 일반화 성능 향상 등의 과제를 해결하기 위해 지속적으로 발전하고 있으며, [1210]에서는 PINN의 일반화 범위(generalization bounds)에 대한 이론적 분석도 제시되고 있습니다."
+      },
+      {
+        "name": "Neural Operator Learning",
+        "description": "Neural Operator Learning (12 papers in Physics-Informed Inverse Problems)",
+        "count": 12,
+        "description_ko": "Neural Operator Learning은 Physics-Informed Inverse Problems 분야에서 편미분방정식(PDE)의 해를 효율적으로 학습하고 예측하기 위한 고급 기계학습 기법입니다. 이 분야는 Fourier Neural Operator(FNO), DeepONet 등의 신경 연산자(Neural Operator) 아키텍처를 활용하여 복잡한 물리 시스템의 동역학을 학습합니다 [1127] [1202]. 특히 다중 스케일 분석(Multi-Scale), 조건부 확산 모델(Conditional Diffusion), 기하학적 인식(Geometry-Aware) 등의 개선된 프레임워크들이 고주파 동역학 문제와 불연속성을 포함한 다양한 문제들을 해결하고 있습니다 [1110] [1112]. 유한요소법(Finite Element Method)과 결합한 하이브리드 접근법들도 활발히 연구되고 있으며, 이는 스펙트럼 정확도(Spectral Accuracy)와 물리적 제약을 만족하는 고정확도 예측을 가능하게 합니다 [1184] [1204]. 이러한 신경 연산자 학습 방법들은 역문제(Inverse Problem) 해결에서 계산 효율성과 정확성을 동시에 달성하는 강력한 도구로 활용되고 있습니다."
+      },
+      {
+        "name": "Uncertainty Quantification Methods",
+        "description": "Uncertainty Quantification Methods (8 papers in Physics-Informed Inverse Problems)",
+        "count": 8,
+        "description_ko": "물리정보신경망(Physics-Informed Neural Networks, PINN) 기반의 역문제(inverse problems)에서 불확실성을 정량화하는 방법론에 관한 분야입니다. 이 영역의 핵심은 베이지안 추론(Bayesian inference)과 다항식 혼돈 전개(Polynomial Chaos Expansion, PCE)를 활용하여 신경망 모델의 예측 신뢰도를 평가하고 불확실성을 체계적으로 전파하는 것입니다. [1147]에서는 신뢰성 있는 물리정보신경망 개발을 위한 베이지안 방법론을 제시하고 있으며, [1277]에서는 물리 제약 조건을 포함한 다항식 혼돈 전개를 통해 과학적 머신러닝의 성능을 향상시키고 있습니다. 또한 [1220]과 [1290]은 각각 슈타인 변분 추론(Stein variational inference)의 성능 개선과 연산자 학습(operator learning)에서의 다항식 혼돈 전개 활용을 다루고 있습니다. 이러한 방법론들은 불확실성의 정량화(Uncertainty Quantification, UQ)를 통해 과학 및 공학 응용 분야에서 신경망 기반 모델의 신뢰성과 해석가능성을 크게 향상시킵니다."
+      },
+      {
+        "name": "Inverse Problem Solvers",
+        "description": "Inverse Problem Solvers (6 papers in Physics-Informed Inverse Problems)",
+        "count": 6,
+        "description_ko": "# Inverse Problem Solvers\n\n역문제(Inverse Problem) 해결자들은 관찰된 데이터로부터 미지의 시스템 파라미터나 초기 조건을 복원하는 핵심 기술입니다. 이 분야의 연구들은 신경 연산자(Neural Operator)와 기하학적 정보를 활용하여 전통적인 반복 해법(Iterative Solver)의 효율성을 획기적으로 개선하고 있습니다. [1114]에서는 역산란 문제(Inverse Scattering Problem)에 대한 신경 연산자 프레임워크를 제시하며, [1219]는 기하학을 고려한 신경 전처리기(Geometry-Aware Neural Preconditioner)를 통해 하이브리드 반복 해법을 가속화합니다. 또한 [1333]은 연산자 학습 기반(Operator-Learning-Driven) 방법으로 희소 측정(Sparse Measurement) 제약을 극복하고, [1342]는 학습된 정방향 연산자(Learned Forward Operator)를 역문제 해결에 직접 활용하는 혁신적 접근법을 제안합니다. 이러한 연구들은 물리 정보 신경망(Physics-Informed Neural Networks)의 원리를 바탕으로 과학 계산과 공학 응용에서 더욱 정확하고 효율적인 역문제 해결 방법론을 제공합니다."
+      },
+      {
+        "name": "Coupled Multiphysics Problems",
+        "description": "Coupled Multiphysics Problems (3 papers in Physics-Informed Inverse Problems)",
+        "count": 3,
+        "description_ko": "# Coupled Multiphysics Problems (결합 다중물리 문제)\n\n결합 다중물리 문제(Coupled Multiphysics Problems)는 열, 응력, 유동 등 서로 다른 물리 현상이 상호작용하는 복잡한 시스템을 다루는 영역입니다. 이러한 문제들은 전통적인 수치해석 방법만으로는 계산 비용이 매우 높아지기 때문에, 물리 정보 신경망(Physics-Informed Neural Networks, PINNs)을 활용한 새로운 접근이 주목받고 있습니다. [1123]에서는 통합된 물리 정보 신경망 모델을 제안하여 다양한 결합 물리 현상을 동시에 모델링하는 방법을 제시하고 있습니다. [1206]과 [1331]의 연구들은 기울기 함수형 재료(Functionally Graded Materials, FGM)의 열-응력 해석이나 유한요소법(Finite Element Method, FEM) 기반의 물리 정보 신경망 개발을 통해 복잡한 결합 문제를 효율적으로 해결하는 방법을 제시합니다. 이들 연구는 역문제(Inverse Problems) 해결에 있어 계산 효율성을 크게 향상시키면서도 높은 정확도를 유지할 수 있음을 보여줍니다."
+      }
+    ],
+    "papers": [
+      {
+        "slug": "1107_A_Continuous-Variable_Quantum_Fourier_Layer_Applications_to",
+        "dir": "1107_A_Continuous-Variable_Quantum_Fourier_Layer_Applications_to",
+        "title": "A Continuous-Variable Quantum Fourier Layer: Applications to Filtering and PDE Solving",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1108_A_Geometry-Aware_Operator_Learning_Framework_for_Interface_P",
+        "dir": "1108_A_Geometry-Aware_Operator_Learning_Framework_for_Interface_P",
+        "title": "A Geometry-Aware Operator Learning Framework for Interface Problems on Varying Domains",
+        "score": 4.0,
+        "date": "2026.04"
+      },
+      {
+        "slug": "1110_A_Hybrid_Conditional_Diffusion-DeepONet_Framework_for_High-F",
+        "dir": "1110_A_Hybrid_Conditional_Diffusion-DeepONet_Framework_for_High-F",
+        "title": "A Hybrid Conditional Diffusion-DeepONet Framework for High-Fidelity Stress Prediction in Hyperelastic Materials",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1111_A_Mean-Field_Game_Model_For_Large-Scale_Attrition_in_Attacke",
+        "dir": "1111_A_Mean-Field_Game_Model_For_Large-Scale_Attrition_in_Attacke",
+        "title": "A Mean-Field Game Model For Large-Scale Attrition in Attacker-Defender Systems",
+        "score": 4.0,
+        "date": "2026.04"
+      },
+      {
+        "slug": "1112_A_Multi-Scale_ResNet-augmented_Fourier_Neural_Operator_Frame",
+        "dir": "1112_A_Multi-Scale_ResNet-augmented_Fourier_Neural_Operator_Frame",
+        "title": "A Multi-Scale ResNet-augmented Fourier Neural Operator Framework for High-Frequency Sequence-to-Sequence Prediction of Magnetic Hysteresis",
+        "score": 4.0,
+        "date": "2026.04"
+      },
+      {
+        "slug": "1114_A_neural_operator_framework_for_solving_inverse_scattering_p",
+        "dir": "1114_A_neural_operator_framework_for_solving_inverse_scattering_p",
+        "title": "A neural operator framework for solving inverse scattering problems",
+        "score": 4.0,
+        "date": "2026.02"
+      },
+      {
+        "slug": "1115_A_physics-informed_deep_learning_approach_for_solving_strong",
+        "dir": "1115_A_physics-informed_deep_learning_approach_for_solving_strong",
+        "title": "A physics-informed deep learning approach for solving strongly degenerate parabolic problems",
+        "score": 4.0,
+        "date": "2023.09"
+      },
+      {
+        "slug": "1122_A_Unified_Multiscale_Auxiliary_PINN_Framework_for_Generalize",
+        "dir": "1122_A_Unified_Multiscale_Auxiliary_PINN_Framework_for_Generalize",
+        "title": "A Unified Multiscale Auxiliary PINN Framework for Generalized Phonon Transport",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1123_A_Unified_Physics-Informed_Neural_Network_for_Modeling_Coupl",
+        "dir": "1123_A_Unified_Physics-Informed_Neural_Network_for_Modeling_Coupl",
+        "title": "A Unified Physics-Informed Neural Network for Modeling Coupled Electro- and Elastodynamic Wave Propagation Using Three-Stage Loss Optimization",
+        "score": 4.0,
+        "date": "2026.02"
+      },
+      {
+        "slug": "1124_A_Unified_Weighted-Loss_Physics-Informed_Neural_Network_for",
+        "dir": "1124_A_Unified_Weighted-Loss_Physics-Informed_Neural_Network_for",
+        "title": "A Unified Weighted-Loss Physics-Informed Neural Network for Boundary Layer Problems in Singularly Perturbed PDEs",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1127_Accelerating_PDE_Solvers_with_Equation-Recast_Neural_Operato",
+        "dir": "1127_Accelerating_PDE_Solvers_with_Equation-Recast_Neural_Operato",
+        "title": "Accelerating PDE Solvers with Equation-Recast Neural Operator Preconditioning",
+        "score": 4.0,
+        "date": "2025.09"
+      },
+      {
+        "slug": "1147_Bayesian_Physics_Informed_Neural_Networks_for_Reliable_Trans",
+        "dir": "1147_Bayesian_Physics_Informed_Neural_Networks_for_Reliable_Trans",
+        "title": "Bayesian Physics Informed Neural Networks for Reliable Transformer Prognostics",
+        "score": 4.0,
+        "date": "2025.09"
+      },
+      {
+        "slug": "1176_DeepONet-accelerated_Bayesian_inversion_for_moving_boundary",
+        "dir": "1176_DeepONet-accelerated_Bayesian_inversion_for_moving_boundary",
+        "title": "DeepONet-accelerated Bayesian inversion for moving boundary problems",
+        "score": 4.0,
+        "date": "2025.12"
+      },
+      {
+        "slug": "1179_Development_of_physics-informed_machine_learning_methods_for",
+        "dir": "1179_Development_of_physics-informed_machine_learning_methods_for",
+        "title": "Development of physics-informed machine learning methods for structural analysis and parameter identification",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1182_Diffusion_models_with_physics-guided_inference_for_solving_p",
+        "dir": "1182_Diffusion_models_with_physics-guided_inference_for_solving_p",
+        "title": "Diffusion models with physics-guided inference for solving partial differential equations",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1184_Discontinuous_Galerkin_finite_element_operator_network_for_s",
+        "dir": "1184_Discontinuous_Galerkin_finite_element_operator_network_for_s",
+        "title": "Discontinuous Galerkin finite element operator network for solving non-smooth PDEs",
+        "score": 4.0,
+        "date": "2026.01"
+      },
+      {
+        "slug": "1196_Equation_identification_for_fluid_flows_via_physics-informed",
+        "dir": "1196_Equation_identification_for_fluid_flows_via_physics-informed",
+        "title": "Equation identification for fluid flows via physics-informed neural networks",
+        "score": 4.0,
+        "date": "2024.08"
+      },
+      {
+        "slug": "1202_FEDONet__Fourier-Embedded_DeepONet_for_Spectrally_Accurate_O",
+        "dir": "1202_FEDONet__Fourier-Embedded_DeepONet_for_Spectrally_Accurate_O",
+        "title": "FEDONet : Fourier-Embedded DeepONet for Spectrally Accurate Operator Learning",
+        "score": 4.0,
+        "date": "2025.09"
+      },
+      {
+        "slug": "1203_Finding_geodesics_with_the_Deep_Ritz_method",
+        "dir": "1203_Finding_geodesics_with_the_Deep_Ritz_method",
+        "title": "Finding geodesics with the Deep Ritz method",
+        "score": 4.0,
+        "date": "2025.10"
+      },
+      {
+        "slug": "1204_Finite_Element_Eigenfunction_Network_FEENet_A_Hybrid_Framewo",
+        "dir": "1204_Finite_Element_Eigenfunction_Network_FEENet_A_Hybrid_Framewo",
+        "title": "Finite Element Eigenfunction Network (FEENet): A Hybrid Framework for Solving PDEs on Complex Geometries",
+        "score": 4.0,
+        "date": "2026.01"
+      }
+    ],
+    "description_ko": "# Physics-Informed Inverse Problems (42편)\n\nPhysics-Informed Inverse Problems는 과학적 역문제를 풀기 위해 물리적 지식을 신경망에 통합하는 분야로, 42편의 논문들이 이론적 발전과 실제 응용을 다루고 있다. 주요 연구 방향은 Physics-Informed Neural Networks(PINN) [1115], [1123], [1124], Neural Operator Learning [1108], [1112], [1202], Uncertainty Quantification Methods [1147], [1176], Inverse Problem Solvers [1114], 그리고 Coupled Multiphysics Problems [1123], [1124] 등 다섯 가지 세부 주제로 구성되어 있다.\n\nPINN 기반 연구들은 강한 형태의 편미분방정식 풀이 [1115], 멀티스케일 문제의 일반화 [1122], 그리고 결합된 물리 현상의 통합 모델링 [1123], [1124]에 집중하고 있다. 신경 연산자 학습은 Fourier Neural Operator, DeepONet 등의 아키텍처를 개선하여 고주파 정확도 [1202], 방정식 변환 [1127], 기하학 인식 프레임워크 [1108]를 제시하고 있다. 역문제 해결에서는 산란 문제 [1114], 이동 경계 문제 [1176], 유체 흐름의 방정식 식별 [1196] 등이 다루어지고 있으며, 불확실성 정량화는 베이지안 접근법 [1147], [1176]과 확산 모델 기반 방법론 [1182]으로 신뢰성 있는 예측을 제공한다. 또한 양자 푸리에 계층 [1107], 불연속 갈러킨 유한요소 [1184], Deep Ritz 방법 [1203], 유한요소 고유함수 네트워크 [1204] 등 하이브리드 및 고급 수치 기법들이 정확성과 효율성을 향상시키고 있다."
+  },
+  {
+    "category": "Scientific Machine Learning Applications",
+    "description": "AI for Science category: Scientific Machine Learning Applications",
+    "count": 72,
+    "avg_score": 3.96,
+    "sub_themes": [
+      {
+        "name": "Scientific ML Applications",
+        "description": "Scientific ML Applications (20 papers in Scientific Machine Learning Applications)",
+        "count": 20,
+        "description_ko": "Scientific ML Applications는 과학 및 공학 분야의 실질적 문제 해결을 위해 머신러닝(Machine Learning)을 적용하는 분야입니다. 이 분야의 연구들은 불확실성 정량화(Uncertainty Quantification), 물리 기반 학습(Physics-informed Learning), 그리고 최적화(Optimization) 등 다양한 기법을 활용하여 과학적 신뢰성을 확보하면서도 데이터 기반의 예측 성능을 향상시키고 있습니다 [1118][1119]. 예를 들어, 금속 분말 적층 제조(Metal Powder Bed Fusion), 대기질 모니터링(Air Quality Assessment), 지반공학(Geotechnical Engineering) 등 다양한 산업 분야에서 과학적 머신러닝 방법론이 적용되고 있으며, 이를 통해 시뮬레이션 정확도 향상 및 의사결정 지원이 가능해지고 있습니다 [1150][1173]. 또한 미분 가능한 시뮬레이터(Differentiable Simulator)와 같은 새로운 기법들이 동적·확률적 최적화(Dynamic & Stochastic Optimal Control) 문제를 해결하는 데 활용되면서, 전통적 과학 시뮬레이션과 머신러닝의 경계가 점차 통합되고 있습니다 [1120][1180]. 이러한 응용 분야들은 과학적 엄밀성과 계산 효율성의 균형을 맞추는 것이 핵심 과제입니다."
+      },
+      {
+        "name": "Physics-Informed Neural Networks",
+        "description": "Physics-Informed Neural Networks (20 papers in Scientific Machine Learning Applications)",
+        "count": 20,
+        "description_ko": "Physics-Informed Neural Networks (PINN)는 신경망에 물리 법칙을 직접 통합하여 편미분방정식(PDE)을 풀고 물리 현상을 모델링하는 과학 머신러닝의 핵심 기법입니다. [1135]와 [1225]에서 보여주듯이 격자 볼츠만 방법(Lattice Boltzmann Method, LBM)과 PINN을 결합하면 유체역학 문제를 효율적으로 해결할 수 있습니다. [1228]에서 다루는 보존 법칙(Conservation Laws) 기반 학습과 [1230]의 희박 기체 역학(Rarefied Gas Dynamics) 적용 사례들은 PINN이 복잡한 물리 제약 조건을 만족하도록 설계될 수 있음을 입증합니다. [1141]과 [1157]에서 지적하는 것처럼 딥러닝 기반 하이브리드 PDE 솔버의 신뢰성 검증 및 신경 상미분방정식(Neural ODE)과의 비교 분석은 PINN의 실용성과 한계를 규명하는 데 중요합니다. [1163]의 능동 냉각 모델링과 [1171]의 분산 컴퓨팅을 활용한 생성 모델은 PINN 기술의 다양한 응용 분야와 확장 가능성을 보여줍니다."
+      },
+      {
+        "name": "Neural Operators and Surrogates",
+        "description": "Neural Operators and Surrogates (18 papers in Scientific Machine Learning Applications)",
+        "count": 18,
+        "description_ko": "Neural Operators와 Surrogates는 과학 기계학습의 핵심 기술로, 복잡한 물리 시스템을 고속으로 모사(surrogate modeling)하기 위한 신경망 기반 연산자입니다. 이 분야는 DeepONet, FNO(Fourier Neural Operator) 등 다양한 신경 연산자 아키텍처를 통해 편미분방정식(PDE, Partial Differential Equations)의 해를 직접 학습하고 예측합니다. [1102], [1106]에서 보듯이 3D 기하학 주변의 유동장 해석과 산업용 응용에서 신경 연산자들의 성능을 비교하여 최적의 모델을 선택하는 연구가 활발합니다. [1174], [1216]과 같이 Neural ODE Operator Networks와 하이브리드 DeepONet 아키텍처는 다공성 매질 유동(porous media flow)이나 시간 종속 문제의 데이터 효율성을 크게 개선합니다. [1168], [1166]에서는 Graph Neural Networks와 SciML(Scientific Machine Learning) 프레임워크를 결합하여 제한된 데이터로도 고정밀 surrogate를 구축하는 방법론을 제시하고 있습니다. 이러한 신경 연산자 기술은 계산 비용을 획기적으로 감소시키면서도 물리 법칙을 준수하는 효율적인 시뮬레이션을 가능하게 합니다."
+      },
+      {
+        "name": "Differential Equations Learning",
+        "description": "Differential Equations Learning (8 papers in Scientific Machine Learning Applications)",
+        "count": 8,
+        "description_ko": "Differential Equations Learning은 과학 기계학습에서 미분방정식 기반의 동역학계를 학습하는 분야입니다. Neural ODE와 Universal ODE 같은 신경망 기반 접근법들이 주요 연구 대상으로, 이들은 복잡한 동적 시스템의 행동을 데이터로부터 직접 학습할 수 있습니다 [1105, 1338]. 토양 유기물 분해, 종양 성장 예측, Lorenz 카오스 시스템 모델링 등 다양한 실제 응용 분야에서 이러한 방법들의 효과성이 검증되고 있습니다 [1121, 1128, 1246]. 또한 Julia 기반의 도구 개발 및 기호-수치 통합(Symbolic-Numeric Integration), 미분 제거(Differential Elimination) 같은 고급 수학적 기법들이 모델 구성과 해석에 활용되고 있습니다 [1151, 1181, 1330]. 이 분야는 물리 정보 신경망(Physics-Informed Neural Networks)과 함께 과학 기계학습의 핵심 영역으로 자리잡고 있습니다."
+      },
+      {
+        "name": "Agentic and Automated Discovery",
+        "description": "Agentic and Automated Discovery (6 papers in Scientific Machine Learning Applications)",
+        "count": 6,
+        "description_ko": "에이전틱 및 자동화 발견(Agentic and Automated Discovery)은 과학 기계학습에서 인공지능 에이전트(AI agents)가 자동으로 과학적 문제를 탐색하고 해결하는 분야입니다. [1131]과 [1143]에서 다루는 다중 에이전트 시스템(multi-agent systems)은 협력을 통해 복잡한 수치 문제와 미분방정식(differential equations)을 자동으로 발견하고 최적화할 수 있습니다. [1144]와 [1145]의 자기진화 연구 에이전트(self-evolutionary research agents)는 작업 적응(task adaptation) 기능으로 새로운 과학적 솔루션을 동적으로 생성하며, [1259]의 챗GPT 기반 프레임워크는 과학자의 의도를 자연어로 해석하여 과학 기계학습 문제를 자동 번역합니다. [1309]의 SciML 에이전트는 솔버(solver)를 직접 작성하는 새로운 패러다임을 제시하여 사용자가 해결책이 아닌 문제 정의에만 집중하도록 합니다. 이러한 접근법들은 과학적 발견의 속도를 획기적으로 높이고 인간 과학자의 직관을 기계학습 시스템과 통합하는 혁신적인 방법론입니다."
+      }
+    ],
+    "papers": [
+      {
+        "slug": "1102_3D_Neural_Operator-Based_Flow_Surrogates_around_3D_geometrie",
+        "dir": "1102_3D_Neural_Operator-Based_Flow_Surrogates_around_3D_geometrie",
+        "title": "3D Neural Operator-Based Flow Surrogates around 3D geometries: Signed Distance Functions and Derivative Constraints",
+        "score": 4.0,
+        "date": "2025.03"
+      },
+      {
+        "slug": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+        "dir": "1105_A_comparative_study_of_NeuralODE_and_Universal_ODE_approache",
+        "title": "A comparative study of NeuralODE and Universal ODE approaches to solving Chandrasekhar White Dwarf equation",
+        "score": 4.0,
+        "date": "2024.10"
+      },
+      {
+        "slug": "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust",
+        "dir": "1106_A_comprehensive_comparison_of_neural_operators_for_3D_indust",
+        "title": "A comprehensive comparison of neural operators for 3D industry-scale engineering designs",
+        "score": 4.0,
+        "date": "2025.10"
+      },
+      {
+        "slug": "1118_A_Robust_Learning_Methodology_for_Uncertainty-aware_Scientif",
+        "dir": "1118_A_Robust_Learning_Methodology_for_Uncertainty-aware_Scientif",
+        "title": "A Robust Learning Methodology for Uncertainty-aware Scientific Machine Learning models",
+        "score": 4.0,
+        "date": "2022.09"
+      },
+      {
+        "slug": "1119_A_Robust_Scientific_Machine_Learning_for_Optimization_A_Nove",
+        "dir": "1119_A_Robust_Scientific_Machine_Learning_for_Optimization_A_Nove",
+        "title": "A Robust Scientific Machine Learning for Optimization: A Novel Robustness Theorem",
+        "score": 4.0,
+        "date": "2022.09"
+      },
+      {
+        "slug": "1120_A_Scientific_Machine_Learning_Approach_for_Predicting_and_Fo",
+        "dir": "1120_A_Scientific_Machine_Learning_Approach_for_Predicting_and_Fo",
+        "title": "A Scientific Machine Learning Approach for Predicting and Forecasting Battery Degradation in Electric Vehicles",
+        "score": 4.0,
+        "date": "2024.10"
+      },
+      {
+        "slug": "1121_A_Study_of_Universal_ODE_Approaches_to_Predicting_Soil_Organ",
+        "dir": "1121_A_Study_of_Universal_ODE_Approaches_to_Predicting_Soil_Organ",
+        "title": "A Study of Universal ODE Approaches to Predicting Soil Organic Carbon",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1128_Adaptive_tumor_growth_forecasting_via_neural__universal_ODEs",
+        "dir": "1128_Adaptive_tumor_growth_forecasting_via_neural__universal_ODEs",
+        "title": "Adaptive tumor growth forecasting via neural & universal ODEs",
+        "score": 4.0,
+        "date": "2025.11"
+      },
+      {
+        "slug": "1131_AgenticSciML_Collaborative_Multi-Agent_Systems_for_Emergent",
+        "dir": "1131_AgenticSciML_Collaborative_Multi-Agent_Systems_for_Emergent",
+        "title": "AgenticSciML: Collaborative Multi-Agent Systems for Emergent Discovery in Scientific Machine Learning",
+        "score": 4.0,
+        "date": "2025.11"
+      },
+      {
+        "slug": "1132_AI-Accelerated_Operator_Learning_Framework_for_Rarefied_Micr",
+        "dir": "1132_AI-Accelerated_Operator_Learning_Framework_for_Rarefied_Micr",
+        "title": "AI-Accelerated Operator Learning Framework for Rarefied Microflows",
+        "score": 4.0,
+        "date": "2025.12"
+      },
+      {
+        "slug": "1135_Amalgamation_of_Physics-Informed_Neural_Network_and_LBM_for",
+        "dir": "1135_Amalgamation_of_Physics-Informed_Neural_Network_and_LBM_for",
+        "title": "Amalgamation of Physics-Informed Neural Network and LBM for the Prediction of Unsteady Fluid Flows in Fractal-Rough Microchannels",
+        "score": 4.0,
+        "date": "2026.04"
+      },
+      {
+        "slug": "1139_Applications_of_physics-informed_scientific_machine_learning",
+        "dir": "1139_Applications_of_physics-informed_scientific_machine_learning",
+        "title": "Applications of physics-informed scientific machine learning in subsurface science: A survey",
+        "score": 4.0,
+        "date": "2021.04"
+      },
+      {
+        "slug": "1141_Are_Deep_Learning_Based_Hybrid_PDE_Solvers_Reliable_Why_Trai",
+        "dir": "1141_Are_Deep_Learning_Based_Hybrid_PDE_Solvers_Reliable_Why_Trai",
+        "title": "Are Deep Learning Based Hybrid PDE Solvers Reliable? Why Training Paradigms and Update Strategies Matter",
+        "score": 4.0,
+        "date": "2026.02"
+      },
+      {
+        "slug": "1143_ATHENA_Agentic_Team_for_Hierarchical_Evolutionary_Numerical",
+        "dir": "1143_ATHENA_Agentic_Team_for_Hierarchical_Evolutionary_Numerical",
+        "title": "ATHENA: Agentic Team for Hierarchical Evolutionary Numerical Algorithms",
+        "score": 4.0,
+        "date": "2025.12"
+      },
+      {
+        "slug": "1144_ATLAS__Adaptive_Self-Evolutionary_Research_Agent_with_Task-D",
+        "dir": "1144_ATLAS__Adaptive_Self-Evolutionary_Research_Agent_with_Task-D",
+        "title": "ATLAS : Adaptive Self-Evolutionary Research Agent with Task-Distributed Multi-LLM Supporters",
+        "score": 4.0,
+        "date": "2026.02"
+      },
+      {
+        "slug": "1145_Automated_Translation_and_Accelerated_Solving_of_Differentia",
+        "dir": "1145_Automated_Translation_and_Accelerated_Solving_of_Differentia",
+        "title": "Automated Translation and Accelerated Solving of Differential Equations on Multiple GPU Platforms",
+        "score": 4.0,
+        "date": "2023.04"
+      },
+      {
+        "slug": "1148_Benchmarking_Scientific_Machine_Learning_Models_for_Air_Qual",
+        "dir": "1148_Benchmarking_Scientific_Machine_Learning_Models_for_Air_Qual",
+        "title": "Benchmarking Scientific Machine Learning Models for Air Quality Data",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1150_Bridging_Physics_and_Data_in_Metal_Powder_Bed_Fusion_with_Sc",
+        "dir": "1150_Bridging_Physics_and_Data_in_Metal_Powder_Bed_Fusion_with_Sc",
+        "title": "Bridging Physics and Data in Metal Powder Bed Fusion with Scientific Machine Learning",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1151_BSTModelKitjl_A_Julia_Package_for_Constructing_Solving_and_A",
+        "dir": "1151_BSTModelKitjl_A_Julia_Package_for_Constructing_Solving_and_A",
+        "title": "BSTModelKit.jl: A Julia Package for Constructing, Solving, and Analyzing Biochemical Systems Theory Models",
+        "score": 4.0,
+        "date": "2026.03"
+      },
+      {
+        "slug": "1157_Comparing_Physics-Informed_and_Neural_ODE_Approaches_for_Mod",
+        "dir": "1157_Comparing_Physics-Informed_and_Neural_ODE_Approaches_for_Mod",
+        "title": "Comparing Physics-Informed and Neural ODE Approaches for Modeling Nonlinear Biological Systems: A Case Study Based on the Morris-Lecar Model",
+        "score": 4.0,
+        "date": "2026.03"
+      }
+    ],
+    "description_ko": "Scientific Machine Learning Applications (SciML) 카테고리는 과학 및 공학 분야에서 머신러닝과 물리 기반 모델링을 통합하는 72편의 연구를 포함하고 있습니다. 주요 연구 방향으로는 Physics-Informed Neural Networks (PINN) [1135, 1139, 1157], Neural Operators and Surrogates [1102, 1106, 1132], Differential Equations Learning [1105, 1121, 1145], 그리고 Agentic and Automated Discovery [1131, 1143, 1144]가 있습니다. 이 카테고리의 논문들은 유체역학, 종양 성장 예측, 금속 분말 적층 제조, 공기질 모니터링 등 다양한 실제 응용 분야에서 과학 머신러닝의 신뢰성과 효율성을 개선하는 데 집중하고 있습니다 [1120, 1128, 1150, 1148]. 특히 Universal ODE와 Neural ODE 접근법의 비교 분석 [1105, 1121, 1157], 불확실성 인식 과학 머신러닝 방법론 [1118, 1119], 그리고 자동화된 발견을 위한 다중 에이전트 시스템 [1131, 1143, 1144] 연구가 활발하게 진행되고 있습니다. 이러한 연구들은 복잡한 물리 시스템의 모델링과 최적화에서 데이터 기반 접근법과 물리 기반 제약을 효과적으로 결합하여, 과학 발견과 엔지니어링 문제 해결의 자동화 및 가속화를 목표로 하고 있습니다."
+  }
+]
